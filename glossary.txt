@@ -1,4 +1,4 @@
-# Siegfried Lexicon — 2455 entries
+# Siegfried Lexicon — 2500 entries
 # headword — english
 
 abbat — abbot
@@ -37,6 +37,7 @@ aiþbrōþer — oath-brother (sworn ritual brotherhood)
 aiþhelpāri — oath-helper
 aj — egg
 āka — Aachen
+akkar — acre, field, open land
 akus — axe
 āl — eel
 al — all
@@ -53,6 +54,7 @@ alƀ — elf
 āmaita — ant
 amaro — blackbird, yellowhammer
 amfangen — to receive, accept; to perceive; to understand
+amisa — Ems
 amma — wet nurse; mother
 amper — sour, bitter
 amsla — blackbird
@@ -92,6 +94,7 @@ arm — poor, miserable
 armēn — to pity
 armōdi — poverty
 arn — harvest, harvest time
+arnapa — Erft
 arnōd — harvest
 aro — eagle
 ars — arse, buttocks
@@ -102,6 +105,7 @@ arƀjo — heir
 ask — ash tree
 aska — ash, ashes
 ast — branch
+attilo — Attila the Hun, Etzel
 aud — wealth, riches, property
 audi — wasteland; empty, desolate
 audoaker — riches-awake (personal name)
@@ -121,8 +125,10 @@ aþalberht — noble-bright (personal name)
 āþem — breath, breeze, spirit
 āþmōn — to breathe
 ađalaro — eagle (kenning: noble-eagle)
+aƀ — of, off
 āƀand — evening
 aƀer — after, following, later; but; again
+aƀgod — idol, false god
 badu — battle
 bain — bone, leg
 bainwurt — comfrey, plant for mending bones
@@ -185,6 +191,7 @@ betist — best (adv.)
 betisto — best
 beud — table
 beur — beer
+beust — beestings, first milk
 bī — by, at, near, around
 bīa — bee
 bīdan — to wait, remain
@@ -415,6 +422,7 @@ eƀih — ivy
 fader — father
 fagar — fair, beautiful
 faihiđa — feud
+fald — fold (for animals), pen, enclosure
 faldan — to fold
 faldi — fold, crease
 faldistōl — folding stool, folding chair
@@ -433,6 +441,7 @@ fāra — danger, fear
 fara — journey, trip
 faran — to travel, fare
 farbannan — to ban, outlaw; to exile
+farbiudan — to forbid, prohibit, command against
 fargetan — to lose hold of, to forget
 fargeƀan — to forgive, pardon; to give away, hand over
 farlaidjan — to lead astray
@@ -452,6 +461,7 @@ fasta — fasting, fast; Lent
 fastēn — to fast (from food)
 fat — vessel, container
 fau — few
+faþam — fathom (unit of measurement), thread
 federensunu — paternal uncle's son, cousin
 federo — paternal uncle
 fehtan — to fight
@@ -499,6 +509,7 @@ flat — flat
 flauh — flea
 flautjan — to make float, to make flow
 flaþo — flat cake
+flegil — flail (farming tool)
 fleuga — fly (insect)
 fleugan — to fly
 fleut — river, stream
@@ -532,6 +543,7 @@ forhna — trout
 forht — fearful, afraid
 forhta — fear
 fōrjan — to carry; to lead
+forþ — forward, onward, forth
 fōt — foot
 frāga — question
 frāgōn — to ask
@@ -576,6 +588,7 @@ furbjan — to clean
 furh — fir, pine
 furh — furrow
 furhist — forest
+furi — for, before; before, forward
 furista — first
 furisto — prince, ruler
 furka — fork
@@ -583,6 +596,7 @@ furt — fart
 furtjan — to break wind, fart
 fūst — fist
 gabaiti — to hunt with falcons
+gabiudan — to order, command
 gaburd — birth, the act of giving birth
 gaburdidag — birthday
 gadailo — comrade, partner
@@ -591,6 +605,7 @@ gadurōn — to gather, bring together
 gafadero — paternal uncle, godfather
 gafōri — convenience, comfort
 gagel — gale (plant)
+gagin — towards; against
 gahaurjan — to listen, hear; to obey
 gahaursam — obedient
 gahimiliti — panelled ceiling
@@ -598,6 +613,8 @@ gahugd — thought, mind
 gahweþar — both, each (of two)
 gainōn — to yawn
 gair — spear
+gairhard — spear-hard (personal name)
+gairnod — spear-need (personal name)
 gaist — ghost
 gait — goat
 galan — to sing, charm
@@ -728,6 +745,7 @@ hafjan — to heave, carry
 haft — captive, bound
 hagal — hail
 hagano — Hagen (personal name)
+hagatussa — witch
 hagja — hedge
 hago — hedge, haw; grove, woods
 haguþorn — hawthorn
@@ -797,6 +815,7 @@ harmskara — an allotted dishonoring punishment, especially a non-bloody public
 harpa — harp
 harst — roasted meat
 hart — pitch, resin
+harug — sanctuary, grove; pile of stones, (pagan) altar
 harƀa — harrow
 harƀist — harvest, fall, autumn
 hasal — hazel tree
@@ -857,6 +876,7 @@ hildiberht — battle-bright (personal name)
 hildibrand — battle-sword (personal name)
 himil — sky, heaven
 himiliti — roofing, ceiling
+hinana — hence
 hinder — behind, beyond
 hīrāt — family, marriage
 hirni — brain
@@ -867,6 +887,7 @@ hīwjan — to marry, wed
 hīwun — married couple, household
 hladan — to load
 hlahhjan — to laugh
+hlaidara — ladder
 hlaiwo — shelter
 hlaiwo — hill, mound, barrow; burial mound, grave
 hlaiƀ — bread, loaf
@@ -950,7 +971,7 @@ hrōm — fame, glory
 hrōp — call, cry, shout
 hrōpan — to cry out, call, shout
 hrōpjan — to call, cry
-hrōra — Ruhr
+hrōra — Ruhr; Rur/Roer
 hrōrjan — to stir
 hros — horse
 hrosauja — Orsoy (literal: horse-marsh)
@@ -999,6 +1020,7 @@ hûƀa — hood
 hwahtila — quail
 hwaiti — wheat
 hwal — whale
+hwanana — whence
 hwanda — for, because
 hwanne — when
 hwār — where
@@ -1037,6 +1059,7 @@ ira — → see siu — her, of her (3sg fem gen)
 iro — → see sia — their, of them (3pl gen)
 iru — → see siu — to her (3sg fem dat)
 īs — ice
+īsala — IJssel
 īsangrīm — iron + grim/fierce (personal name)
 īsarn — iron
 īsarnīn — iron, made of iron
@@ -1203,6 +1226,7 @@ kunta — vagina, vulva
 kuri — choice, decision
 kūskhaid — chastity
 kūski — chaste
+kussīn — cushion
 kust — trial, choice
 kwella — spring (of water)
 kweman — to come
@@ -1244,6 +1268,7 @@ lang — long
 langatīn — spring (season)
 lâri — undeveloped area
 lat — slow, lazy, late
+lāt — half-free man, serf
 lātan — to let, allow
 laubja — arbor, shelter
 laud — lead
@@ -1335,6 +1360,7 @@ mago — stomach, maw
 mâhal — grain silo, store
 mahaljan — to speak in assembly
 mahl — court, assembly; contract
+mahlberg — Malberg, court+hill
 mahlōn — to speak, declare
 maht — might, power
 mahtig — mighty
@@ -1357,6 +1383,7 @@ malha — leather bag
 malt — weak, soft, mild
 malt — malt
 man — man
+manag — many
 manahaid — manhood, manliness
 manalīko — image, portrait, humanlike figure
 mandala — almond, almond tree
@@ -1434,6 +1461,7 @@ moin — Main (river)
 mokka — lump
 mol — lizard, newt, gecko
 molda — mould of soil, dirt
+molken — whey, dairy product, curdled milk
 mōma — maternal aunt
 morgan — morning, tomorrow
 morgangeƀa — morning gift (to the bride at dawn)
@@ -1491,6 +1519,8 @@ neutan — to use, make use of; to enjoy
 neƀel — fog, mist
 ni — no, not
 nifta — granddaughter, niece
+nikar — Neckar
+nikur — Nix, water spirit
 nio — never
 niud — desire, eagerness, longing, necessity; delight, joy
 niudōn — to desire; to enjoy; to need
@@ -1504,6 +1534,7 @@ niuwiht — nothing
 nīþ — envy, hate, malice
 niþana — below, beneath
 niþer — down
+niƀelung — Nibelung
 noh — yet, still, moreover
 nōna — noon
 norþ — north
@@ -1582,6 +1613,7 @@ rasta — rest
 raud — red
 rauk — smoke, vapor
 raukjan — to smoke
+raum — cream
 raumjan — to take the top layer off, to skim off the top layer of milk
 raur — reed, pipe, tube
 raust — fire, glow, pyre
@@ -1591,6 +1623,7 @@ rauƀōn — to rob, steal, plunder
 raþ — wheel
 refsjan — to punish, reprimand, to blame
 regan — rain
+reganbogo — rainbow
 reganōn — to rain
 regin — decision, advice, counsel
 reginbod — assembly-order (personal name)
@@ -1683,6 +1716,7 @@ saum — stitch, seam, hem
 saumjan — to sew, seam
 saur — dry
 segel — sail
+segisna — scythe
 sehan — to see
 sehs — six
 sehstehan — sixteen (six ten)
@@ -1714,6 +1748,7 @@ sigihard — victory-brave (personal name)
 sigilind — victory-shield (personal name)
 sigimār — victory+famous (personal name)
 sigimund — victory-protection (personal name)
+sigin — Sieg (river)
 sikila — sickle
 sikur — secure, safe; sure, certain
 silƀer — silver
@@ -1733,6 +1768,7 @@ siu — she (3rd person singular feminine)
 siu — they (3pl neut nom), them (3pl neut acc); they (3pl fem nom), them (3pl fem acc)
 siuk — sick
 siuwjan — to sew
+sīþ — late; later, afterwards; since
 siƀ — sieve
 siƀun — seven
 siƀundo — seventh
@@ -1903,6 +1939,7 @@ spinna — spider
 spinnan — to spin (a thread)
 spinnila — spindle
 spiot — spear, pointed stick
+spīr — peak, top, spire
 spit — stick, rod; skewer
 spīwan — to spew, spit
 spōan — to succeed, to prosper
@@ -2131,6 +2168,7 @@ tūn — fence, enclosure
 tunft — guild, association; estate
 tunga — tongue, language
 tunika — coat, tunic
+turnik — Tournai
 turƀa — turf
 twaine — two
 twaintig — twenty (two groups of ten)
@@ -2157,6 +2195,7 @@ unnan — to grant, bestow
 uns — → see ik — us, to us (1pl dat/acc)
 unser — our (1plu gen)
 unskuldig — innocent, not guilty
+unto — unto, until
 unþankfol — unthankful, ungrateful
 unþia — wave
 up — up
@@ -2330,6 +2369,7 @@ wīsjan — to show, indicate, point, instruct
 wisk — bundle of straw, hay, wisp
 wiskjan — to wisk, sweep away, clean
 wist — essence, being; food, substinence
+wisura — Weser
 wit — we two (archaic)
 wîtan — to lead, guide; to accuse, blame
 witan — to know (knowledge)
@@ -2351,6 +2391,7 @@ wōdansdag — Wednesday (literal: Wotan's day)
 wolf — wolf
 wolfgair — wolf-spear (personal name)
 wolkon — cloud
+wolla — wool
 wōpjan — to weep, cry out, lament
 word — word, speech, saying
 worm — worm, infection
@@ -2384,6 +2425,7 @@ zibolla — onion
 þakisla — lid, cover
 þakkjan — to cover with a roof
 þan — when, at the time that; than (comparison)
+þanana — thence, from there
 þankfol — thankful, grateful
 þankjan — to think, perceive
 þankōn — to thank
@@ -2392,6 +2434,7 @@ zibolla — onion
 þansōn — to draw, pull, stretch
 þār — there
 þarm — intestine, gut
+þārod — there to, thither
 þarrjan — to dry
 þārunder — below it, below that
 þat — the, that (neuter article)
@@ -2421,6 +2464,8 @@ zibolla — onion
 þiudarīk — people-king (personal name)
 þiudisk — of the people
 þiuhabrōk — trousers, loincloth
+þiustri — dark, gloomy
+þiuƀiþa — theft
 þō — then, at that time
 þolōn — to bear, endure
 þonar — thunder
