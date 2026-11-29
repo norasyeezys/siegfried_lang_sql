@@ -1,9 +1,10 @@
-# Siegfried Lexicon — 2500 entries
+# Siegfried Lexicon — 2600 entries
 # headword — english
 
 abbat — abbot
 ādera — vein
 after — after, behind
+agattja — magpie
 aha — river, water
 ahorn — maple
 ahsa — axle
@@ -15,8 +16,11 @@ ahtōn — to consider, to care about
 ahtotehan — eighteen (eight ten)
 aid — fire, pyre
 aigan — own
+aiganōn — to appropriate, suit
 aik — oak, oak tree
+aikhorno — squirrel
 aikila — acorn
+aikīn — oaken, made of oak
 ain — one
 ain enti twaintig — twenty-one (one and twenty)
 ainag — only, sole
@@ -35,6 +39,7 @@ aiwa — long time, age, eternity; law
 aiþ — oath, solemn promise, sworn binding
 aiþbrōþer — oath-brother (sworn ritual brotherhood)
 aiþhelpāri — oath-helper
+aiþum — son-in-law
 aj — egg
 āka — Aachen
 akkar — acre, field, open land
@@ -45,9 +50,12 @@ alasna — awl
 alaud — freehold land, property
 alberīk — elf-ruler (personal name)
 ald — old
+aldar — life; lifetime, age
+aldjan — to delay
 âlgair — spear for fishing eel
 alh — shelter; temple, sanctuary
 alina — forearm, ell, ulna, elbow
+alisa — alder
 altāri — altar
 alu — ale
 alƀ — elf
@@ -77,6 +85,7 @@ aned — duck
 ango — bend, crook; hook, barb, angle
 angul — hook, prick, fishing rod, fishing hook
 angust — fear, anxiety
+ankel — ankle
 anker — anchor
 ankja — joint, limb (particularly leg or shin)
 ano — grandfather, ancestor
@@ -104,6 +113,7 @@ arƀi — heritage, inheritance
 arƀjo — heir
 ask — ash tree
 aska — ash, ashes
+aspa — aspen
 ast — branch
 attilo — Attila the Hun, Etzel
 aud — wealth, riches, property
@@ -111,6 +121,7 @@ audi — wasteland; empty, desolate
 audoaker — riches-awake (personal name)
 auga — eye
 augadora — window (literal: eye-door)
+augahlid — eyelid
 auhaim — maternal uncle
 auhaimessunu — maternal uncle's son, cousin
 auja — river island, marsh, floodplain. One word for a floodplain, lowland riverine region where water rises and falls
@@ -138,6 +149,7 @@ baiþe — both
 bak — back
 bakan — to bake
 baki — brook
+bakkāri — baker
 bakko — ham, slice of bacon
 bakkōn — to bake, fry
 bald — bold, audacious
@@ -217,6 +229,7 @@ biwellan — to stain, dirty
 biƀar — beaver
 blād — field produce
 blad — leaf, blade
+blādara — bladder; blister; pock
 blājan — to blow
 blak — black, charred
 blandan — to blend, mix
@@ -231,6 +244,8 @@ blek — shine, look, metal
 blī — lead
 blīkan — to shine
 blind — blind
+blīþi — happy
+blōan — to bloom, blossom
 blōd — blood
 blōdjan — to bleed
 blok — block, log
@@ -266,6 +281,7 @@ brāwa — eyebrow
 brēf — letter, document, brief
 bregdan — to vibrate, move back and forth; to draw (a weapon); to weave, knit
 brekan — to break
+brennjan — to cause to burn, set on fire
 brestan — to burst, break, sunder, crack, split
 bresti — break, fracture; impairment, handicap
 breuwan — to brew
@@ -392,10 +408,15 @@ eggjahard — sword-hard (personal name)
 egiso — terror
 ehu — horse (poetic)
 ekko — Behold! Look!
+eldī — oldness, eld, old age; age, time period
+elho — elk
 elilendi — exile
 elles — else, otherwise, besides
 elljan — courage, bravery, strength, zeal
+elm — elm tree
 elpand — elephant
+elpandbain — ivory
+elpandbainīn — made of ivory
 elƀa — Elbe River
 ember — bucket
 endi — and
@@ -405,6 +426,7 @@ endjōn — to finish, end, bring to an end
 engi — narrow, tight
 engil — angel
 ēr — before, ere
+erjan — to plow
 erp — dark brown, maroon
 erwit — pea
 erþa — earth
@@ -422,6 +444,8 @@ eƀih — ivy
 fader — father
 fagar — fair, beautiful
 faihiđa — feud
+fait — fat (substance)
+faitid — fattened, fat
 fald — fold (for animals), pen, enclosure
 faldan — to fold
 faldi — fold, crease
@@ -439,6 +463,7 @@ fano — cloth, flag
 fara — kin-group, clan, companions you travel with
 fāra — danger, fear
 fara — journey, trip
+farah — piglet
 faran — to travel, fare
 farbannan — to ban, outlaw; to exile
 farbiudan — to forbid, prohibit, command against
@@ -450,6 +475,7 @@ farleusan — to lose, to cease to have
 farmainjan — to demean, defile
 farmugan — ability, capacity; wealth, fortune
 farmugan — to be capable of, to be able to
+farn — fern
 farrādan — to betray, to plot against; to deceive
 farsakan — to renounce, forsake
 farstān — to understand
@@ -471,6 +497,7 @@ feld — field
 felga — felly, outer rim of wheel
 felhan — to endure, persist, preserve
 fellian — to fell, kill
+fellīn — made of skin, leathern
 fenstar — window
 ferah — life
 ferjan — to take something, carry, ferry
@@ -495,6 +522,8 @@ fingar — finger
 finkan — to spark
 first — roof ridge
 fisk — fish
+fiskari — fisher, fisherman
+fiskōn — to fish, to catch fish
 fiuwer — four
 fiuwer hund enti fīf enti twaintig — four hundred and twenty-five
 fiuwerfald — quadruple, fourfold
@@ -524,6 +553,7 @@ flota — floating device, float; raft, boat; fleet
 flotōn — to float, flow
 flugi — flight
 flugil — wing
+fluht — act of fleeing, escape; flight
 fluti — river, stream; flow, flowing water
 fneusan — to sneeze
 fōda — food
@@ -580,6 +610,8 @@ fuhs — fox
 fūht — wet
 fūir — fire
 fūl — foul, dirty
+fūlēn — to become foul, rot, decay
+fūliþa — foulness, rottenness, filth
 fulk — crowd, troup, people, multitude (of people)
 fulla — Fulla (goddess); the full one, the plentitude
 fulljan — to fill
@@ -655,6 +687,7 @@ gaumjan — to observe, perceive, notice
 gaunnan — to allow, grant, bestow
 gawald — might, power, violence, force
 gawi — district, shire, region, area
+gawurht — work, deed, merit
 gaþuld — endurance, patience
 gaþuldig — patient
 gaƀela — fork, pitchfork
@@ -679,6 +712,7 @@ gī — → see þū — you (2pl nom)
 gibb — forked stick (for holding up gallows)
 gift — gift
 gilpan — to boast, brag
+gimma — gem
 gingibero — ginger
 giotan — to pour
 gir — → see þū — you (2pl nom)
@@ -688,6 +722,7 @@ gīsalhari — pledge-army (personal name)
 git — you two (archaic)
 glad — shiny, smooth, polished
 glas — glass
+glesīn — glazen, made of glass
 glīdan — to glide, slide
 glōd — glow, embers
 glōen — to glow; to anneal (steel)
@@ -699,6 +734,7 @@ godawebbi — precious garment
 gold — gold
 goldmessing — orichalcum (literal: gold-bronze)
 gōljan — to greet
+gōmo — palate
 gor — dirt, dung, disgusting thing
 grāfio — count (servant of the king)
 graft — digging, carving
@@ -772,6 +808,7 @@ haitī — heat
 haitjan — to heat
 haiþa — heath, wasteland
 haiþin — heathen, pagan
+hakid — pike (fish)
 hakkōn — to hack, chop
 haldan — to hold
 halftra — harness, halter
@@ -812,6 +849,7 @@ harja — haircloth, furcloth
 harm — harm, sharme; pain, injury
 harmjan — to harm, injure
 harmskara — an allotted dishonoring punishment, especially a non-bloody public humiliation imposed by Frankish royal or ecclesiastical authority. Literal: harm-share
+harn — urine
 harpa — harp
 harst — roasted meat
 hart — pitch, resin
@@ -848,6 +886,7 @@ hē — he (3rd person singular masculine)
 hefti — haft, handle
 heftjan — to bind, secure
 heliþ — hero
+hellan — to resound, make a sound
 hellja — the underworld, hell
 helljawīti — eternal punishment, hell-torment
 helm — helmet
@@ -880,6 +919,7 @@ hinana — hence
 hinder — behind, beyond
 hīrāt — family, marriage
 hirni — brain
+hirsi — millet
 hirut — deer, stag
 hiudag — today
 hiupo — rosehip
@@ -888,6 +928,7 @@ hīwun — married couple, household
 hladan — to load
 hlahhjan — to laugh
 hlaidara — ladder
+hlainjan — to lean, to cause to lean
 hlaiwo — shelter
 hlaiwo — hill, mound, barrow; burial mound, grave
 hlaiƀ — bread, loaf
@@ -896,6 +937,7 @@ hlankjan — to bend, turn around
 hlāo — lukewarm
 hlaupan — to run, jump forward, leap
 hlīda — slope, incline
+hlinēn — to lean
 hlink — crooked, askew, left
 hliska — sedge plant
 hlōdhari — famous-warrior (personal name)
@@ -914,6 +956,7 @@ hnōa — joint, seam
 hnōd — groove; depression (geological); kerf, cutting, joint
 hnōil — planer, scraper
 hnut — nut
+hōda — protection, care
 hoddōn — to torment, harass
 hof — estate, yard
 hōf — hoof
@@ -939,6 +982,7 @@ hotta — basket
 hottisōn — to shake
 hottōn — to shake
 hōƀa — piece of land
+hradamūs — bat (flying mammal)
 hraigro — heron
 hraini — clean; pure
 hrainikrūd — a symbolic ceremony performed by someone too poor to pay a debt or fine (literal: pure herb)
@@ -1041,7 +1085,9 @@ hwīlōm — sometimes; once, at one time
 hwīt — white
 hwō — how, by what means
 hwōstōn — to cough
+īdil — empty, void
 idis — woman; noble or divine woman, virgin, goddess
+igil — hedgehog
 ik — I (1st person singular)
 im — → see sia — to them, for them (3pl dat)
 imu — → see hē / it — to him/it (3sg dat)
@@ -1075,9 +1121,11 @@ jehhjan — to say, confess
 joh — really? huh? eh? (a question particle at the end of a statement to turn it into a challenge or a check)
 jū — already; yet; now
 ju — → see þū — you, to you (2pl dat/acc)
+jugunþ — youth
 jûk — perch
 juk — yoke
 jung — young
+jungiling — youngling, youngster, young man
 juwar — your (plural), youse (possessive) (2plu gen)
 juwik — → see þū — you (2pl acc)
 kâda — Crackling, residue from rendered fat, leftover chunk from cooking
@@ -1086,12 +1134,14 @@ kald — cold
 kalk — lime, limestone
 kalkōn — to whitewash, cover with lime
 kallōn — to call, shout
+kalo — bald
 kalƀ — calf, baby cow
 kâm — mold on fermented liquids
 kamb — comb
 kamerling — chamberlain
 kamp — field, battlefield
 kampjo — fighter, soldier
+kapēn — to look, watch, stare
 kappa — cloak, coat, cape
 kar — vessel, vat, trough
 karil — free man, middle class man, commoner
@@ -1224,9 +1274,11 @@ kunnan — to know, recognize; can, to be able to
 kunni — family, kin
 kunta — vagina, vulva
 kuri — choice, decision
+kus — kiss
 kūskhaid — chastity
 kūski — chaste
 kussīn — cushion
+kussjan — to kiss
 kust — trial, choice
 kwella — spring (of water)
 kweman — to come
@@ -1259,6 +1311,7 @@ laiƀijan — to leave behind
 laka — pool, body of water, lake
 lākan — to trail a path
 lakan — linen, cloth, sheet
+lamb — lamb
 lamprēþa — lamprey
 land — land, area of ground
 landa — pole
@@ -1266,7 +1319,7 @@ landberht — land+bright (personal name)
 landskap — landscape, region
 lang — long
 langatīn — spring (season)
-lâri — undeveloped area
+lâri — undeveloped area; empty
 lat — slow, lazy, late
 lāt — half-free man, serf
 lātan — to let, allow
@@ -1301,6 +1354,7 @@ leugan — to lie, to tell a lie
 leuht — light
 leuhtfat — lamp, lantern (literal: light-container)
 leusan — to lose, to cease to have
+leuƀ — dear, beloved
 lēwo — lion
 leþer — leather
 leƀendīg — alive
@@ -1317,6 +1371,8 @@ līmjan — to glue
 līna — line, yarn
 linda — linden tree, lime tree
 lindi — gentle
+lindīn — made of lind wood, linden
+linsa — lentil
 lippa — lip
 lippia — Lippe (river)
 list — art, craft; cunning, guile
@@ -1341,17 +1397,20 @@ loƀōn — to praise, laud
 lubbi — drug, medicine; potion; poison
 luft — air, atmosphere
 luggi — loose, relaxed
+luhs — lynx
 lūka — lid, cover
 lūkan — to close, shut
 lûkinna — flap, hatch, opening closed by valve
 lunga — lung
 lunganja — lung
+luppa — something hanging; bloom (metal)
 lūs — louse, lice
 lust — desire, want, lust
 luttil — small
 lûþera — swaddling cloth, diaper
 luƀa — love, affection
 māg — kinsman
+magar — lean, meager
 magaþ — girl
 maginisk — mighty, powerful
 maginta — Mainz
@@ -1375,6 +1434,7 @@ maisinga — tit (bird), titmouse
 maisk — mixture, mash
 maist — greatest, most
 maiđanjan — to mutilate, maim
+mājan — to mow, cut down grass/crops
 makjo — maker, builder, mason
 makōn — to make
 māl — time. occasion; time for eating, meal; mark, sign
@@ -1405,6 +1465,7 @@ markōn — to mark, designate
 marrjan — to disturb, inhibit, hinder
 marþer — marten (animal)
 māsa — Meuse, Maas
+māsa — scar
 maser — maple, maple gnarl, mazer bowl
 maska — stitch, mesh, net
 maskila — mascle
@@ -1423,6 +1484,7 @@ meltjan — to melt, cause to melt; to malt (for brewing)
 mengjan — to mix
 mennisko — human, man
 meri — sea, ocean, body of water
+meriha — mare, female horse
 meriswīn — mereswine, porpoise, dolphin (literal: sea-pig)
 messa — brass
 messing — brass
@@ -1438,6 +1500,7 @@ mikilōn — to make great, become great, magnify
 mīla — mile
 mildi — mild, soft; tame
 milok — milk
+milti — spleen
 mīn — → see ik — my, of me (1sg gen/poss)
 min — less, to a smaller degree
 minna — remembrance, love
@@ -1465,11 +1528,14 @@ molken — whey, dairy product, curdled milk
 mōma — maternal aunt
 morgan — morning, tomorrow
 morgangeƀa — morning gift (to the bride at dawn)
+morha — carrot
+morhila — morel
 mornōn — to be concerned of; to mourn
 mōs — wet food, mush, porridge
 mosa — moss, bog
 mōsela — Moselle
 mōtan — to be allowed to, may
+mōtjan — to meet
 mōþi — tired
 mugan — to be able, may
 muggja — midge, mosquito
@@ -1482,6 +1548,7 @@ mund — thought, rememberance
 mund — protection; hand
 mundboro — guardian, custodian
 munik — monk
+muniwa — minnow
 munþ — mouth
 mūra — wall
 murmulōn — to mumble, murmur
@@ -1491,6 +1558,7 @@ mūs — mouse
 mūsgauda — food storage
 nādara — adder, grass snake
 nagal — nail, peg; fingernail
+nagaljan — to nail
 nāgibūr — neighbor
 nāh — near
 naht — night
@@ -1511,6 +1579,7 @@ nāƀogair — borer, deep bore tool, auger
 nefo — nephew, grandson
 neman — to take
 nepita — catnip
+nerjan — to save
 nest — nest
 netila — nettle
 netti — net
@@ -1600,6 +1669,7 @@ putōn — to poke; to push
 rād — advice, counsel
 rādagunþi — counsel-battle (personal name)
 rādan — to advise, counsel, help
+rādisli  — riddle, puzzle, guess
 raida — riding, ride
 raihō — roe deer
 raikjan — to reach
@@ -1610,6 +1680,7 @@ rakkjan — to stretch
 ramm — ram
 rand — running, race
 rasta — rest
+rastōn — to rest
 raud — red
 rauk — smoke, vapor
 raukjan — to smoke
@@ -1619,6 +1690,7 @@ raur — reed, pipe, tube
 raust — fire, glow, pyre
 raustjan — to roast
 rauƀa — plunder, robbery; robe, garment
+rauƀari — robber, reaver
 rauƀōn — to rob, steal, plunder
 raþ — wheel
 refsjan — to punish, reprimand, to blame
@@ -1631,10 +1703,12 @@ reginwald — counsel-ruler (personal name)
 reht — upright, just
 rēmo — oar
 reppōn — to rip, tear off
+restjan — to rest
 reukan — to smoke, to give off a vapour
 reumo — strap, belt
 ribbi — rib
 rīdan — to ride
+riddo — rider
 rihtjan — to align, set straight, straighten
 rīk — king, ruler
 rīkahard — king+hard (personal name)
@@ -1676,7 +1750,7 @@ saggjan — to say, speak
 sagōn — to give an account, say, tell
 sahs — dagger, knife
 saigjan — to cause to sink, to cause to percolate
-saikjan — to make drip
+saikjan — to make drip; to urinate
 sail — rope, cord
 saipa — soap
 sair — painful, sore
@@ -1728,6 +1802,7 @@ selƀo — self
 senap — mustard
 sendjan — to send
 senewa — sinew
+serdan — to violate (sexually)
 setal — seat; chair
 seuro — mite
 seuþan — to simmer, seethe, boil
@@ -1784,6 +1859,7 @@ skakkja — stilt
 skala — shell
 skalja — scale, shell
 skalmberg — sheath (for a sword)
+skandjan — to insult, disgrace, put to shame
 skankjo — cupbearer
 skap — shape
 skāp — sheep
@@ -1803,6 +1879,8 @@ skaut — corner, wedge; corner of garment, lap, fold; lap of a person
 skauta — sailcloth
 skaþo — damage, scathe
 skaþōn — to injure, harm, damage
+skaƀan — to scrape, shave
+skaƀaþo — itching, irritation; scabies
 skelljan — to peel, to shell
 skeran — to shear, cut
 skeuh — shy, timid
@@ -1826,6 +1904,7 @@ skiuhjan — to dread, shun, avoid
 skiuƀan — to push, drive
 skīƀa — slice, disk
 skōh — shoe
+skop — poet
 skōpa — scoop
 skorpio — scorpion
 skot — shoot, shot, offshoot
@@ -1874,6 +1953,8 @@ slīm — slime, mucus
 slimb — crooked, wrong, off
 slinga — sling
 slink — link
+slīo — tench
+slīpan — to grind, whet, sharpen
 slippjan — to slip, slide
 slīster — lightning bolt
 slītan — to split, tear apart
@@ -1887,6 +1968,7 @@ smakkōn — to hit hard, to throw hard, to smack (hit)
 smal — small
 smalōn — to make smaller
 smalt — smalt, oil, fat, metal coating
+smanþi — flat, smooth, soft
 smauk — smoke
 smeltjan — to smelt, melt, liquefy
 smero — grease, fat
@@ -1900,6 +1982,8 @@ smiþþa — smithy, forge
 snaidjan — to cut, slice
 snaiwo — snow
 snako — snake
+sneggo — snail
+snegil — snail
 snel — nimble, quick, agile
 snīwan — to snow
 snīþan — to cut
@@ -1909,6 +1993,7 @@ sō — as, so, like
 sok — sock
 sōkjan — to seek, to look for
 sol — mud, soil
+sola — sole (of the foot)
 solari — attic; cellar; loft
 sōmi — seemly, compatible, fitting
 soppōn — to sop, soak up
@@ -1956,10 +2041,12 @@ sprōwan — to shake off; to spray
 spurjan — to feel, touch; to search
 spurnan — to kick, trample
 stain — stone
+stainīn — made of stone
 staka — stay, support, strut
 stakka — stake
 stal — position, place; status; market stall
 stāl — steel
+stālīn — made of steel
 stalljan — to put, place
 stallo — stallion
 stalo — stalk, rod
@@ -2008,6 +2095,7 @@ stōl — stool, throne, chair
 stollo — support, post
 stolt — proud, stiff
 stoppōn — to stop, halt; to stuff, cram
+stork — stork
 strakkjan — to stretch
 strāla — arrow
 strand — shore, beach
@@ -2031,6 +2119,7 @@ stunda — short period of time
 stunōn — to rumble, groan; to thunder, crash, make a loud sound
 sturjo — sturgeon
 sturm — storm
+sū — sow, pig
 sūft — sigh, lamentation
 sūftōn — to sigh
 sūgan — to suck
@@ -2227,6 +2316,7 @@ waigaro — much, a lot
 wainag — lamentable; little, few
 wainōn — to cry, lament, grieve
 wairda — woad, dye
+waiso — orphan
 waiwo — woe, grief, misery
 waiđa — pasture
 waiđanjan — to hunt, graze
@@ -2245,6 +2335,7 @@ walkan — to walk
 walkjan — to press. full, soak, crumple (cloth)
 wallan — to well up, boil
 walm — boiling, rising steam
+wals — catfish
 waltan — to roll, toss, turn
 walu — stick, rod
 wamba — womb, belly
@@ -2319,6 +2410,7 @@ werþōn — to estimate, value
 wesan — to be
 wester — west
 weƀan — to weave
+weƀari — weaver
 wī — → see ik — we (1pl nom)
 wiara — gold thread
 wīd — wide, broad
@@ -2337,6 +2429,7 @@ wīhsila — sour cherry
 wihslōn — to change, vary; to exchange, swap, trade
 wiht — creature, thing
 wildi — wild
+wilkjan — to wither
 willihelm — will-helmet (personal name)
 willikwemo — a wished-for guest or arrival, welcome
 willjan — to want
@@ -2363,12 +2456,14 @@ wirþjan — to value, esteem
 wīs — wise
 wîsa — manner, way
 wisa — meadow
+wisala — weasel
 wîsarm — guisarme (polearm with spearhead)
 wīsdōm — wise judgement, wisdom
 wīsjan — to show, indicate, point, instruct
 wisk — bundle of straw, hay, wisp
 wiskjan — to wisk, sweep away, clean
 wist — essence, being; food, substinence
+wisund — bison, wisent
 wisura — Weser
 wit — we two (archaic)
 wîtan — to lead, guide; to accuse, blame
@@ -2413,6 +2508,8 @@ wunda — wound
 wundōn — to wound
 wunnja — joy, delight
 wurd — fate, destiny
+wurht — deed, act
+wurhtjo — worker, workman
 wurkjan — to work, make
 wurm — serpent, snake, worm
 wurp — throw
@@ -2421,11 +2518,13 @@ wurtala — root
 zibolla — onion
 þâhi — loamy, clay-like
 þâho — clay
+þahs — badger
 þak — roof, cover
 þakisla — lid, cover
 þakkjan — to cover with a roof
 þan — when, at the time that; than (comparison)
 þanana — thence, from there
+þank — thought, mind, consideration, rememberance, gratitude, thanks
 þankfol — thankful, grateful
 þankjan — to think, perceive
 þankōn — to thank
@@ -2493,6 +2592,7 @@ zibolla — onion
 þuris — giant, monster
 þurri — dry
 þurst — thirst
+þurstig — thirsty
 þurstjan — to thirst
 þuruh — through
 þus — thus, in this way
