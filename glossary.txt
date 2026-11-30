@@ -1,4 +1,4 @@
-# Siegfried Lexicon — 2600 entries
+# Siegfried Lexicon — 2609 entries
 # headword — english
 
 abbat — abbot
@@ -75,6 +75,7 @@ anafang — embrace, grasp
 anattjan — to provoke, drive
 andbindan — unbind, loosen, set free
 ander — second, other
+andlang — along
 andlitti — form, appearance, face
 ando — spirit, zeal
 andōn — to be zealous; to be jealous
@@ -467,6 +468,7 @@ farah — piglet
 faran — to travel, fare
 farbannan — to ban, outlaw; to exile
 farbiudan — to forbid, prohibit, command against
+fardrīƀan — to drive away, drive out, expel
 fargetan — to lose hold of, to forget
 fargeƀan — to forgive, pardon; to give away, hand over
 farlaidjan — to lead astray
@@ -1124,6 +1126,7 @@ ju — → see þū — you, to you (2pl dat/acc)
 jugunþ — youth
 jûk — perch
 juk — yoke
+jukkjan — to itch
 jung — young
 jungiling — youngling, youngster, young man
 juwar — your (plural), youse (possessive) (2plu gen)
@@ -1177,6 +1180,7 @@ kind — child
 kinni — chin, cheek
 kippjan — to peck open an egg, to crack open
 kirika — church
+kirnjan — to churn
 kirsa — cherry
 kista — (treasure) chest, box
 kitiska — apple core, kernel, seed, little sprouter
@@ -1381,6 +1385,7 @@ listig — skillful, clever; cunning, sly
 listja — barrier, wall
 liuben — to love
 liud — people, nation
+liuni — almost
 liuþ — song, lied, lay
 liþ — bend, joint, body part, limb, member
 līþan — to go, pass; to suffer loss
@@ -1967,9 +1972,10 @@ smakkjan — to taste
 smakkōn — to hit hard, to throw hard, to smack (hit)
 smal — small
 smalōn — to make smaller
-smalt — smalt, oil, fat, metal coating
+smalt — smalt, oil, fat, lard, metal coating
 smanþi — flat, smooth, soft
 smauk — smoke
+smeltan — to melt
 smeltjan — to smelt, melt, liquefy
 smero — grease, fat
 smertan — to hurt
@@ -2113,6 +2119,7 @@ strīdan — to contend, dispute, quarrel, argue; to fight, battle
 strîkan — to stroke, rub
 strunk — tree trunk, stalk (plant)
 strunt — dirt, filth; dung, feces
+stukki — stump, piece
 stumm — mute, silent
 stump — stump
 stunda — short period of time
@@ -2146,6 +2153,7 @@ sûr — sour, acidic
 swāger — brother-in-law
 swaipan — to sweep, wrap
 swait — sweat; blood
+swaitjan — to sweat
 swalīk — such, that kind of, that sort of
 swalwa — swallow (bird)
 swamm — sponge, mushroom, fungus
@@ -2368,6 +2376,7 @@ warōn — to watch, protect
 warp — warp
 wasa — paternal aunt
 wasal — sudden downpour; fistula
+waskan — to wash
 waskōn — to wash
 waso — sod, soggy ground; meadow, field
 wastil — cake
