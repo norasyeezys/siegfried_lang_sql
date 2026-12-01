@@ -1,4 +1,4 @@
-# Siegfried Lexicon — 2609 entries
+# Siegfried Lexicon — 2615 entries
 # headword — english
 
 abbat — abbot
@@ -116,6 +116,7 @@ ask — ash tree
 aska — ash, ashes
 aspa — aspen
 ast — branch
+at — at, toward, to
 attilo — Attila the Hun, Etzel
 aud — wealth, riches, property
 audi — wasteland; empty, desolate
@@ -126,7 +127,7 @@ augahlid — eyelid
 auhaim — maternal uncle
 auhaimessunu — maternal uncle's son, cousin
 auja — river island, marsh, floodplain. One word for a floodplain, lowland riverine region where water rises and falls
-auk — also, too
+auk — also, too; even
 aura — ear
 aurhring — earring
 aust — east
@@ -212,6 +213,7 @@ biddjan — to ask, request, pray for
 bifelhan — to recommend, advise; to entrust, confide; to order, command
 biginnan — to begin
 bigraƀan — to bury, inter
+bikennjan — to get to know, to recognize
 biliþjan — to form, represent
 bilīƀan — to stay, remain
 billi — axe
@@ -1169,6 +1171,7 @@ kembjan — to comb
 kemis — shirt, tunic
 kempjan — to battle, campaign
 kēn — torch wood
+kennjan — to know, to be aware of
 kerana — butter churn
 kerjan — to turn, direct; to turn around. return; to sweep
 kerƀan — to cut, carve
@@ -1359,6 +1362,7 @@ leuht — light
 leuhtfat — lamp, lantern (literal: light-container)
 leusan — to lose, to cease to have
 leuƀ — dear, beloved
+leuƀōr — rather
 lēwo — lion
 leþer — leather
 leƀendīg — alive
@@ -2368,6 +2372,7 @@ warg — outlaw, criminal
 warga — pus
 wārhaid — truth
 warjan — to ward off, defend against
+wārlīko — truly, really, verily
 warm — warm (temperature)
 warmjan — to warm, to heat
 warmmōs — warm porridge
@@ -2492,6 +2497,7 @@ wīƀ — woman, wife
 wōd — fury, possession
 wōdan — Wotan, Odin
 wōdansdag — Wednesday (literal: Wotan's day)
+wōl — disaster, ruin
 wolf — wolf
 wolfgair — wolf-spear (personal name)
 wolkon — cloud
