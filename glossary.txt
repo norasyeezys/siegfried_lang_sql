@@ -1,4 +1,4 @@
-# Siegfried Lexicon — 2615 entries
+# Siegfried Lexicon — 2618 entries
 # headword — english
 
 abbat — abbot
@@ -1868,6 +1868,7 @@ skakkja — stilt
 skala — shell
 skalja — scale, shell
 skalmberg — sheath (for a sword)
+skanda — shame, disgrace
 skandjan — to insult, disgrace, put to shame
 skankjo — cupbearer
 skap — shape
@@ -2379,6 +2380,7 @@ warmmōs — warm porridge
 warnjan — to warn, caution,; to den,
 warōn — to watch, protect
 warp — warp
+wart — wart
 wasa — paternal aunt
 wasal — sudden downpour; fistula
 waskan — to wash
@@ -2429,6 +2431,7 @@ wī — → see ik — we (1pl nom)
 wiara — gold thread
 wīd — wide, broad
 wīdjan — to widen
+wīdo — widely, far and wide
 widu — wood
 widuhoppa — hoopoe (bird)
 widuwa — widow
@@ -2555,7 +2558,7 @@ zibolla — onion
 þauh — though, on the contrary, nevertheless
 þaujan — to thaw
 þē — the (masculine article)
-þegen — retainer, follower, servant
+þegen — retainer, follower, servant; warrior, man, hero
 þēhsala — adze
 þese — this
 þeu — servant, slave
