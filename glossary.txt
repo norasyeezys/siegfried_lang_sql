@@ -1,4 +1,4 @@
-# Siegfried Lexicon — 2618 entries
+# Siegfried Lexicon — 2628 entries
 # headword — english
 
 abbat — abbot
@@ -118,6 +118,7 @@ aspa — aspen
 ast — branch
 at — at, toward, to
 attilo — Attila the Hun, Etzel
+au — oh, ah
 aud — wealth, riches, property
 audi — wasteland; empty, desolate
 audoaker — riches-awake (personal name)
@@ -355,6 +356,7 @@ dintjan — to move back and forth
 disk — disk
 diup — deep
 diur — animal
+diuri — dear, precious, valuable, expensive
 diuta — Deutz (in Cologne)
 diuƀal — devil
 dohter — daughter
@@ -379,6 +381,8 @@ dreusan — to fall
 drinkan — to drink
 drīƀan — to drive, push, compel to go
 drōr — blood, liquid
+drōƀi — turbid, disturbed
+drōƀjan — to trouble, disturb
 drūgi — dry
 druht — band of retainers, troop
 druhtin — lord, Lord
@@ -1453,6 +1457,7 @@ malt — weak, soft, mild
 malt — malt
 man — man
 manag — many
+managfald — various, diverse, manifold
 manahaid — manhood, manliness
 manalīko — image, portrait, humanlike figure
 mandala — almond, almond tree
@@ -1467,6 +1472,7 @@ mārewig — famous-battle (personal name)
 marg — marrow
 marh — horse
 marhskalk — marshal, high ranking officer
+māri — story, tale; message; famous
 marisk — marsh, swamp
 marka — boundary, border, mark
 markjan — to mark, designate
@@ -1914,6 +1920,7 @@ skiuhjan — to dread, shun, avoid
 skiuƀan — to push, drive
 skīƀa — slice, disk
 skōh — shoe
+skōla — school
 skop — poet
 skōpa — scoop
 skorpio — scorpion
@@ -2053,6 +2060,7 @@ spurjan — to feel, touch; to search
 spurnan — to kick, trample
 stain — stone
 stainīn — made of stone
+stainjan — to furnish with stones, to pelt with stones
 staka — stay, support, strut
 stakka — stake
 stal — position, place; status; market stall
@@ -2074,6 +2082,7 @@ stappōn — to step
 stapul — pillar, post; basis, foundation; marketplace
 starēn — to stare, gaze
 stark — stiff, stark, strong
+starki — strength, fortitude, power
 starkjan — to strengthen, make stronger
 staup — mug
 staur — destruction, disturbance
@@ -2117,6 +2126,7 @@ stratiburg — Strasbourg (Literal: Fortress of Roads)
 strau — straw
 straum — stream
 strengi — stiff, rigid; strict; strong, firm
+strengiþa — strength
 strengjan — to fasten with string, bind tight
 streup — stirrup
 strīd — battle, fight, conflict, uprising
