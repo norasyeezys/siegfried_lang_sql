@@ -7,8 +7,14 @@ classdef FrankishGenerator < handle
     %   r  = fr.command('fetch sword');                  % sovereignty's commands
     %
     % Native twin of python/frankish.py; both read data/grammar.json. An intent is a
-    % JSON string or the struct jsondecode makes of it. Impossible intents raise
+    % JSON string or the struct frk_json makes of it. Impossible intents raise
     % 'Frankish:cannot'. The database is opened read-only.
+    %
+    % Runs in R2012b and later, without toolboxes. The source is plain ASCII, because old
+    % versions read it in the computer's own encoding; letters beyond it are char(code):
+    %   254 thorn (th)   257 275 299 333 363 = a e i o u with macron (long)
+    %   226 234 238 244 251 = a e i o u with circumflex   384 b with stroke
+    %   IPA: 720 long  712 stress  952 theta  946 beta  240 eth  611 gamma  331 ng
 
     properties (SetAccess = private)
         g               % grammar tables
@@ -23,11 +29,11 @@ classdef FrankishGenerator < handle
     end
 
     properties (Constant, Hidden)
-        V = 'aāâeēêëiīîoōôuūû'
+        V = ['a' char([257 226]) 'e' char([275 234 235]) 'i' char([299 238]) 'o' char([333 244]) 'u' char([363 251])]
         CASES = {'nom','gen','dat','acc'}
-        IPAV = 'aeiouɛɔyøɑ'
-        VOICED = 'aeiouɛɔyøɑbdgɣβðmnŋlrwjʝ'
-        FRONT = 'ieɛyø'
+        IPAV = ['aeiou' char([603 596]) 'y' char([248 593])]
+        VOICED = ['aeiou' char([603 596]) 'y' char([248 593]) 'bdg' char([611 946 240]) 'mn' char(331) 'lrwj' char(669)]
+        FRONT = ['ie' char(603) 'y' char(248)]
     end
 
     methods
@@ -35,14 +41,14 @@ classdef FrankishGenerator < handle
             here = fileparts(mfilename('fullpath'));
             o.dataDir = fullfile(here, '..', 'data');
             p = inputParser;
-            p.addParameter('register', 'full');
-            p.addParameter('db', fullfile(here, '..', '..', 'siegfried_lang.sqlite'));
+            p.addParamValue('register', 'full');
+            p.addParamValue('db', fullfile(here, '..', '..', 'siegfried_lang.sqlite'));
             p.parse(varargin{:});
             o.register = char(p.Results.register);
             if ~ismember(o.register, {'full','plain'})
                 o.fail('register must be ''full'' or ''plain''');
             end
-            o.g = jsondecode(fileread(fullfile(o.dataDir, 'grammar.json'), 'Encoding', 'UTF-8'));
+            o.g = frk_json(frk_read(fullfile(o.dataDir, 'grammar.json')));
             for k = {'pronoun','pronoun_preferred','possessive_stem','variants','prep','resume','indefinite'}
                 m = containers.Map('KeyType','char','ValueType','any');
                 for row = o.g.(k{1})(:)'
@@ -50,14 +56,14 @@ classdef FrankishGenerator < handle
                 end
                 o.g.(k{1}) = m;
             end
-            opt = jsondecode(fileread(fullfile(o.dataDir, 'options.json'), 'Encoding', 'UTF-8'));
+            opt = frk_json(frk_read(fullfile(o.dataDir, 'options.json')));
             o.places = opt.places; o.values = opt.values;
             o.load(char(p.Results.db));
         end
 
         function r = generate(o, intent)
-            if ischar(intent) || isstring(intent)
-                intent = jsondecode(char(intent));
+            if ~isstruct(intent) && ~iscell(intent)
+                intent = frk_json(char(intent));
             end
             o.check(intent);
             r = struct('frankish','', 'phonemic','', 'phonetic','', 'words',{{}});
@@ -92,7 +98,7 @@ classdef FrankishGenerator < handle
                     narrow{end+1} = o.show(o.phonetic(t.segs), t.stress); %#ok<AGROW>
                     r.words{end+1} = rmfield(t, {'segs','stress'});
                 end
-                if ~isempty(text), text(1) = upper(text(1)); end
+                if ~isempty(text), text(1) = o.capital(text(1)); end
                 text = [text stop]; %#ok<AGROW>
                 if isempty(r.frankish)
                     s1 = ''; s2 = '';
@@ -100,14 +106,14 @@ classdef FrankishGenerator < handle
                     s1 = ' '; s2 = ' | ';
                 end
                 r.frankish = [r.frankish s1 text];
-                r.phonemic = [r.phonemic s2 strjoin(broad, ' ')];
-                r.phonetic = [r.phonetic s2 strjoin(narrow, ' ')];
+                r.phonemic = [r.phonemic s2 frk_join(broad, ' ')];
+                r.phonetic = [r.phonetic s2 frk_join(narrow, ' ')];
             end
         end
 
         function r = command(o, text)
             % One of sovereignty's decisions -> what Siegfried says.
-            rows = o.aslist(jsondecode(fileread(fullfile(o.dataDir, 'sovereign_commands.json'), 'Encoding', 'UTF-8')));
+            rows = o.aslist(frk_json(frk_read(fullfile(o.dataDir, 'sovereign_commands.json'))));
             for row = rows
                 if strcmp(row{1}.command, strtrim(char(text)))
                     r = o.generate(row{1}.intent);
@@ -122,7 +128,7 @@ classdef FrankishGenerator < handle
             % Refuse options the generator would otherwise ignore.
             bad = {};
             for c = o.aslist(intent), bad = [bad o.checkClause(c{1}, 'sentence')]; end %#ok<AGROW>
-            if ~isempty(bad), o.fail('%s', strjoin(bad, '; ')); end
+            if ~isempty(bad), o.fail('%s', frk_join(bad, '; ')); end
         end
 
         function bad = checkKeys(o, x, place)
@@ -132,7 +138,7 @@ classdef FrankishGenerator < handle
                 if ismember(k, here.options)
                     i = find(strcmp({o.values.option}, k), 1);
                     if ~isempty(i) && ischar(v) && ~ismember(v, o.values(i).values)
-                        bad{end+1} = sprintf('"%s" cannot be "%s" (choose from: %s)', k, v, strjoin(o.values(i).values', ', ')); %#ok<AGROW>
+                        bad{end+1} = sprintf('"%s" cannot be "%s" (choose from: %s)', k, v, frk_join(o.values(i).values', ', ')); %#ok<AGROW>
                     end
                     continue
                 end
@@ -146,7 +152,7 @@ classdef FrankishGenerator < handle
                 elseif ~isempty(near)
                     hint = sprintf('did you mean "%s"?', near);
                 else
-                    hint = ['choose from: ' strjoin(here.options', ', ')];
+                    hint = ['choose from: ' frk_join(here.options', ', ')];
                     for q = o.places(:)'
                         near = o.nearest(k, q.options);
                         if ~isempty(near), hint = sprintf('did you mean "%s", in %s?', near, q.label); break, end
@@ -245,13 +251,13 @@ classdef FrankishGenerator < handle
                 return
             end
             [tbl, stems] = o.verbStems(w);
-            parts = strsplit(o.g.verb.(tbl).(slot), '+', 'CollapseDelimiters', false);
+            parts = regexp(o.g.verb.(tbl).(slot), '\+', 'split');
             form = [stems.(parts{1}) parts{2}];
             if strcmp(slot, 'past_part') && o.prefixLen(w) == 0
                 form = ['ga' form];
             end
             how = tbl;
-            if startsWith(tbl, 'strong'), how = [tbl ' ' w.gender_class]; end
+            if frk_starts(tbl, 'strong'), how = [tbl ' ' w.gender_class]; end
         end
 
         function got = cell(~, w, name)
@@ -266,20 +272,18 @@ classdef FrankishGenerator < handle
     methods (Access = private)
         % ------------------------------------------------------------ loading
         function load(o, db)
-            con = sqlite(db, 'readonly');
-            done = onCleanup(@() close(con));
-            info = fetch(con, 'SELECT name FROM pragma_table_info(''words'')');
-            cols = cellstr(info.name)';
-            sel = strjoin(cellfun(@(c) sprintf('IFNULL(CAST(w.%s AS TEXT),'''') AS %s', c, c), cols, 'UniformOutput', false), ', ');
-            t = fetch(con, ['SELECT ' sel ', IFNULL((SELECT english FROM translations t WHERE t.word_id=w.id ' ...
-                'ORDER BY t.id LIMIT 1),'''') AS english FROM words w ORDER BY w.id']);
-            names = t.Properties.VariableNames;
-            vals = cell(height(t), numel(names)); %#ok<CPROPLC>
-            for k = 1:numel(names)
-                x = t.(names{k}); x = string(x); x(ismissing(x)) = "";
-                vals(:, k) = cellstr(strtrim(x));
+            o.words = frk_sqlite(db, 'words');
+            tr = frk_sqlite(db, 'translations');             % in id order: the first meaning counts
+            [o.words.english] = deal('');
+            first = containers.Map('KeyType','char','ValueType','any');
+            for i = 1:numel(tr)
+                if ~isKey(first, tr(i).word_id), first(tr(i).word_id) = tr(i).english; end
             end
-            o.words = cell2struct(vals, names, 2);
+            names = fieldnames(o.words); vals = strtrim(struct2cell(o.words));
+            for i = 1:numel(o.words)
+                if isKey(first, o.words(i).id), vals{end, i} = strtrim(first(o.words(i).id)); end
+            end
+            o.words = cell2struct(vals, names, 1);
             o.byHead = containers.Map('KeyType','char','ValueType','any');
             o.byId = containers.Map('KeyType','double','ValueType','double');
             for i = 1:numel(o.words)
@@ -288,13 +292,13 @@ classdef FrankishGenerator < handle
                 if isKey(o.byHead, h), o.byHead(h) = [o.byHead(h) i]; else, o.byHead(h) = i; end
                 o.byId(o.words(i).id) = i;
             end
-            rules = fetch(con, 'SELECT id, description FROM grammar_rules WHERE id IN (1,2) ORDER BY id');
+            rules = frk_sqlite(db, 'grammar_rules'); rid = {rules.id};
             o.nounClasses = containers.Map('KeyType','char','ValueType','any');
             for f = fieldnames(o.g.noun)'
                 o.nounClasses(f{1}) = o.g.noun.(f{1});
             end
-            o.nounClasses('m_C') = struct('strip', 0, 'suf', {o.ruleEndings(char(rules.description(1)))}, 'src', 'grammar rule 1');
-            o.nounClasses('m_u') = struct('strip', 1, 'suf', {o.ruleEndings(char(rules.description(2)))}, 'src', 'grammar rule 2');
+            o.nounClasses('m_C') = struct('strip', 0, 'suf', {o.ruleEndings(rules(strcmp(rid, '1')).description)}, 'src', 'grammar rule 1');
+            o.nounClasses('m_u') = struct('strip', 1, 'suf', {o.ruleEndings(rules(strcmp(rid, '2')).description)}, 'src', 'grammar rule 2');
         end
 
         function suf = ruleEndings(o, text)
@@ -302,20 +306,20 @@ classdef FrankishGenerator < handle
             suf = cell(numel(o.g.slots), 1); %#ok<CPROPLC>
             for t = m
                 e = t{1}{3};
-                if strcmp(e, '∅'), e = ''; end
+                if strcmp(e, char(8709)), e = ''; end
                 suf{strcmp(o.g.slots, [t{1}{1} '_' t{1}{2}])} = e;
             end
         end
 
         % ------------------------------------------------------------ lexicon
         function w = lookup(o, lemma, kinds)
-            if startsWith(lemma, '#')
+            if frk_starts(lemma, '#')
                 id = str2double(lemma(2:end));
                 if isnan(id) || ~isKey(o.byId, id), o.fail('no word with id %s', lemma); end
                 w = o.words(o.byId(id));
                 return
             end
-            if startsWith(lemma, 'en:')
+            if frk_starts(lemma, 'en:')
                 want = lower(lemma(4:end));
                 hit = [];
                 for i = find(ismember({o.words.pos}, kinds))
@@ -325,21 +329,21 @@ classdef FrankishGenerator < handle
                 if numel(hit) ~= 1
                     list = arrayfun(@(i) sprintf('%s #%d', o.words(i).headword, o.words(i).id), hit, 'UniformOutput', false);
                     if isempty(list), list = {'none'}; end
-                    o.fail('''%s'' has %d matches: %s', lemma, numel(hit), strjoin(list, ', '));
+                    o.fail('''%s'' has %d matches: %s', lemma, numel(hit), frk_join(list, ', '));
                 end
                 w = o.words(hit);
                 return
             end
             hit = [];
             if ~isKey(o.byHead, lemma)      % the lexicon writes long vowels with a macron
-                from = 'âêîôû'; to = 'āēīōū';
+                from = char([226 234 238 244 251]); to = char([257 275 299 333 363]);
                 for i = 1:5, lemma(lemma == from(i)) = to(i); end
             end
             if isKey(o.byHead, lemma)
                 hit = o.byHead(lemma);
                 hit = hit(ismember({o.words(hit).pos}, kinds));
             end
-            if isempty(hit), o.fail('''%s'' is not in the lexicon as %s', lemma, strjoin(kinds, '/')); end
+            if isempty(hit), o.fail('''%s'' is not in the lexicon as %s', lemma, frk_join(kinds, '/')); end
             for i = hit                     % homonyms: prefer one with a stored paradigm
                 w = o.words(i);
                 if ~isempty(w.gen_sg) || ~isempty(w.pres_3sg) || ~isempty(w.adj_masc_acc), return, end
@@ -362,9 +366,9 @@ classdef FrankishGenerator < handle
         end
 
         function n = prefixLen(~, w)
-            ipa = strrep(strip(w.ipa, '/'), 'ˈ', '''');
+            ipa = strrep(regexprep(w.ipa, '^/+|/+$', ''), char(712), '''');
             k = find(ipa == '''', 1);
-            if isempty(k) || k == 1, n = 0; else, n = numel(strrep(ipa(1:k-1), 'ː', '')); end
+            if isempty(k) || k == 1, n = 0; else, n = numel(strrep(ipa(1:k-1), char(720), '')); end
         end
 
         function t = noun(o, w, casus, num, afterArticle)
@@ -375,8 +379,8 @@ classdef FrankishGenerator < handle
                 t = o.tok(w, got{1}, slot, 'stored', got(2:end));
                 return
             end
-            for k = o.g.kin(:)'              % steupmōder declines like mōder
-                if ~strcmp(w.headword, k{1}) && endsWith(w.headword, k{1})
+            for k = o.g.kin(:)'              % steupmoder declines like moder
+                if ~strcmp(w.headword, k{1}) && frk_ends(w.headword, k{1})
                     ix = o.byHead(k{1});
                     got = o.cell(o.words(ix(1)), slot);
                     if ~isempty(got)
@@ -391,22 +395,22 @@ classdef FrankishGenerator < handle
 
         function [tbl, s] = verbStems(o, w)
             inf = w.headword; cls = w.gender_class; v0 = o.V;
-            if endsWith(inf, 'ōn') || (endsWith(inf, 'on') && contains(cls, 'Weak'))
+            if frk_ends(inf, [char(333) 'n']) || (frk_ends(inf, 'on') && ~isempty(strfind(cls, 'Weak')))
                 tbl = 'weak2'; s = struct('P', inf(1:end-2)); return
             end
-            if endsWith(inf, 'ēn')
+            if frk_ends(inf, [char(275) 'n'])
                 tbl = 'weak3'; s = struct('P', inf(1:end-2)); return
             end
-            m = regexp(inf, '^(.*?)(jan|ian|an|en)$', 'tokens', 'once', 'emptymatch');
+            m = regexp(inf, '^(.*?)(jan|ian|an|en)$', 'tokens', 'once');
             if isempty(m) || ismember(cls, {'Irregular','Preterite-Present'})
                 o.fail('''%s'' has no stored paradigm and no pattern to derive one from', inf);
             end
             root = m{1}; jan = ismember(m{2}, {'jan','ian'});
-            if contains(cls, 'Weak') || (isempty(cls) && jan)
+            if ~isempty(strfind(cls, 'Weak')) || (isempty(cls) && jan)
                 hit = @(p) ~isempty(regexp(root, p, 'once'));
-                if hit(['[' v0 ']{2}[lmnrd]$|[āēīōūâêîôû][lmnrd]$']) || hit(['[^' v0 ']d$'])
+                if hit(['[' v0 [']{2}[lmnrd]$|[' char([257 275 299 333 363 226 234 238 244 251]) '][lmnrd]$']]) || hit(['[^' v0 ']d$'])
                     past = [root 'd'];
-                elseif hit(['([' v0 ']{2}|[āēīōūâêîôû])[sh]$'])
+                elseif hit(['([' v0 [']{2}|[' char([257 275 299 333 363 226 234 238 244 251]) '])[sh]$']])
                     past = [root 't'];
                 else
                     past = [root 'id'];
@@ -416,14 +420,14 @@ classdef FrankishGenerator < handle
             k = regexp(cls, '^Class (III|II|IV|I|VII|VI|V) Strong$', 'tokens', 'once');
             if isempty(k), o.fail('''%s'' has no conjugation class recorded; refusing to guess', inf); end
             k = k{1}; n = o.prefixLen(w);
-            m = regexp(root(n+1:end), ['^(.*?)([' v0 ']+)([^' v0 ']*)$'], 'tokens', 'once', 'emptymatch');
+            m = regexp(root(n+1:end), ['^(.*?)([' v0 ']+)([^' v0 ']*)$'], 'tokens', 'once');
             if isempty(m), o.fail('cannot find the root vowel of ''%s''', inf); end
             on = [root(1:n) m{1}]; v = m{2}; co = m{3};
             one = co; if jan, one = o.degem(co); end
             P = root; S = []; L = []; B = []; I = [];
-            if strcmp(k,'I') && ismember(v, {'ī','î'})
+            if strcmp(k,'I') && ismember(v, {char(299),char(238)})
                 I = root; S = [on 'ai' co]; L = [on 'i' co]; B = L;
-            elseif strcmp(k,'II') && ismember(v, {'eu','iu','io','ū','û'})
+            elseif strcmp(k,'II') && ismember(v, {'eu','iu','io',char(363),char(251)})
                 iv = v; if strcmp(v,'eu'), iv = 'iu'; end
                 I = [on iv co]; S = [on 'au' co]; L = [on 'u' co]; B = [on 'o' co];
             elseif strcmp(k,'III') && ismember(v, {'e','i'}) && ~isempty(co)
@@ -431,17 +435,17 @@ classdef FrankishGenerator < handle
                 if strcmp(co,'mm'), S = [on 'am']; else, S = [on 'a' co]; end
                 if any(co(1) == 'mn'), B = [on 'u' co]; else, B = [on 'o' co]; end
             elseif ismember(k, {'IV','V'}) && ismember(v, {'e','i'}) && ~isempty(co)
-                I = [on 'i' one]; S = [on 'a' one]; L = [on 'ā' one];
+                I = [on 'i' one]; S = [on 'a' one]; L = [on char(257) one];
                 if strcmp(k,'IV'), B = [on 'o' one]; else, B = [on 'e' one]; end
             elseif strcmp(k,'VI') && ismember(v, {'a','e'}) && ~isempty(co)
-                I = [on 'e' one]; S = [on 'ō' one]; L = S; B = [on 'a' one];
-            elseif strcmp(k,'VII') && ismember(v, {'a','ā','ai','au','ō'})
+                I = [on 'e' one]; S = [on char(333) one]; L = S; B = [on 'a' one];
+            elseif strcmp(k,'VII') && ismember(v, {'a',char(257),'ai','au',char(333)})
                 if isempty(co) || strcmp(co,'j')
-                    S = [on 'ēu'];
-                elseif ismember(v, {'au','ō'})
+                    S = [on [char(275) 'u']];
+                elseif ismember(v, {'au',char(333)})
                     S = [on 'eu' o.degem(co)];
                 else
-                    S = [on 'ē' o.degem(co)];
+                    S = [on char(275) o.degem(co)];
                 end
                 I = root; L = S; B = root;
             end
@@ -459,7 +463,7 @@ classdef FrankishGenerator < handle
                 [form, how] = o.deriveVerb(w, slot);
                 alts = {}; prov = ['derived: ' how];
             end
-            if strcmp(slot, 'pres_3sg') && contains(w.gender_class, {'Weak','Strong'}) && ...
+            if strcmp(slot, 'pres_3sg') && ~isempty(regexp(w.gender_class, 'Weak|Strong', 'once')) && ...
                     ~isempty(regexp(form, ['[' o.V '][td]$'], 'once'))
                 if form(end) == 't', x = 'd'; else, x = 't'; end
                 alts{end+1} = [form(1:end-1) x];
@@ -525,15 +529,15 @@ classdef FrankishGenerator < handle
         function t = article(o, casus, gen, num)
             slot = [casus '_' num];
             if strcmp(o.register, 'plain')
-                head = 'þē';
-                if gen == 'n' && strcmp(num,'sg') && ismember(casus, {'nom','acc'}), head = 'þat'; end
+                head = char([254 275]);
+                if gen == 'n' && strcmp(num,'sg') && ismember(casus, {'nom','acc'}), head = [char(254) 'at']; end
                 t = o.tok(o.lookup(head, {'article'}), head, slot, 'plain register', {});
                 return
             end
             switch gen
-                case 'm', head = 'þē';
-                case 'f', head = 'þiu';
-                case 'n', head = 'þat';
+                case 'm', head = char([254 275]);
+                case 'f', head = [char(254) 'iu'];
+                case 'n', head = [char(254) 'at'];
             end
             w = o.lookup(head, {'article'});
             got = o.cell(w, slot);
@@ -602,14 +606,14 @@ classdef FrankishGenerator < handle
                 return
             end
             if isfield(x, 'wh')
-                if ~ismember(casus, {'nom','acc'}) || (strcmp(x.wh, 'hwē') && ~strcmp(casus, 'nom'))
+                if ~ismember(casus, {'nom','acc'}) || (strcmp(x.wh, ['hw' char(275)]) && ~strcmp(casus, 'nom'))
                     o.fail('the lexicon records no %s of ''%s''', casus, x.wh);
                 end
                 out = {o.plainword(x.wh, {'pronoun'})}; isWh = true;
                 return
             end
             if isfield(x, 'that')
-                w = o.lookup('þat', {'article'}); slot = [casus '_sg']; got = o.cell(w, slot);
+                w = o.lookup([char(254) 'at'], {'article'}); slot = [casus '_sg']; got = o.cell(w, slot);
                 out = {o.tok(w, got{1}, slot, 'stored', {})}; isPro = true;
                 return
             end
@@ -619,12 +623,12 @@ classdef FrankishGenerator < handle
                 p = o.g.indefinite(x.n); gen = p{2}; may = {'n','casus','rel'};
                 if strcmp(p{1}, 'pronoun'), may{end+1} = 'adj'; end
                 extra = setdiff(fieldnames(x)', may, 'stable');
-                tip = ''; if ismember('adj', extra), tip = ' (say nain gōd man, or nain with rel: nain, þe gōd ist)'; end
-                if ~isempty(extra), o.fail('''%s'' stands alone; it cannot take %s%s', x.n, strjoin(extra, ', '), tip); end
+                tip = ''; if ismember('adj', extra), tip = [' (say nain g' char(333) 'd man, or nain with rel: nain, ' char(254) 'e g' char(333) 'd ist)']; end
+                if ~isempty(extra), o.fail('''%s'' stands alone; it cannot take %s%s', x.n, frk_join(extra, ', '), tip); end
                 w = o.lookup(x.n, p(1));
                 if strcmp(p{1}, 'pronoun'), out = {o.noun(w, casus, 'sg', false)};
                 else, out = {o.adjective(w, casus, gen, 'sg', false, '', false)}; end
-                for a = o.aslist(o.get(x, 'adj', []))      % niuwiht gōdes 'nothing (of) good'
+                for a = o.aslist(o.get(x, 'adj', []))      % niuwiht godes 'nothing (of) good'
                     a = a{1}; %#ok<FXSET>
                     if ischar(a), a = struct('adj', a); end %#ok<FXSET>
                     if ~isfield(a, 'adj') || ~strcmp(o.get(a, 'deg', 'comp'), 'comp'), o.fail('''%s'' takes only plain adjectives and comparatives', x.n); end
@@ -644,7 +648,7 @@ classdef FrankishGenerator < handle
                 w = o.lookup(x.n, {'noun','name'});
             catch first
                 try
-                    w = o.lookup(x.n, {'adjective'});   % þat dunkal 'the dark'
+                    w = o.lookup(x.n, {'adjective'});   % that dunkal 'the dark'
                 catch
                     rethrow(first);
                 end
@@ -657,7 +661,7 @@ classdef FrankishGenerator < handle
                 out{end+1} = o.article(casus, gen, num); weak = true; art = true;
             elseif ~isempty(det)
                 out{end+1} = o.adjective(o.lookup(det, {'determiner','number'}), casus, gen, num, false, '', false);
-                isWh = ismember(det, {'hwelīk','hweþar'});
+                isWh = ismember(det, {['hwel' char(299) 'k'],['hwe' char(254) 'ar']});
             end
             post = {};
             if isfield(x, 'poss')
@@ -671,7 +675,7 @@ classdef FrankishGenerator < handle
             ncase = casus;
             if isfield(x, 'num')
                 out{end+1} = o.plainword(x.num, {'number'}); num = 'pl';
-                if endsWith(x.num, 'tig') || strcmp(x.num, 'hund'), ncase = 'gen'; end   % twenty *of* coins
+                if frk_ends(x.num, 'tig') || strcmp(x.num, 'hund'), ncase = 'gen'; end   % twenty *of* coins
             end
             for a = o.aslist(o.get(x, 'adj', []))
                 a = a{1}; %#ok<FXSET>
@@ -704,7 +708,7 @@ classdef FrankishGenerator < handle
 
         function out = relative(o, c, gen, num)
             neut = gen == 'n' && strcmp(num, 'sg');
-            if neut, head = 'þat'; form = 'þat'; else, head = 'þē'; form = 'þe'; end
+            if neut, head = [char(254) 'at']; form = [char(254) 'at']; else, head = char([254 275]); form = [char(254) 'e']; end
             lead = o.tok(o.lookup(head, {'article'}), form, 'relative', 'grammar rule 13', {});
             silent = '';
             if o.isrel(c, 'subj')
@@ -766,15 +770,15 @@ classdef FrankishGenerator < handle
                 if i > 1, out{end+1} = o.plainword('endi', {'conjunction'}); end %#ok<AGROW>
                 out{end+1} = o.adjective(o.lookup(list{i}, {'adjective'}), 'nom', 'm', 'sg', false, o.get(p, 'deg', ''), true); %#ok<AGROW>
             end
-            if isfield(p, 'than'), out = [out {o.plainword('þan', {'conjunction'})} o.np(p.than, 'nom')]; end
+            if isfield(p, 'than'), out = [out {o.plainword([char(254) 'an'], {'conjunction'})} o.np(p.than, 'nom')]; end
         end
 
         % ------------------------------------------------------------- clause
         function out = clause(o, c, subordinate, person, fronted, content)
             % Rule 13: V2 in main clauses, verb-final in subordinate ones.
-            % content = the object of know, say, ask ...: opened by its question word, by oƀ
-            % 'whether' if it is a question without one, and otherwise by þat. content is 2 when
-            % the main verb is negated: then 'whether' takes the subjunctive (ni weit oƀ ... sī).
+            % content = the object of know, say, ask ...: opened by its question word, by ob
+            % 'whether' if it is a question without one, and otherwise by that. content is 2 when
+            % the main verb is negated: then 'whether' takes the subjunctive (ni weit ob ... si).
             if nargin < 6, content = 0; end
             kind = o.get(c, 'type', 'statement');
             parts = struct(); whs = {};
@@ -811,7 +815,7 @@ classdef FrankishGenerator < handle
 
             if ~isfield(c, 'verb'), o.fail('the intent has no verb'); end
             main = o.lookup(c.verb, {'verb'});
-            num = 'sg'; if contains(person, 'pl'), num = 'pl'; end
+            num = 'sg'; if ~isempty(strfind(person, 'pl')), num = 'pl'; end
             if strcmp(kind, 'command')
                 slot = ['imp_' num];
             else
@@ -858,9 +862,9 @@ classdef FrankishGenerator < handle
                 if content && ~isempty(whs)
                     out = parts.(front);
                 elseif content && strcmp(kind, 'question')
-                    out = {o.plainword('oƀ', {'conjunction'})};
+                    out = {o.plainword(['o' char(384)], {'conjunction'})};
                 elseif content
-                    out = {o.plainword('þat', {'article'})};
+                    out = {o.plainword([char(254) 'at'], {'article'})};
                 end
                 out = [out pick([{'subj'} prons full {'pred'} advs]) aci rest finite];
             else
@@ -926,10 +930,10 @@ classdef FrankishGenerator < handle
 
         % ---------------------------------------------------------- phonology
         function [segs, stress] = phonemic(o, form, w)
-            form = lower(form); head = lower(w.headword);
-            if startsWith(form, 'ga') && ~startsWith(head, 'ga') && numel(form) > 4
+            form = o.small(form); head = o.small(w.headword);
+            if frk_starts(form, 'ga') && ~frk_starts(head, 'ga') && numel(form) > 4
                 [segs, stress] = o.phonemic(form(3:end), w);
-                segs = [{'ɣ','a'} segs]; stress = max(stress, 1) + 2;
+                segs = [{char(611),'a'} segs]; stress = max(stress, 1) + 2;
                 return
             end
             us = o.units(form); hu = o.units(head);
@@ -946,6 +950,17 @@ classdef FrankishGenerator < handle
     end
 
     methods (Static)
+        function s = capital(s)
+            % upper, also for the long vowels, which old versions leave alone
+            s = upper(s); a = char([257 275 299 333 363]); b = char([256 274 298 332 362]);
+            for i = 1:5, s(s == a(i)) = b(i); end
+        end
+
+        function s = small(s)
+            s = lower(s); a = char([256 274 298 332 362]); b = char([257 275 299 333 363]);
+            for i = 1:5, s(s == a(i)) = b(i); end
+        end
+
         function out = units(word)
             out = {};
             for ch = word
@@ -958,8 +973,8 @@ classdef FrankishGenerator < handle
         end
 
         function out = g2p(us)
-            from = 'āâēêëīîōôūûþƀđz'; V = FrankishGenerator.V; %#ok<PROPLC>
-            to = {'aː','aː','eː','eː','eː','iː','iː','oː','ɔː','uː','uː','θ','β','ð','ts'};
+            from = [char([257 226 275 234 235 299 238 333 244 363 251 254 384 273]) 'z']; V = FrankishGenerator.V; %#ok<PROPLC>
+            to = {['a' char(720)],['a' char(720)],['e' char(720)],['e' char(720)],['e' char(720)],['i' char(720)],['i' char(720)],['o' char(720)],char([596 720]),['u' char(720)],['u' char(720)],char(952),char(946),char(240),'ts'};
             n = numel(us); out = cell(1, n);
             for i = 1:n
                 u = us{i}; ch = u(1); nxt = ' '; prv = ' ';
@@ -969,27 +984,27 @@ classdef FrankishGenerator < handle
                 if ~isempty(k)
                     p = to{k};
                 elseif ch == 'g'
-                    p = 'ɣ'; if numel(u) > 1 || prv == 'n', p = 'g'; end
+                    p = char(611); if numel(u) > 1 || prv == 'n', p = 'g'; end
                 elseif ch == 'n' && any(nxt == 'gk')
-                    p = 'ŋ';
+                    p = char(331);
                 elseif ch == 'h'
                     p = 'x'; if i == 1 && any(nxt == V), p = 'h'; end %#ok<PROPLC>
                 elseif ch == 'w' && i > 1 && strcmp(us{i-1}, 'h')
-                    p = 'ʍ';
+                    p = char(653);
                 else
                     p = ch;
                 end
-                if numel(u) > 1, p = [p 'ː']; end %#ok<AGROW>
+                if numel(u) > 1, p = [p char(720)]; end %#ok<AGROW>
                 out{i} = p;
             end
         end
 
         function [segs, stress] = ipaUnits(ipa)
             segs = {}; stress = 0;                       % 0 = unstressed word
-            for ch = strip(ipa, '/')
-                if any(ch == '''ˈ')
+            for ch = regexprep(ipa, '^/+|/+$', '')
+                if any(ch == ['''' char(712)])
                     stress = numel(segs) + 1;
-                elseif ch == 'ː' && ~isempty(segs)
+                elseif ch == char(720) && ~isempty(segs)
                     segs{end}(end+1) = ch;
                 elseif ch ~= ' '
                     segs{end+1} = ch; %#ok<AGROW>
@@ -998,7 +1013,7 @@ classdef FrankishGenerator < handle
         end
 
         function s = phonetic(segs)
-            % Rules 9-12, 16, 19 and the medial voicing of þ, applied in feeding order.
+            % Rules 9-12, 16, 19 and the medial voicing of th, applied in feeding order.
             IPAV = FrankishGenerator.IPAV; VOICED = FrankishGenerator.VOICED; FRONT = FrankishGenerator.FRONT; %#ok<PROPLC>
             s = segs; n = numel(s);
             vowel = cellfun(@(x) any(x(1) == IPAV), s); %#ok<PROPLC>
@@ -1007,37 +1022,37 @@ classdef FrankishGenerator < handle
                     j = i + 1;
                     while j <= n && ~vowel(j) && ~strcmp(s{j}, 'j'), j = j + 1; end
                     if j <= n && any(s{j}(1) == 'ij')
-                        if s{i}(1) == 'u', s{i}(1) = 'y'; else, s{i}(1) = 'ø'; end
+                        if s{i}(1) == 'u', s{i}(1) = 'y'; else, s{i}(1) = char(248); end
                     end
                 end
             end
             for i = 2:n-1                                                % rule 10 (b)
-                if strcmp(s{i}, 'θ') && any(s{i-1}(1) == VOICED) && any(s{i+1}(1) == VOICED), s{i} = 'ð'; end %#ok<PROPLC>
+                if strcmp(s{i}, char(952)) && any(s{i-1}(1) == VOICED) && any(s{i+1}(1) == VOICED), s{i} = char(240); end %#ok<PROPLC>
             end
             if n > 0                                                     % rule 10
                 switch s{n}
                     case 'b', s{n} = 'p';
                     case 'd', s{n} = 't';
-                    case 'ɣ', s{n} = 'x';
+                    case char(611), s{n} = 'x';
                 end
             end
             for i = 1:n
                 nxt = ''; if i < n, nxt = s{i+1}; end
-                if strcmp(s{i}, 'ɣ') && startsWith(nxt, 'i')             % rule 11
-                    s{i} = 'ʝ';
+                if strcmp(s{i}, char(611)) && frk_starts(nxt, 'i')             % rule 11
+                    s{i} = char(669);
                 elseif strcmp(s{i}, 'f') && strcmp(nxt, 't')             % rule 12
-                    s{i} = 'ɸ';
+                    s{i} = char(632);
                 elseif s{i}(1) == 'x' && i > 1 && any(s{i-1}(1) == FRONT) % rule 16
-                    s{i}(1) = 'ç'; %#ok<PROPLC>
+                    s{i}(1) = char(231); %#ok<PROPLC>
                 end
             end
             for i = 2:n                                                  % rule 19
-                if strcmp(s{i}, 'i') && strcmp(s{i-1}, 'a'), s{i} = 'i̯'; end
+                if strcmp(s{i}, 'i') && strcmp(s{i-1}, 'a'), s{i} = ['i' char(815)]; end
             end
         end
 
         function out = show(segs, stress)
-            if stress > 0, segs{stress} = ['ˈ' segs{stress}]; end
+            if stress > 0, segs{stress} = [char(712) segs{stress}]; end
             out = [segs{:}];
         end
 
@@ -1045,7 +1060,7 @@ classdef FrankishGenerator < handle
             % The option that was probably meant, or ''.
             name = lower(name); best = ''; options = options(:)';
             for q = options
-                if (startsWith(name, q{1}) || (numel(name) > 2 && startsWith(q{1}, name))) && numel(q{1}) > numel(best), best = q{1}; end
+                if (frk_starts(name, q{1}) || (numel(name) > 2 && frk_starts(q{1}, name))) && numel(q{1}) > numel(best), best = q{1}; end
             end
             if ~isempty(best), return, end
             d = cellfun(@(q) FrankishGenerator.edits(name, q), options);

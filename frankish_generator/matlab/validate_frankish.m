@@ -3,11 +3,11 @@ function ok = validate_frankish()
 %   Run python/make_parity.py first. Writes results/validation_matlab.txt.
 here = fileparts(mfilename('fullpath')); addpath(here);
 res = fullfile(here, '..', 'results');
-rows = jsondecode(fileread(fullfile(res, 'parity.json'), 'Encoding', 'UTF-8'));
+rows = frk_json(frk_read(fullfile(res, 'parity.json')));
 gen = struct('full', FrankishGenerator('register','full'), 'plain', FrankishGenerator('register','plain'));
-con = sqlite(fullfile(here, '..', '..', 'siegfried_lang.sqlite'), 'readonly');
-t = fetch(con, 'SELECT id, frankish FROM sentences'); close(con);
-gold = containers.Map(double(t.id), cellstr(t.frankish));
+t = frk_sqlite(fullfile(here, '..', '..', 'siegfried_lang.sqlite'), 'sentences');
+gold = containers.Map('KeyType','double','ValueType','any');
+for i = 1:numel(t), gold(str2double(t(i).id)) = t(i).frankish; end
 
 out = fopen(fullfile(res, 'validation_matlab.txt'), 'w', 'n', 'UTF-8');
 bad = 0; refused = 0; same = struct('full', 0, 'plain', 0); ncorpus = 0;
@@ -17,8 +17,8 @@ for i = 1:numel(rows)
     try
         a = gen.(r.register).generate(r.intent);
         got.frankish = a.frankish; got.phonemic = a.phonemic; got.phonetic = a.phonetic;
-        got.words = strjoin(cellfun(@(w) sprintf('%s|%d|%s|%s', w.form, w.id, w.cell, strjoin(w.alts, '/')), a.words, 'UniformOutput', false), ' ');
-        got.sources = strjoin(cellfun(@(w) w.source, a.words, 'UniformOutput', false), ';');
+        got.words = frk_join(cellfun(@(w) sprintf('%s|%d|%s|%s', w.form, w.id, w.cell, frk_join(w.alts, '/')), a.words, 'UniformOutput', false), ' ');
+        got.sources = frk_join(cellfun(@(w) w.source, a.words, 'UniformOutput', false), ';');
     catch e
         if ~strcmp(e.identifier, 'Frankish:cannot'), fprintf('%s: %s\n', r.name, e.getReport()); end
         got.error = e.message; refused = refused + 1;
@@ -30,7 +30,7 @@ for i = 1:numel(rows)
             break
         end
     end
-    if startsWith(r.name, 'corpus ')
+    if frk_starts(r.name, 'corpus ')
         ncorpus = ncorpus + 0.5;
         same.(r.register) = same.(r.register) + strcmp(got.frankish, gold(sscanf(r.name, 'corpus %d')));
     end
