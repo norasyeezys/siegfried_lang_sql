@@ -1,0 +1,21 @@
+[
+{"command":"fetch sword","english":"I fetch the sword.","intent":{"verb":"halōn","subj":"1sg","obj":{"n":"swerd","det":"def"}}},
+{"command":"place sword in rack","english":"I set the sword in the frame.","intent":{"verb":"sattjan","subj":"1sg","obj":{"n":"swerd","det":"def"},"adv":[{"prep":"in","np":{"n":"hrama","det":"def"},"dir":true}]}},
+{"command":"place sword in scabbard","english":"I set the sword in the sheath.","intent":{"verb":"sattjan","subj":"1sg","obj":{"n":"swerd","det":"def"},"adv":[{"prep":"in","np":{"n":"skaiþa","det":"def"},"dir":true}]}},
+{"command":"park","english":"I let my arms rest.","intent":{"verb":"lātan","subj":"1sg","obj":{"n":"arm","pl":true,"poss":"1sg"},"aci":"rastōn"}},
+{"command":"done","english":"Now the work is finished.","intent":{"verb":"endjōn","passive":true,"subj":{"n":"werk","det":"def"},"adv":["nū"],"front":"adv0"}},
+{"command":"wait","english":"I wait here.","intent":{"verb":"bīdan","subj":"1sg","adv":["hēr"]}},
+{"command":"look ahead","english":"I look forth.","intent":{"verb":"lōkon","subj":"1sg","adv":["forþ"]}},
+{"command":"look left","english":"I look to the left hand.","intent":{"verb":"lōkon","subj":"1sg","adv":[{"prep":"te","np":{"n":"hand","det":"def","adj":["winistar"]}}]}},
+{"command":"look right","english":"I look to the right hand.","intent":{"verb":"lōkon","subj":"1sg","adv":[{"prep":"te","np":{"n":"hand","det":"def","adj":["tehswa"]}}]}},
+{"command":"look up","english":"I look up.","intent":{"verb":"lōkon","subj":"1sg","adv":["up"]}},
+{"command":"look down","english":"I look down.","intent":{"verb":"lōkon","subj":"1sg","adv":["niþer"]}},
+{"command":"grab left","english":"I grip with the left hand.","intent":{"verb":"grīpan","subj":"1sg","adv":[{"prep":"mid","np":{"n":"hand","det":"def","adj":["winistar"]}}]}},
+{"command":"grab right","english":"I grip with the right hand.","intent":{"verb":"grīpan","subj":"1sg","adv":[{"prep":"mid","np":{"n":"hand","det":"def","adj":["tehswa"]}}]}},
+{"command":"release left","english":"I release the sword from the left hand.","intent":{"verb":"lausjan","subj":"1sg","obj":{"n":"swerd","det":"def"},"adv":[{"prep":"fan","np":{"n":"hand","det":"def","adj":["winistar"]}}]}},
+{"command":"release right","english":"I release the sword from the right hand.","intent":{"verb":"lausjan","subj":"1sg","obj":{"n":"swerd","det":"def"},"adv":[{"prep":"fan","np":{"n":"hand","det":"def","adj":["tehswa"]}}]}},
+{"command":"strike left","english":"I stab with the left hand.","intent":{"verb":"stekan","subj":"1sg","adv":[{"prep":"mid","np":{"n":"hand","det":"def","adj":["winistar"]}}]}},
+{"command":"strike right","english":"I stab with the right hand.","intent":{"verb":"stekan","subj":"1sg","adv":[{"prep":"mid","np":{"n":"hand","det":"def","adj":["tehswa"]}}]}},
+{"command":"withdraw left","english":"I pull the sword to me with the left hand.","intent":{"verb":"tiuhan","subj":"1sg","obj":{"n":"swerd","det":"def"},"adv":[{"prep":"te","np":"1sg"},{"prep":"mid","np":{"n":"hand","det":"def","adj":["winistar"]}}]}},
+{"command":"withdraw right","english":"I pull the sword to me with the right hand.","intent":{"verb":"tiuhan","subj":"1sg","obj":{"n":"swerd","det":"def"},"adv":[{"prep":"te","np":"1sg"},{"prep":"mid","np":{"n":"hand","det":"def","adj":["tehswa"]}}]}}
+]

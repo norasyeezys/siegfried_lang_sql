@@ -1,0 +1,7400 @@
+{
+ "corpus": {
+  "full": [
+   {
+    "id": 1,
+    "gold": "Sigifriþ kuninges sunu",
+    "status": "same words",
+    "got": "Sigifriþ, kuninges sunu",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 2,
+    "gold": "Sigifriþes helm",
+    "status": "identical",
+    "got": "Sigifriþes helm",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 3,
+    "gold": "Sigifriþ ist kuning",
+    "status": "same words",
+    "got": "Sigifriþ ist kuning.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 4,
+    "gold": "Sigifriþ ist kuninges sunu",
+    "status": "same words",
+    "got": "Sigifriþ ist kuninges sunu.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 5,
+    "gold": "Hring ist blank",
+    "status": "same words",
+    "got": "Hring ist blank.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 6,
+    "gold": "Helm ist sigifriþes",
+    "status": "same words",
+    "got": "Helm ist sigifriþes.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 7,
+    "gold": "Ik bim sigifriþ",
+    "status": "licensed variant",
+    "got": "Ik bin sigifriþ.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 8,
+    "gold": "Ik bim kuninges sunu",
+    "status": "licensed variant",
+    "got": "Ik bin kuninges sunu.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 9,
+    "gold": "Þū bis kuning",
+    "status": "licensed variant",
+    "got": "Þū bist kuning.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 10,
+    "gold": "Þū bis mīn aiþbrōþer",
+    "status": "licensed variant",
+    "got": "Þū bist mīn aiþbrōþer.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 11,
+    "gold": "Aiþbrōþre winnant",
+    "status": "same words",
+    "got": "Aiþbrōþre winnant.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 12,
+    "gold": "Āl swimmit in rīne",
+    "status": "same words",
+    "got": "Āl swimmit in rīne.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 13,
+    "gold": "Sigifriþes augun sind blāo",
+    "status": "same words",
+    "got": "Sigifriþes augun sind blāo.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 14,
+    "gold": "Ik drinku watres",
+    "status": "same words",
+    "got": "Ik drinku watres.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 17,
+    "gold": "Kuning drinkid.",
+    "status": "identical",
+    "got": "Kuning drinkid.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 18,
+    "gold": "Ik etu brōd.",
+    "status": "identical",
+    "got": "Ik etu brōd.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 19,
+    "gold": "Þū sihis himil.",
+    "status": "identical",
+    "got": "Þū sihis himil.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 20,
+    "gold": "Aiþbrōþre farant in rīne.",
+    "status": "identical",
+    "got": "Aiþbrōþre farant in rīne.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 21,
+    "gold": "Kuning giƀid brōd sune.",
+    "status": "licensed variant",
+    "got": "Kuning giƀit brōd sune.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 22,
+    "gold": "Aiþbrōþre sāhun sigifriþ.",
+    "status": "identical",
+    "got": "Aiþbrōþre sāhun sigifriþ.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 23,
+    "gold": "Sigifriþ nam mīn swerd.",
+    "status": "identical",
+    "got": "Sigifriþ nam mīn swerd.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 24,
+    "gold": "Ik willju sehan sigifriþ.",
+    "status": "identical",
+    "got": "Ik willju sehan sigifriþ.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 25,
+    "gold": "Werþe sigifriþ mīn aiþbrōþer.",
+    "status": "identical",
+    "got": "Werþe sigifriþ mīn aiþbrōþer.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 26,
+    "gold": "Ik haurju sigifriþ sprekan.",
+    "status": "identical",
+    "got": "Ik haurju sigifriþ sprekan.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 33,
+    "gold": "Sigifriþ, þe kuninges sunu ist, ferit in rīne.",
+    "status": "identical",
+    "got": "Sigifriþ, þe kuninges sunu ist, ferit in rīne.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 34,
+    "gold": "Ik willju sehan swerd, þat sigifriþ gaƀ.",
+    "status": "identical",
+    "got": "Ik willju sehan swerd, þat sigifriþ gaƀ.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 35,
+    "gold": "Ik weit þat sigifriþ aiþbrōþer mīn ist.",
+    "status": "identical",
+    "got": "Ik weit þat sigifriþ aiþbrōþer mīn ist.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 36,
+    "gold": "Fader sagida þat helm gōd was.",
+    "status": "identical",
+    "got": "Fader sagida þat helm gōd was.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 37,
+    "gold": "Þan sigifriþ swerd nam, sāhun aiþbrōþre.",
+    "status": "identical",
+    "got": "Þan sigifriþ swerd nam, sāhun aiþbrōþre.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 38,
+    "gold": "Ēr þū feris, giƀ mē brōd.",
+    "status": "licensed variant",
+    "got": "Ēr þū feris, giƀ mīr brōd.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 39,
+    "gold": "Oƀ þū kuning bis, þan giƀis þū brōd.",
+    "status": "licensed variant",
+    "got": "Oƀ þū kuning bist, þan giƀis þū brōd.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 40,
+    "gold": "Ni sī aiþ, oƀ blōd ni sī.",
+    "status": "identical",
+    "got": "Ni sī aiþ, oƀ blōd ni sī.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 41,
+    "gold": "Sō sigifriþ ferit, sō faru ik.",
+    "status": "identical",
+    "got": "Sō sigifriþ ferit, sō faru ik.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 42,
+    "gold": "Sō þiodarīk winnit, sō winnamēs wē.",
+    "status": "different",
+    "got": "Sō þiudarīk winnit, sō winnamēs wē.",
+    "diff": [
+     {
+      "corpus": "þiodarīk",
+      "generated": "þiudarīk",
+      "source": "derived: class m_C"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 43,
+    "gold": "Sigifriþ was gaslagan fan hagane.",
+    "status": "identical",
+    "got": "Sigifriþ was gaslagan fan hagane.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 44,
+    "gold": "Sigifriþ, aiþbrōþer mīn, winnit gunþ.",
+    "status": "identical",
+    "got": "Sigifriþ, aiþbrōþer mīn, winnit gunþ.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 45,
+    "gold": "Grimahild, kuninges dohter, kwam.",
+    "status": "identical",
+    "got": "Grimahild, kuninges dohter, kwam.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 46,
+    "gold": "Wurd ni mugun wē fliohan.",
+    "status": "different",
+    "got": "Wurd ni mugun wē fliuhan.",
+    "diff": [
+     {
+      "corpus": "fliohan",
+      "generated": "fliuhan",
+      "source": "stored"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 47,
+    "gold": "Aiþ ni skal man brekan.",
+    "status": "identical",
+    "got": "Aiþ ni skal man brekan.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 48,
+    "gold": "Þiodarīk kwam mid gaire endi swerde.",
+    "status": "different",
+    "got": "Þiudarīk kwam mid gaire endi swerde.",
+    "diff": [
+     {
+      "corpus": "þiodarīk",
+      "generated": "þiudarīk",
+      "source": "derived: class m_C"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 49,
+    "gold": "Aiþbrōþre bindant aiþ mid blōde.",
+    "status": "identical",
+    "got": "Aiþbrōþre bindant aiþ mid blōde.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 50,
+    "gold": "Sigimund was fader sigifriþes, endi sigilind was mōder.",
+    "status": "same words",
+    "got": "Sigimund was fader sigifriþes endi sigilind was mōder.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 51,
+    "gold": "Slōh sigifriþ drakon mid swerde.",
+    "status": "identical",
+    "got": "Slōh sigifriþ drakon mid swerde.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 52,
+    "gold": "In berge smiþōdun dwergōs swerd.",
+    "status": "identical",
+    "got": "In berge smiþōdun dwergōs swerd.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 63,
+    "gold": "Ēris fraus Rīn.",
+    "status": "same words",
+    "got": "Ēris fraus rīn.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 64,
+    "gold": "Þeuda uƀarfōr gafruranan Rīn.",
+    "status": "different",
+    "got": "Þiuda uƀarfōr gafruranan rīn.",
+    "diff": [
+     {
+      "corpus": "þeuda",
+      "generated": "þiuda",
+      "source": "stored"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 65,
+    "gold": "Þeuda uƀarfōr Rīn, þe fraus.",
+    "status": "different",
+    "got": "Þiuda uƀarfōr rīn, þe fraus.",
+    "diff": [
+     {
+      "corpus": "þeuda",
+      "generated": "þiuda",
+      "source": "stored"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 67,
+    "gold": "Hwē slōh drakon?",
+    "status": "identical",
+    "got": "Hwē slōh drakon?",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 68,
+    "gold": "Hwat sihis þū in holte?",
+    "status": "identical",
+    "got": "Hwat sihis þū in holte?",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 69,
+    "gold": "Hwī gangis þū te burgi?",
+    "status": "identical",
+    "got": "Hwī gangis þū te burgi?",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 70,
+    "gold": "Hwō smiþōd man swerd fan stāle?",
+    "status": "identical",
+    "got": "Hwō smiþōd man swerd fan stāle?",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 71,
+    "gold": "Hwār sitit kuning?",
+    "status": "identical",
+    "got": "Hwār sitit kuning?",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 72,
+    "gold": "Hwanne kwimit hari?",
+    "status": "identical",
+    "got": "Hwanne kwimit hari?",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 73,
+    "gold": "Hweþar ist þat swerd gōd?",
+    "status": "identical",
+    "got": "Hweþar ist þat swerd gōd?",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 74,
+    "gold": "Hwelīk man kann smiþōn stāl?",
+    "status": "identical",
+    "got": "Hwelīk man kann smiþōn stāl?",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 75,
+    "gold": "Hwat dōs þū mid golde?",
+    "status": "identical",
+    "got": "Hwat dōs þū mid golde?",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 76,
+    "gold": "Hwē haƀit mīn helm?",
+    "status": "different",
+    "got": "Hwē haƀit mīnan helm?",
+    "diff": [
+     {
+      "corpus": "mīn",
+      "generated": "mīnan",
+      "source": "derived: possessive"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 77,
+    "gold": "Hwār liggit īsarn in berge?",
+    "status": "different",
+    "got": "Hwār ligit īsarn in berge?",
+    "diff": [
+     {
+      "corpus": "liggit",
+      "generated": "ligit",
+      "source": "derived: strong_j Class V Strong"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 78,
+    "gold": "Hwī drinkit hē wīn endi ni medu?",
+    "status": "licensed variant",
+    "got": "Hwī drinkid hē wīn endi ni medu?",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 79,
+    "gold": "Ik ni sehu wolf in holte.",
+    "status": "identical",
+    "got": "Ik ni sehu wolf in holte.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 80,
+    "gold": "Hē ni kann sprekan frankisk.",
+    "status": "identical",
+    "got": "Hē ni kann sprekan frankisk.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 81,
+    "gold": "Siu ni wili faran uƀar water.",
+    "status": "identical",
+    "got": "Siu ni wili faran uƀar water.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 82,
+    "gold": "Ni nemu ik gold āna aiþ.",
+    "status": "identical",
+    "got": "Ni nemu ik gold āna aiþ.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 83,
+    "gold": "Wē ni sāhun fīand in felde.",
+    "status": "identical",
+    "got": "Wē ni sāhun fīand in felde.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 84,
+    "gold": "Þū ni skalt brekan swerd.",
+    "status": "identical",
+    "got": "Þū ni skalt brekan swerd.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 85,
+    "gold": "Ni ist regan hiudag.",
+    "status": "identical",
+    "got": "Ni ist regan hiudag.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 86,
+    "gold": "Man ni mag swimman in kalde watre.",
+    "status": "different",
+    "got": "Man ni mag swimman in kaldemō watre.",
+    "diff": [
+     {
+      "corpus": "kalde",
+      "generated": "kaldemō",
+      "source": "derived: strong adjective"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 87,
+    "gold": "Hē ni sagida wār word.",
+    "status": "identical",
+    "got": "Hē ni sagida wār word.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 88,
+    "gold": "Ni fallit snaiwo in sumere.",
+    "status": "different",
+    "got": "Ni fallit snaiwo in sumare.",
+    "diff": [
+     {
+      "corpus": "sumere",
+      "generated": "sumare",
+      "source": "derived: class m_C"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 89,
+    "gold": "Giƀ mē swerd!",
+    "status": "licensed variant",
+    "got": "Giƀ mīr swerd!",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 90,
+    "gold": "Gang te brunne endi drag water!",
+    "status": "different",
+    "got": "Gang te brunnen endi drag water!",
+    "diff": [
+     {
+      "corpus": "brunne",
+      "generated": "brunnen",
+      "source": "derived: class m_o"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 91,
+    "gold": "Sih! Sunna gangit up.",
+    "status": "identical",
+    "got": "Sih! Sunna gangit up.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 92,
+    "gold": "Sprik wār word, aiþbrōþer!",
+    "status": "identical",
+    "got": "Sprik wār word, aiþbrōþer!",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 93,
+    "gold": "Nim helm endi skild!",
+    "status": "identical",
+    "got": "Nim helm endi skild!",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 94,
+    "gold": "Siti bī fūire endi it brōd!",
+    "status": "identical",
+    "got": "Siti bī fūire endi it brōd!",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 95,
+    "gold": "Bind swerd te arme!",
+    "status": "identical",
+    "got": "Bind swerd te arme!",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 96,
+    "gold": "Slah īsarn mid hamare!",
+    "status": "identical",
+    "got": "Slah īsarn mid hamare!",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 97,
+    "gold": "Oƀ regan kwimit, þan gangan wē in hūs.",
+    "status": "identical",
+    "got": "Oƀ regan kwimit, þan gangan wē in hūs.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 98,
+    "gold": "Oƀ þū swerd hefis, þan kanst þū fehtan.",
+    "status": "identical",
+    "got": "Oƀ þū swerd hefis, þan kanst þū fehtan.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 99,
+    "gold": "Ēr sunna up gangit, smiþōm ik in smiþþa.",
+    "status": "different",
+    "got": "Ēr sunna up gangit, smiþōm ik in smiþþe.",
+    "diff": [
+     {
+      "corpus": "smiþþa",
+      "generated": "smiþþe",
+      "source": "derived: class f_a"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 100,
+    "gold": "Þan wind blāid, fallant bladi fan baume.",
+    "status": "different",
+    "got": "Þan wind blāit, fallant blad fan baume.",
+    "diff": [
+     {
+      "corpus": "bladi",
+      "generated": "blad",
+      "source": "derived: class n_C"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 101,
+    "gold": "Hwanda hē triuwi ist, geƀu ik imu hring.",
+    "status": "identical",
+    "got": "Hwanda hē triuwi ist, geƀu ik imu hring.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 102,
+    "gold": "Ēr þū fehtis, nim skild!",
+    "status": "identical",
+    "got": "Ēr þū fehtis, nim skild!",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 103,
+    "gold": "Oƀ wē aiþ bindamēs, þan sind wē aiþbrōþre.",
+    "status": "identical",
+    "got": "Oƀ wē aiþ bindamēs, þan sind wē aiþbrōþre.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 104,
+    "gold": "Þan winter kwimit, friusid water in Rīne.",
+    "status": "same words",
+    "got": "Þan winter kwimit, friusid water in rīne.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 105,
+    "gold": "Hwanda siu wīsu ist, haurit kuning ira word.",
+    "status": "different",
+    "got": "Hwanda siu wīs ist, haurit kuning ira word.",
+    "diff": [
+     {
+      "corpus": "wīsu",
+      "generated": "wīs",
+      "source": "stored"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 106,
+    "gold": "Ēr hari kwimit, skulumēs wē swerdu garon.",
+    "status": "refused",
+    "got": "'garon' is not in the lexicon as verb",
+    "diff": [],
+    "order": false
+   },
+   {
+    "id": 107,
+    "gold": "Smiþ smiþōd swerd uƀar anafalt.",
+    "status": "different",
+    "got": "Smiþ smiþōd swerd uƀar anafalte.",
+    "diff": [
+     {
+      "corpus": "anafalt",
+      "generated": "anafalte",
+      "source": "derived: class n_C"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 108,
+    "gold": "Kol glōid in fūire endi īsarn wirþit raud.",
+    "status": "licensed variant",
+    "got": "Kol glōit in fūire endi īsarn wirþit raud.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 109,
+    "gold": "Mid hamare endi anafalt makōd smiþ hring.",
+    "status": "different",
+    "got": "Mid hamare endi anafalte makōt smiþ hring.",
+    "diff": [
+     {
+      "corpus": "anafalt",
+      "generated": "anafalte",
+      "source": "derived: class n_C"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 110,
+    "gold": "Ik graƀu īsarn ūt fan berge.",
+    "status": "identical",
+    "got": "Ik graƀu īsarn ūt fan berge.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 111,
+    "gold": "Stāl ist hardiro þan īsarn.",
+    "status": "identical",
+    "got": "Stāl ist hardiro þan īsarn.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 112,
+    "gold": "Smiþ sattit helm in water, þat it kōl werþe.",
+    "status": "identical",
+    "got": "Smiþ sattit helm in water, þat it kōl werþe.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 113,
+    "gold": "Wē smiþōdum swerdu endi skildōs in smiþþa.",
+    "status": "different",
+    "got": "Wē smiþōdum swerdu endi skildōs in smiþþe.",
+    "diff": [
+     {
+      "corpus": "smiþþa",
+      "generated": "smiþþe",
+      "source": "derived: class f_a"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 114,
+    "gold": "Hamar fellit uƀar anafalt endi stāl singit.",
+    "status": "licensed variant",
+    "got": "Hamar fallit uƀar anafalt endi stāl singit.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 115,
+    "gold": "Wind blāid kald fan norþ.",
+    "status": "licensed variant",
+    "got": "Wind blāit kald fan norþ.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 116,
+    "gold": "In sumere ist dag lang endi naht skurt.",
+    "status": "different",
+    "got": "In sumare ist dag lang endi naht skurt.",
+    "diff": [
+     {
+      "corpus": "sumere",
+      "generated": "sumare",
+      "source": "derived: class m_C"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 117,
+    "gold": "Snaiwo fallit uƀar bergōs endi feld.",
+    "status": "identical",
+    "got": "Snaiwo fallit uƀar bergōs endi feld.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 118,
+    "gold": "Rīn rinnit þuruh land te wester.",
+    "status": "identical",
+    "got": "Rīn rinnit þuruh land te wester.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 119,
+    "gold": "Māno skīnit berht in nahte.",
+    "status": "different",
+    "got": "Māno skīnit berht in nahti.",
+    "diff": [
+     {
+      "corpus": "nahte",
+      "generated": "nahti",
+      "source": "derived: class f_C"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 120,
+    "gold": "In wintre friusid erþa endi baumōs stānt kald.",
+    "status": "different",
+    "got": "In wintre friusid erþa endi baumōs standant kald.",
+    "diff": [
+     {
+      "corpus": "stānt",
+      "generated": "standant",
+      "source": "derived: strong Class VI Strong"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 121,
+    "gold": "Wē etamēs brōd endi drinkamēs alu.",
+    "status": "identical",
+    "got": "Wē etamēs brōd endi drinkamēs alu.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 122,
+    "gold": "Siu bakid hlaiƀ in haite askon.",
+    "status": "different",
+    "got": "Siu bekit hlaiƀ in haitēm askon.",
+    "diff": [
+     {
+      "corpus": "bakid",
+      "generated": "bekit",
+      "source": "derived: strong Class VI Strong"
+     },
+     {
+      "corpus": "haite",
+      "generated": "haitēm",
+      "source": "derived: strong adjective"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 123,
+    "gold": "Flaisk hangit uƀar fūire in ketile.",
+    "status": "identical",
+    "got": "Flaisk hangit uƀar fūire in ketile.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 124,
+    "gold": "Salt makōd brōd gōd.",
+    "status": "licensed variant",
+    "got": "Salt makōt brōd gōd.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 125,
+    "gold": "Honig ist gōd mid brōde.",
+    "status": "identical",
+    "got": "Honig ist gōd mid brōde.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 126,
+    "gold": "Ik biddju korn endi brōd fan gadurōne.",
+    "status": "refused",
+    "got": "'gadurōn' is not in the lexicon as noun/name",
+    "diff": [],
+    "order": false
+   },
+   {
+    "id": 127,
+    "gold": "Þē gast kwimit fan ferre lande.",
+    "status": "different",
+    "got": "Þē gast kwimit fan ferremō lande.",
+    "diff": [
+     {
+      "corpus": "ferre",
+      "generated": "ferremō",
+      "source": "derived: strong adjective"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 128,
+    "gold": "Wē faramēs te burgi mid wagone.",
+    "status": "different",
+    "got": "Wē faramēs te burgi mid wagane.",
+    "diff": [
+     {
+      "corpus": "wagone",
+      "generated": "wagane",
+      "source": "derived: class m_C"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 129,
+    "gold": "Ik geƀu silƀer endi nemu salt.",
+    "status": "identical",
+    "got": "Ik geƀu silƀer endi nemu salt.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 130,
+    "gold": "Weg ist lang fan Rīne te burgi.",
+    "status": "same words",
+    "got": "Weg ist lang fan rīne te burgi.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 131,
+    "gold": "Gastas bringant wīn fan sunþer.",
+    "status": "identical",
+    "got": "Gastas bringant wīn fan sunþer.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 132,
+    "gold": "Hros rinnit horsk uƀar feld.",
+    "status": "identical",
+    "got": "Hros rinnit horsk uƀar feld.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 133,
+    "gold": "Ik rīdu hros te holte.",
+    "status": "identical",
+    "got": "Ik rīdu hros te holte.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 134,
+    "gold": "Wolf jagid in nahte endi hund wakēd bī hūse.",
+    "status": "different",
+    "got": "Wolf jagōd in nahti endi hund wakēd bī hūse.",
+    "diff": [
+     {
+      "corpus": "jagid",
+      "generated": "jagōd",
+      "source": "derived: weak2"
+     },
+     {
+      "corpus": "nahte",
+      "generated": "nahti",
+      "source": "derived: class f_C"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 135,
+    "gold": "Wē jagidun hirut mid bogon.",
+    "status": "different",
+    "got": "Wē jagōdum hirut mid bogon.",
+    "diff": [
+     {
+      "corpus": "jagidun",
+      "generated": "jagōdum",
+      "source": "derived: weak2"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 136,
+    "gold": "Fisk swimmit in watre endi fogal fleugit in himile.",
+    "status": "identical",
+    "got": "Fisk swimmit in watre endi fogal fleugit in himile.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 137,
+    "gold": "Sigifriþ ist baldiro þan al manni.",
+    "status": "different",
+    "got": "Sigifriþ ist baldiro þan ale manni.",
+    "diff": [
+     {
+      "corpus": "al",
+      "generated": "ale",
+      "source": "derived: strong adjective"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 138,
+    "gold": "Berg ist hauhiro þan holt.",
+    "status": "identical",
+    "got": "Berg ist hauhiro þan holt.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 139,
+    "gold": "Gold ist swāriro þan silƀer.",
+    "status": "identical",
+    "got": "Gold ist swāriro þan silƀer.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 140,
+    "gold": "Þat ist þē mikillisto helm in lande.",
+    "status": "identical",
+    "got": "Þat ist þē mikillisto helm in lande.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 141,
+    "gold": "Naht ist kaldiro þan dag.",
+    "status": "identical",
+    "got": "Naht ist kaldiro þan dag.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 142,
+    "gold": "Smiþ, þe swerd smiþōda, ist ald.",
+    "status": "identical",
+    "got": "Smiþ, þe swerd smiþōda, ist ald.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 143,
+    "gold": "Hros, þat in felde stōd, ist hwīt.",
+    "status": "identical",
+    "got": "Hros, þat in felde stōd, ist hwīt.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 144,
+    "gold": "Ik sehu berg, þe hauh in himil gangit.",
+    "status": "identical",
+    "got": "Ik sehu berg, þe hauh in himil gangit.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 145,
+    "gold": "Aiþbrōþre, þe aiþ swōrun, fehtant mid.",
+    "status": "identical",
+    "got": "Aiþbrōþre, þe aiþ swōrun, fehtant mid.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 146,
+    "gold": "Water, þat fan berge rinnit, ist kald.",
+    "status": "identical",
+    "got": "Water, þat fan berge rinnit, ist kald.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 147,
+    "gold": "Ik bin smiþes sunu endi ik smiþōm stāl.",
+    "status": "identical",
+    "got": "Ik bin smiþes sunu endi ik smiþōm stāl.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 148,
+    "gold": "Þō sprak kuning te þiudu endi sagida wār word.",
+    "status": "different",
+    "got": "Þō sprak kuning te þiudu endi sagida wāre word.",
+    "diff": [
+     {
+      "corpus": "wār",
+      "generated": "wāre",
+      "source": "stored"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 149,
+    "gold": "Wē skulumēs faran, ēr sunna niþer gangit.",
+    "status": "identical",
+    "got": "Wē skulumēs faran, ēr sunna niþer gangit.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 150,
+    "gold": "Giƀ mē alu endi siti mid mē bī fūire!",
+    "status": "licensed variant",
+    "got": "Giƀ mīr alu endi siti mid mīr bī fūire!",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 161,
+    "gold": "Ik grōtju þan gast mid wunnjon.",
+    "status": "identical",
+    "got": "Ik grōtju þan gast mid wunnjon.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 162,
+    "gold": "Willikwemo, friund! Siti bī þemō herþe.",
+    "status": "identical",
+    "got": "Willikwemo, friund! Siti bī þemō herþe.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 163,
+    "gold": "Ik þankōm þīr furi þīn helpa.",
+    "status": "different",
+    "got": "Ik þankōm þīr furi þīna helpa.",
+    "diff": [
+     {
+      "corpus": "þīn",
+      "generated": "þīna",
+      "source": "derived: possessive"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 164,
+    "gold": "Hē liubit þat wīƀ mid aller hertan.",
+    "status": "different",
+    "got": "Hē liubit þat wīƀ mid alemō hertan.",
+    "diff": [
+     {
+      "corpus": "aller",
+      "generated": "alemō",
+      "source": "derived: strong adjective"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 165,
+    "gold": "Nīþ endi sorga tarit þat herta.",
+    "status": "different",
+    "got": "Nīþ endi sorga tarjant þat herta.",
+    "diff": [
+     {
+      "corpus": "tarit",
+      "generated": "tarjant",
+      "source": "stored"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 166,
+    "gold": "Siu ist sairag, hwanda ira friund fōr.",
+    "status": "identical",
+    "got": "Siu ist sairag, hwanda ira friund fōr.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 167,
+    "gold": "Ik andrādu þat dunkal in þemō walda.",
+    "status": "different",
+    "got": "Ik andrādu þat dunkal in þerō walde.",
+    "diff": [
+     {
+      "corpus": "þemō",
+      "generated": "þerō",
+      "source": "stored"
+     },
+     {
+      "corpus": "walda",
+      "generated": "walde",
+      "source": "derived: class f_a"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 168,
+    "gold": "Wē wānjamēs þat hē sān kwimit.",
+    "status": "identical",
+    "got": "Wē wānjamēs þat hē sān kwimit.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 169,
+    "gold": "Þū bist mōþi. Gang te þemō beddi.",
+    "status": "different",
+    "got": "Þū bist mōþi. Gang te þemō beddje.",
+    "diff": [
+     {
+      "corpus": "beddi",
+      "generated": "beddje",
+      "source": "stored"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 170,
+    "gold": "Þat kind ist blīþi endi springit in þemō garda.",
+    "status": "refused",
+    "got": "no declension pattern recorded for 'gardō' (m_ō); cannot form dat_sg",
+    "diff": [],
+    "order": false
+   },
+   {
+    "id": 171,
+    "gold": "Mīn hauƀid ist hait endi mīn handi kald.",
+    "status": "different",
+    "got": "Mīn hauƀid ist hait endi mīne handi kald.",
+    "diff": [
+     {
+      "corpus": "mīn",
+      "generated": "mīne",
+      "source": "derived: possessive"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 172,
+    "gold": "Hē hwōstōd endi fneusit ofto.",
+    "status": "identical",
+    "got": "Hē hwōstōd endi fneusit ofto.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 173,
+    "gold": "Ik swaitju after langē werke bī þerō smiþþa.",
+    "status": "different",
+    "got": "Ik swaitju after langemō werke bī þerō smiþþe.",
+    "diff": [
+     {
+      "corpus": "langē",
+      "generated": "langemō",
+      "source": "derived: strong adjective"
+     },
+     {
+      "corpus": "smiþþa",
+      "generated": "smiþþe",
+      "source": "derived: class f_a"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 174,
+    "gold": "Mīn auga sihit þat berht fūir endi mīn ōra haurit þan wind.",
+    "status": "different",
+    "got": "Mīn auga sihit þat berhta fūir endi mīn aura haurit þan wind.",
+    "diff": [
+     {
+      "corpus": "berht",
+      "generated": "berhta",
+      "source": "derived: weak adjective"
+     },
+     {
+      "corpus": "ōra",
+      "generated": "aura",
+      "source": "stored"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 175,
+    "gold": "It dagēd. Þiu sunna rīsit uƀar þat land.",
+    "status": "identical",
+    "got": "It dagēd. Þiu sunna rīsit uƀar þat land.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 176,
+    "gold": "Gestaron reganōda it, ok hiudag ist þiu sunna berht.",
+    "status": "identical",
+    "got": "Gestaron reganōda it, ok hiudag ist þiu sunna berht.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 177,
+    "gold": "In þemō morgane smiþōm ik īsarn, in þemō āƀande slāpu ik.",
+    "status": "identical",
+    "got": "In þemō morgane smiþōm ik īsarn, in þemō āƀande slāpu ik.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 178,
+    "gold": "Nū ist middidag. Þē smiþ itit brōd endi drinkid water.",
+    "status": "identical",
+    "got": "Nū ist middidag. Þē smiþ itit brōd endi drinkid water.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 179,
+    "gold": "Frō in þemō morgane wakēd hē, ēr þiu sunna rīsit.",
+    "status": "identical",
+    "got": "Frō in þemō morgane wakēd hē, ēr þiu sunna rīsit.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 180,
+    "gold": "Ik kaupju þat swerd furi twēntig penninga.",
+    "status": "different",
+    "got": "Ik kaupju þat swerd furi twaintig penninga.",
+    "diff": [
+     {
+      "corpus": "twēntig",
+      "generated": "twaintig",
+      "source": "stored"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 181,
+    "gold": "Hē sellit honig endi aj an þemō stapule.",
+    "status": "identical",
+    "got": "Hē sellit honig endi aj an þemō stapule.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 182,
+    "gold": "Skuld skal man geldan. Þat ist þiu ēwa.",
+    "status": "different",
+    "got": "Skuld skal man geldan. Þat ist þiu aiwa.",
+    "diff": [
+     {
+      "corpus": "ēwa",
+      "generated": "aiwa",
+      "source": "derived: class f_a"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 183,
+    "gold": "Þē kaup ist gōd. Ik geƀu þīr fīf penninga endi þū giƀis mīr þat silƀer.",
+    "status": "identical",
+    "got": "Þē kaup ist gōd. Ik geƀu þīr fīf penninga endi þū giƀis mīr þat silƀer.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 184,
+    "gold": "Kwim hēr! Sprik nū endi sagi mīr þat word.",
+    "status": "identical",
+    "got": "Kwim hēr! Sprik nū endi sagi mīr þat word.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 185,
+    "gold": "Sih! Þat hros kwimit uƀar þea aha.",
+    "status": "identical",
+    "got": "Sih! Þat hros kwimit uƀar þea aha.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 186,
+    "gold": "Hauri! Ni sprik sō hlūd. Þat kind slāpid.",
+    "status": "licensed variant",
+    "got": "Hauri! Ni sprik sō hlūd. Þat kind slāpit.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 187,
+    "gold": "Giƀ mīr þan skild endi halt þea strāta!",
+    "status": "identical",
+    "got": "Giƀ mīr þan skild endi halt þea strāta!",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 188,
+    "gold": "Siu kokōd fleisk endi bakōd brōd bī þemō herþe.",
+    "status": "different",
+    "got": "Siu kokōd flaisk endi bakōd brōd bī þemō herþe.",
+    "diff": [
+     {
+      "corpus": "fleisk",
+      "generated": "flaisk",
+      "source": "derived: class n_C"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 189,
+    "gold": "Hē waskōd þat linīn endi hangit it an þerō sunna.",
+    "status": "different",
+    "got": "Hē waskōd þea līna endi hangit it an þerō sunnūn.",
+    "diff": [
+     {
+      "corpus": "þat",
+      "generated": "þea",
+      "source": "stored"
+     },
+     {
+      "corpus": "linīn",
+      "generated": "līna",
+      "source": "stored"
+     },
+     {
+      "corpus": "sunna",
+      "generated": "sunnūn",
+      "source": "stored"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 190,
+    "gold": "Þat wīƀ weƀid fano endi siuwit ira wād.",
+    "status": "different",
+    "got": "Þat wīƀ weƀid fanon endi siuwit ira wād.",
+    "diff": [
+     {
+      "corpus": "fano",
+      "generated": "fanon",
+      "source": "derived: class m_o"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 191,
+    "gold": "Siu malid korn endi knedid þan daig.",
+    "status": "identical",
+    "got": "Siu malid korn endi knedid þan daig.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 192,
+    "gold": "Wiskja þan flōr endi luki þea duri!",
+    "status": "identical",
+    "got": "Wiskja þan flōr endi luki þea duri!",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 193,
+    "gold": "Þan hunger kwimit, itit þē man brōd mid honig endi drinkid milok.",
+    "status": "identical",
+    "got": "Þan hunger kwimit, itit þē man brōd mid honig endi drinkid milok.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 194,
+    "gold": "Oƀ þē regan ni stoppōd, þō faramēs wē ni te þemō stapule.",
+    "status": "identical",
+    "got": "Oƀ þē regan ni stoppōd, þō faramēs wē ni te þemō stapule.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 195,
+    "gold": "In þemō wintre sind þea nahti lang endi kald. Wē sittjamēs bī þemō herþe endi saggju ik alda saga.",
+    "status": "different",
+    "got": "In þemō wintre sind þea nahti lang endi kald. Wē sittjamēs bī þemō herþe endi saggju ik alde saga.",
+    "diff": [
+     {
+      "corpus": "alda",
+      "generated": "alde",
+      "source": "stored"
+     }
+    ],
+    "order": true
+   }
+  ],
+  "plain": [
+   {
+    "id": 1,
+    "gold": "Sigifriþ kuninges sunu",
+    "status": "same words",
+    "got": "Sigifriþ, kuninges sunu",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 2,
+    "gold": "Sigifriþes helm",
+    "status": "identical",
+    "got": "Sigifriþes helm",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 3,
+    "gold": "Sigifriþ ist kuning",
+    "status": "same words",
+    "got": "Sigifriþ ist kuning.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 4,
+    "gold": "Sigifriþ ist kuninges sunu",
+    "status": "same words",
+    "got": "Sigifriþ ist kuninges sunu.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 5,
+    "gold": "Hring ist blank",
+    "status": "same words",
+    "got": "Hring ist blank.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 6,
+    "gold": "Helm ist sigifriþes",
+    "status": "same words",
+    "got": "Helm ist sigifriþes.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 7,
+    "gold": "Ik bim sigifriþ",
+    "status": "licensed variant",
+    "got": "Ik bin sigifriþ.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 8,
+    "gold": "Ik bim kuninges sunu",
+    "status": "licensed variant",
+    "got": "Ik bin kuninges sunu.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 9,
+    "gold": "Þū bis kuning",
+    "status": "licensed variant",
+    "got": "Þū bist kuning.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 10,
+    "gold": "Þū bis mīn aiþbrōþer",
+    "status": "licensed variant",
+    "got": "Þū bist mīn aiþbrōþer.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 11,
+    "gold": "Aiþbrōþre winnant",
+    "status": "same words",
+    "got": "Aiþbrōþre winnant.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 12,
+    "gold": "Āl swimmit in rīne",
+    "status": "same words",
+    "got": "Āl swimmit in rīne.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 13,
+    "gold": "Sigifriþes augun sind blāo",
+    "status": "same words",
+    "got": "Sigifriþes augun sind blāo.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 14,
+    "gold": "Ik drinku watres",
+    "status": "same words",
+    "got": "Ik drinku watres.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 17,
+    "gold": "Kuning drinkid.",
+    "status": "identical",
+    "got": "Kuning drinkid.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 18,
+    "gold": "Ik etu brōd.",
+    "status": "identical",
+    "got": "Ik etu brōd.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 19,
+    "gold": "Þū sihis himil.",
+    "status": "identical",
+    "got": "Þū sihis himil.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 20,
+    "gold": "Aiþbrōþre farant in rīne.",
+    "status": "identical",
+    "got": "Aiþbrōþre farant in rīne.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 21,
+    "gold": "Kuning giƀid brōd sune.",
+    "status": "licensed variant",
+    "got": "Kuning giƀit brōd sune.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 22,
+    "gold": "Aiþbrōþre sāhun sigifriþ.",
+    "status": "identical",
+    "got": "Aiþbrōþre sāhun sigifriþ.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 23,
+    "gold": "Sigifriþ nam mīn swerd.",
+    "status": "identical",
+    "got": "Sigifriþ nam mīn swerd.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 24,
+    "gold": "Ik willju sehan sigifriþ.",
+    "status": "identical",
+    "got": "Ik willju sehan sigifriþ.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 25,
+    "gold": "Werþe sigifriþ mīn aiþbrōþer.",
+    "status": "identical",
+    "got": "Werþe sigifriþ mīn aiþbrōþer.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 26,
+    "gold": "Ik haurju sigifriþ sprekan.",
+    "status": "identical",
+    "got": "Ik haurju sigifriþ sprekan.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 33,
+    "gold": "Sigifriþ, þe kuninges sunu ist, ferit in rīne.",
+    "status": "identical",
+    "got": "Sigifriþ, þe kuninges sunu ist, ferit in rīne.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 34,
+    "gold": "Ik willju sehan swerd, þat sigifriþ gaƀ.",
+    "status": "identical",
+    "got": "Ik willju sehan swerd, þat sigifriþ gaƀ.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 35,
+    "gold": "Ik weit þat sigifriþ aiþbrōþer mīn ist.",
+    "status": "identical",
+    "got": "Ik weit þat sigifriþ aiþbrōþer mīn ist.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 36,
+    "gold": "Fader sagida þat helm gōd was.",
+    "status": "identical",
+    "got": "Fader sagida þat helm gōd was.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 37,
+    "gold": "Þan sigifriþ swerd nam, sāhun aiþbrōþre.",
+    "status": "identical",
+    "got": "Þan sigifriþ swerd nam, sāhun aiþbrōþre.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 38,
+    "gold": "Ēr þū feris, giƀ mē brōd.",
+    "status": "licensed variant",
+    "got": "Ēr þū feris, giƀ mīr brōd.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 39,
+    "gold": "Oƀ þū kuning bis, þan giƀis þū brōd.",
+    "status": "licensed variant",
+    "got": "Oƀ þū kuning bist, þan giƀis þū brōd.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 40,
+    "gold": "Ni sī aiþ, oƀ blōd ni sī.",
+    "status": "identical",
+    "got": "Ni sī aiþ, oƀ blōd ni sī.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 41,
+    "gold": "Sō sigifriþ ferit, sō faru ik.",
+    "status": "identical",
+    "got": "Sō sigifriþ ferit, sō faru ik.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 42,
+    "gold": "Sō þiodarīk winnit, sō winnamēs wē.",
+    "status": "different",
+    "got": "Sō þiudarīk winnit, sō winnamēs wē.",
+    "diff": [
+     {
+      "corpus": "þiodarīk",
+      "generated": "þiudarīk",
+      "source": "derived: class m_C"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 43,
+    "gold": "Sigifriþ was gaslagan fan hagane.",
+    "status": "identical",
+    "got": "Sigifriþ was gaslagan fan hagane.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 44,
+    "gold": "Sigifriþ, aiþbrōþer mīn, winnit gunþ.",
+    "status": "identical",
+    "got": "Sigifriþ, aiþbrōþer mīn, winnit gunþ.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 45,
+    "gold": "Grimahild, kuninges dohter, kwam.",
+    "status": "identical",
+    "got": "Grimahild, kuninges dohter, kwam.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 46,
+    "gold": "Wurd ni mugun wē fliohan.",
+    "status": "different",
+    "got": "Wurd ni mugun wē fliuhan.",
+    "diff": [
+     {
+      "corpus": "fliohan",
+      "generated": "fliuhan",
+      "source": "stored"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 47,
+    "gold": "Aiþ ni skal man brekan.",
+    "status": "identical",
+    "got": "Aiþ ni skal man brekan.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 48,
+    "gold": "Þiodarīk kwam mid gaire endi swerde.",
+    "status": "different",
+    "got": "Þiudarīk kwam mid gaire endi swerde.",
+    "diff": [
+     {
+      "corpus": "þiodarīk",
+      "generated": "þiudarīk",
+      "source": "derived: class m_C"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 49,
+    "gold": "Aiþbrōþre bindant aiþ mid blōde.",
+    "status": "identical",
+    "got": "Aiþbrōþre bindant aiþ mid blōde.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 50,
+    "gold": "Sigimund was fader sigifriþes, endi sigilind was mōder.",
+    "status": "same words",
+    "got": "Sigimund was fader sigifriþes endi sigilind was mōder.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 51,
+    "gold": "Slōh sigifriþ drakon mid swerde.",
+    "status": "identical",
+    "got": "Slōh sigifriþ drakon mid swerde.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 52,
+    "gold": "In berge smiþōdun dwergōs swerd.",
+    "status": "identical",
+    "got": "In berge smiþōdun dwergōs swerd.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 63,
+    "gold": "Ēris fraus Rīn.",
+    "status": "same words",
+    "got": "Ēris fraus rīn.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 64,
+    "gold": "Þeuda uƀarfōr gafruranan Rīn.",
+    "status": "different",
+    "got": "Þiuda uƀarfōr gafruranan rīn.",
+    "diff": [
+     {
+      "corpus": "þeuda",
+      "generated": "þiuda",
+      "source": "stored"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 65,
+    "gold": "Þeuda uƀarfōr Rīn, þe fraus.",
+    "status": "different",
+    "got": "Þiuda uƀarfōr rīn, þe fraus.",
+    "diff": [
+     {
+      "corpus": "þeuda",
+      "generated": "þiuda",
+      "source": "stored"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 67,
+    "gold": "Hwē slōh drakon?",
+    "status": "identical",
+    "got": "Hwē slōh drakon?",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 68,
+    "gold": "Hwat sihis þū in holte?",
+    "status": "identical",
+    "got": "Hwat sihis þū in holte?",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 69,
+    "gold": "Hwī gangis þū te burgi?",
+    "status": "identical",
+    "got": "Hwī gangis þū te burgi?",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 70,
+    "gold": "Hwō smiþōd man swerd fan stāle?",
+    "status": "identical",
+    "got": "Hwō smiþōd man swerd fan stāle?",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 71,
+    "gold": "Hwār sitit kuning?",
+    "status": "identical",
+    "got": "Hwār sitit kuning?",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 72,
+    "gold": "Hwanne kwimit hari?",
+    "status": "identical",
+    "got": "Hwanne kwimit hari?",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 73,
+    "gold": "Hweþar ist þat swerd gōd?",
+    "status": "identical",
+    "got": "Hweþar ist þat swerd gōd?",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 74,
+    "gold": "Hwelīk man kann smiþōn stāl?",
+    "status": "identical",
+    "got": "Hwelīk man kann smiþōn stāl?",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 75,
+    "gold": "Hwat dōs þū mid golde?",
+    "status": "identical",
+    "got": "Hwat dōs þū mid golde?",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 76,
+    "gold": "Hwē haƀit mīn helm?",
+    "status": "identical",
+    "got": "Hwē haƀit mīn helm?",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 77,
+    "gold": "Hwār liggit īsarn in berge?",
+    "status": "different",
+    "got": "Hwār ligit īsarn in berge?",
+    "diff": [
+     {
+      "corpus": "liggit",
+      "generated": "ligit",
+      "source": "derived: strong_j Class V Strong"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 78,
+    "gold": "Hwī drinkit hē wīn endi ni medu?",
+    "status": "licensed variant",
+    "got": "Hwī drinkid hē wīn endi ni medu?",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 79,
+    "gold": "Ik ni sehu wolf in holte.",
+    "status": "identical",
+    "got": "Ik ni sehu wolf in holte.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 80,
+    "gold": "Hē ni kann sprekan frankisk.",
+    "status": "identical",
+    "got": "Hē ni kann sprekan frankisk.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 81,
+    "gold": "Siu ni wili faran uƀar water.",
+    "status": "identical",
+    "got": "Siu ni wili faran uƀar water.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 82,
+    "gold": "Ni nemu ik gold āna aiþ.",
+    "status": "identical",
+    "got": "Ni nemu ik gold āna aiþ.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 83,
+    "gold": "Wē ni sāhun fīand in felde.",
+    "status": "identical",
+    "got": "Wē ni sāhun fīand in felde.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 84,
+    "gold": "Þū ni skalt brekan swerd.",
+    "status": "identical",
+    "got": "Þū ni skalt brekan swerd.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 85,
+    "gold": "Ni ist regan hiudag.",
+    "status": "identical",
+    "got": "Ni ist regan hiudag.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 86,
+    "gold": "Man ni mag swimman in kalde watre.",
+    "status": "identical",
+    "got": "Man ni mag swimman in kalde watre.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 87,
+    "gold": "Hē ni sagida wār word.",
+    "status": "identical",
+    "got": "Hē ni sagida wār word.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 88,
+    "gold": "Ni fallit snaiwo in sumere.",
+    "status": "different",
+    "got": "Ni fallit snaiwo in sumare.",
+    "diff": [
+     {
+      "corpus": "sumere",
+      "generated": "sumare",
+      "source": "derived: class m_C"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 89,
+    "gold": "Giƀ mē swerd!",
+    "status": "licensed variant",
+    "got": "Giƀ mīr swerd!",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 90,
+    "gold": "Gang te brunne endi drag water!",
+    "status": "different",
+    "got": "Gang te brunnen endi drag water!",
+    "diff": [
+     {
+      "corpus": "brunne",
+      "generated": "brunnen",
+      "source": "derived: class m_o"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 91,
+    "gold": "Sih! Sunna gangit up.",
+    "status": "identical",
+    "got": "Sih! Sunna gangit up.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 92,
+    "gold": "Sprik wār word, aiþbrōþer!",
+    "status": "identical",
+    "got": "Sprik wār word, aiþbrōþer!",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 93,
+    "gold": "Nim helm endi skild!",
+    "status": "identical",
+    "got": "Nim helm endi skild!",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 94,
+    "gold": "Siti bī fūire endi it brōd!",
+    "status": "identical",
+    "got": "Siti bī fūire endi it brōd!",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 95,
+    "gold": "Bind swerd te arme!",
+    "status": "identical",
+    "got": "Bind swerd te arme!",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 96,
+    "gold": "Slah īsarn mid hamare!",
+    "status": "identical",
+    "got": "Slah īsarn mid hamare!",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 97,
+    "gold": "Oƀ regan kwimit, þan gangan wē in hūs.",
+    "status": "identical",
+    "got": "Oƀ regan kwimit, þan gangan wē in hūs.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 98,
+    "gold": "Oƀ þū swerd hefis, þan kanst þū fehtan.",
+    "status": "identical",
+    "got": "Oƀ þū swerd hefis, þan kanst þū fehtan.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 99,
+    "gold": "Ēr sunna up gangit, smiþōm ik in smiþþa.",
+    "status": "different",
+    "got": "Ēr sunna up gangit, smiþōm ik in smiþþe.",
+    "diff": [
+     {
+      "corpus": "smiþþa",
+      "generated": "smiþþe",
+      "source": "derived: class f_a"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 100,
+    "gold": "Þan wind blāid, fallant bladi fan baume.",
+    "status": "different",
+    "got": "Þan wind blāit, fallant blad fan baume.",
+    "diff": [
+     {
+      "corpus": "bladi",
+      "generated": "blad",
+      "source": "derived: class n_C"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 101,
+    "gold": "Hwanda hē triuwi ist, geƀu ik imu hring.",
+    "status": "identical",
+    "got": "Hwanda hē triuwi ist, geƀu ik imu hring.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 102,
+    "gold": "Ēr þū fehtis, nim skild!",
+    "status": "identical",
+    "got": "Ēr þū fehtis, nim skild!",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 103,
+    "gold": "Oƀ wē aiþ bindamēs, þan sind wē aiþbrōþre.",
+    "status": "identical",
+    "got": "Oƀ wē aiþ bindamēs, þan sind wē aiþbrōþre.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 104,
+    "gold": "Þan winter kwimit, friusid water in Rīne.",
+    "status": "same words",
+    "got": "Þan winter kwimit, friusid water in rīne.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 105,
+    "gold": "Hwanda siu wīsu ist, haurit kuning ira word.",
+    "status": "different",
+    "got": "Hwanda siu wīs ist, haurit kuning ira word.",
+    "diff": [
+     {
+      "corpus": "wīsu",
+      "generated": "wīs",
+      "source": "stored"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 106,
+    "gold": "Ēr hari kwimit, skulumēs wē swerdu garon.",
+    "status": "refused",
+    "got": "'garon' is not in the lexicon as verb",
+    "diff": [],
+    "order": false
+   },
+   {
+    "id": 107,
+    "gold": "Smiþ smiþōd swerd uƀar anafalt.",
+    "status": "different",
+    "got": "Smiþ smiþōd swerd uƀar anafalte.",
+    "diff": [
+     {
+      "corpus": "anafalt",
+      "generated": "anafalte",
+      "source": "derived: class n_C"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 108,
+    "gold": "Kol glōid in fūire endi īsarn wirþit raud.",
+    "status": "licensed variant",
+    "got": "Kol glōit in fūire endi īsarn wirþit raud.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 109,
+    "gold": "Mid hamare endi anafalt makōd smiþ hring.",
+    "status": "different",
+    "got": "Mid hamare endi anafalte makōt smiþ hring.",
+    "diff": [
+     {
+      "corpus": "anafalt",
+      "generated": "anafalte",
+      "source": "derived: class n_C"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 110,
+    "gold": "Ik graƀu īsarn ūt fan berge.",
+    "status": "identical",
+    "got": "Ik graƀu īsarn ūt fan berge.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 111,
+    "gold": "Stāl ist hardiro þan īsarn.",
+    "status": "identical",
+    "got": "Stāl ist hardiro þan īsarn.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 112,
+    "gold": "Smiþ sattit helm in water, þat it kōl werþe.",
+    "status": "identical",
+    "got": "Smiþ sattit helm in water, þat it kōl werþe.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 113,
+    "gold": "Wē smiþōdum swerdu endi skildōs in smiþþa.",
+    "status": "different",
+    "got": "Wē smiþōdum swerdu endi skildōs in smiþþe.",
+    "diff": [
+     {
+      "corpus": "smiþþa",
+      "generated": "smiþþe",
+      "source": "derived: class f_a"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 114,
+    "gold": "Hamar fellit uƀar anafalt endi stāl singit.",
+    "status": "licensed variant",
+    "got": "Hamar fallit uƀar anafalt endi stāl singit.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 115,
+    "gold": "Wind blāid kald fan norþ.",
+    "status": "licensed variant",
+    "got": "Wind blāit kald fan norþ.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 116,
+    "gold": "In sumere ist dag lang endi naht skurt.",
+    "status": "different",
+    "got": "In sumare ist dag lang endi naht skurt.",
+    "diff": [
+     {
+      "corpus": "sumere",
+      "generated": "sumare",
+      "source": "derived: class m_C"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 117,
+    "gold": "Snaiwo fallit uƀar bergōs endi feld.",
+    "status": "identical",
+    "got": "Snaiwo fallit uƀar bergōs endi feld.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 118,
+    "gold": "Rīn rinnit þuruh land te wester.",
+    "status": "identical",
+    "got": "Rīn rinnit þuruh land te wester.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 119,
+    "gold": "Māno skīnit berht in nahte.",
+    "status": "different",
+    "got": "Māno skīnit berht in nahti.",
+    "diff": [
+     {
+      "corpus": "nahte",
+      "generated": "nahti",
+      "source": "derived: class f_C"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 120,
+    "gold": "In wintre friusid erþa endi baumōs stānt kald.",
+    "status": "different",
+    "got": "In wintre friusid erþa endi baumōs standant kald.",
+    "diff": [
+     {
+      "corpus": "stānt",
+      "generated": "standant",
+      "source": "derived: strong Class VI Strong"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 121,
+    "gold": "Wē etamēs brōd endi drinkamēs alu.",
+    "status": "identical",
+    "got": "Wē etamēs brōd endi drinkamēs alu.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 122,
+    "gold": "Siu bakid hlaiƀ in haite askon.",
+    "status": "different",
+    "got": "Siu bekit hlaiƀ in haitēm askon.",
+    "diff": [
+     {
+      "corpus": "bakid",
+      "generated": "bekit",
+      "source": "derived: strong Class VI Strong"
+     },
+     {
+      "corpus": "haite",
+      "generated": "haitēm",
+      "source": "derived: strong adjective"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 123,
+    "gold": "Flaisk hangit uƀar fūire in ketile.",
+    "status": "identical",
+    "got": "Flaisk hangit uƀar fūire in ketile.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 124,
+    "gold": "Salt makōd brōd gōd.",
+    "status": "licensed variant",
+    "got": "Salt makōt brōd gōd.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 125,
+    "gold": "Honig ist gōd mid brōde.",
+    "status": "identical",
+    "got": "Honig ist gōd mid brōde.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 126,
+    "gold": "Ik biddju korn endi brōd fan gadurōne.",
+    "status": "refused",
+    "got": "'gadurōn' is not in the lexicon as noun/name",
+    "diff": [],
+    "order": false
+   },
+   {
+    "id": 127,
+    "gold": "Þē gast kwimit fan ferre lande.",
+    "status": "identical",
+    "got": "Þē gast kwimit fan ferre lande.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 128,
+    "gold": "Wē faramēs te burgi mid wagone.",
+    "status": "different",
+    "got": "Wē faramēs te burgi mid wagane.",
+    "diff": [
+     {
+      "corpus": "wagone",
+      "generated": "wagane",
+      "source": "derived: class m_C"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 129,
+    "gold": "Ik geƀu silƀer endi nemu salt.",
+    "status": "identical",
+    "got": "Ik geƀu silƀer endi nemu salt.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 130,
+    "gold": "Weg ist lang fan Rīne te burgi.",
+    "status": "same words",
+    "got": "Weg ist lang fan rīne te burgi.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 131,
+    "gold": "Gastas bringant wīn fan sunþer.",
+    "status": "identical",
+    "got": "Gastas bringant wīn fan sunþer.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 132,
+    "gold": "Hros rinnit horsk uƀar feld.",
+    "status": "identical",
+    "got": "Hros rinnit horsk uƀar feld.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 133,
+    "gold": "Ik rīdu hros te holte.",
+    "status": "identical",
+    "got": "Ik rīdu hros te holte.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 134,
+    "gold": "Wolf jagid in nahte endi hund wakēd bī hūse.",
+    "status": "different",
+    "got": "Wolf jagōd in nahti endi hund wakēd bī hūse.",
+    "diff": [
+     {
+      "corpus": "jagid",
+      "generated": "jagōd",
+      "source": "derived: weak2"
+     },
+     {
+      "corpus": "nahte",
+      "generated": "nahti",
+      "source": "derived: class f_C"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 135,
+    "gold": "Wē jagidun hirut mid bogon.",
+    "status": "different",
+    "got": "Wē jagōdum hirut mid bogon.",
+    "diff": [
+     {
+      "corpus": "jagidun",
+      "generated": "jagōdum",
+      "source": "derived: weak2"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 136,
+    "gold": "Fisk swimmit in watre endi fogal fleugit in himile.",
+    "status": "identical",
+    "got": "Fisk swimmit in watre endi fogal fleugit in himile.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 137,
+    "gold": "Sigifriþ ist baldiro þan al manni.",
+    "status": "different",
+    "got": "Sigifriþ ist baldiro þan ale manni.",
+    "diff": [
+     {
+      "corpus": "al",
+      "generated": "ale",
+      "source": "derived: strong adjective"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 138,
+    "gold": "Berg ist hauhiro þan holt.",
+    "status": "identical",
+    "got": "Berg ist hauhiro þan holt.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 139,
+    "gold": "Gold ist swāriro þan silƀer.",
+    "status": "identical",
+    "got": "Gold ist swāriro þan silƀer.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 140,
+    "gold": "Þat ist þē mikillisto helm in lande.",
+    "status": "identical",
+    "got": "Þat ist þē mikillisto helm in lande.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 141,
+    "gold": "Naht ist kaldiro þan dag.",
+    "status": "identical",
+    "got": "Naht ist kaldiro þan dag.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 142,
+    "gold": "Smiþ, þe swerd smiþōda, ist ald.",
+    "status": "identical",
+    "got": "Smiþ, þe swerd smiþōda, ist ald.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 143,
+    "gold": "Hros, þat in felde stōd, ist hwīt.",
+    "status": "identical",
+    "got": "Hros, þat in felde stōd, ist hwīt.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 144,
+    "gold": "Ik sehu berg, þe hauh in himil gangit.",
+    "status": "identical",
+    "got": "Ik sehu berg, þe hauh in himil gangit.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 145,
+    "gold": "Aiþbrōþre, þe aiþ swōrun, fehtant mid.",
+    "status": "identical",
+    "got": "Aiþbrōþre, þe aiþ swōrun, fehtant mid.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 146,
+    "gold": "Water, þat fan berge rinnit, ist kald.",
+    "status": "identical",
+    "got": "Water, þat fan berge rinnit, ist kald.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 147,
+    "gold": "Ik bin smiþes sunu endi ik smiþōm stāl.",
+    "status": "identical",
+    "got": "Ik bin smiþes sunu endi ik smiþōm stāl.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 148,
+    "gold": "Þō sprak kuning te þiudu endi sagida wār word.",
+    "status": "different",
+    "got": "Þō sprak kuning te þiudu endi sagida wāre word.",
+    "diff": [
+     {
+      "corpus": "wār",
+      "generated": "wāre",
+      "source": "stored"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 149,
+    "gold": "Wē skulumēs faran, ēr sunna niþer gangit.",
+    "status": "identical",
+    "got": "Wē skulumēs faran, ēr sunna niþer gangit.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 150,
+    "gold": "Giƀ mē alu endi siti mid mē bī fūire!",
+    "status": "licensed variant",
+    "got": "Giƀ mīr alu endi siti mid mīr bī fūire!",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 161,
+    "gold": "Ik grōtju þan gast mid wunnjon.",
+    "status": "different",
+    "got": "Ik grōtju þē gast mid wunnjon.",
+    "diff": [
+     {
+      "corpus": "þan",
+      "generated": "þē",
+      "source": "plain register"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 162,
+    "gold": "Willikwemo, friund! Siti bī þemō herþe.",
+    "status": "different",
+    "got": "Willikwemo, friund! Siti bī þē herþ.",
+    "diff": [
+     {
+      "corpus": "þemō",
+      "generated": "þē",
+      "source": "plain register"
+     },
+     {
+      "corpus": "herþe",
+      "generated": "herþ",
+      "source": "derived: class m_C"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 163,
+    "gold": "Ik þankōm þīr furi þīn helpa.",
+    "status": "identical",
+    "got": "Ik þankōm þīr furi þīn helpa.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 164,
+    "gold": "Hē liubit þat wīƀ mid aller hertan.",
+    "status": "different",
+    "got": "Hē liubit þat wīƀ mid ale hertan.",
+    "diff": [
+     {
+      "corpus": "aller",
+      "generated": "ale",
+      "source": "derived: plain-register dative"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 165,
+    "gold": "Nīþ endi sorga tarit þat herta.",
+    "status": "different",
+    "got": "Nīþ endi sorga tarjant þat herta.",
+    "diff": [
+     {
+      "corpus": "tarit",
+      "generated": "tarjant",
+      "source": "stored"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 166,
+    "gold": "Siu ist sairag, hwanda ira friund fōr.",
+    "status": "identical",
+    "got": "Siu ist sairag, hwanda ira friund fōr.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 167,
+    "gold": "Ik andrādu þat dunkal in þemō walda.",
+    "status": "different",
+    "got": "Ik andrādu þat dunkal in þē walda.",
+    "diff": [
+     {
+      "corpus": "þemō",
+      "generated": "þē",
+      "source": "plain register"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 168,
+    "gold": "Wē wānjamēs þat hē sān kwimit.",
+    "status": "identical",
+    "got": "Wē wānjamēs þat hē sān kwimit.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 169,
+    "gold": "Þū bist mōþi. Gang te þemō beddi.",
+    "status": "different",
+    "got": "Þū bist mōþi. Gang te þē beddi.",
+    "diff": [
+     {
+      "corpus": "þemō",
+      "generated": "þē",
+      "source": "plain register"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 170,
+    "gold": "Þat kind ist blīþi endi springit in þemō garda.",
+    "status": "different",
+    "got": "Þat kind ist blīþi endi springit in þē gardō.",
+    "diff": [
+     {
+      "corpus": "þemō",
+      "generated": "þē",
+      "source": "plain register"
+     },
+     {
+      "corpus": "garda",
+      "generated": "gardō",
+      "source": "derived: class unknown, bare form"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 171,
+    "gold": "Mīn hauƀid ist hait endi mīn handi kald.",
+    "status": "identical",
+    "got": "Mīn hauƀid ist hait endi mīn handi kald.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 172,
+    "gold": "Hē hwōstōd endi fneusit ofto.",
+    "status": "identical",
+    "got": "Hē hwōstōd endi fneusit ofto.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 173,
+    "gold": "Ik swaitju after langē werke bī þerō smiþþa.",
+    "status": "different",
+    "got": "Ik swaitju after lange werke bī þē smiþþa.",
+    "diff": [
+     {
+      "corpus": "langē",
+      "generated": "lange",
+      "source": "derived: plain-register dative"
+     },
+     {
+      "corpus": "þerō",
+      "generated": "þē",
+      "source": "plain register"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 174,
+    "gold": "Mīn auga sihit þat berht fūir endi mīn ōra haurit þan wind.",
+    "status": "different",
+    "got": "Mīn auga sihit þat berht fūir endi mīn aura haurit þē wind.",
+    "diff": [
+     {
+      "corpus": "ōra",
+      "generated": "aura",
+      "source": "stored"
+     },
+     {
+      "corpus": "þan",
+      "generated": "þē",
+      "source": "plain register"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 175,
+    "gold": "It dagēd. Þiu sunna rīsit uƀar þat land.",
+    "status": "different",
+    "got": "It dagēd. Þē sunna rīsit uƀar þat land.",
+    "diff": [
+     {
+      "corpus": "þiu",
+      "generated": "þē",
+      "source": "plain register"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 176,
+    "gold": "Gestaron reganōda it, ok hiudag ist þiu sunna berht.",
+    "status": "different",
+    "got": "Gestaron reganōda it, ok hiudag ist þē sunna berht.",
+    "diff": [
+     {
+      "corpus": "þiu",
+      "generated": "þē",
+      "source": "plain register"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 177,
+    "gold": "In þemō morgane smiþōm ik īsarn, in þemō āƀande slāpu ik.",
+    "status": "different",
+    "got": "In þē morgan smiþōm ik īsarn, in þē āƀand slāpu ik.",
+    "diff": [
+     {
+      "corpus": "þemō",
+      "generated": "þē",
+      "source": "plain register"
+     },
+     {
+      "corpus": "morgane",
+      "generated": "morgan",
+      "source": "derived: class m_C"
+     },
+     {
+      "corpus": "þemō",
+      "generated": "þē",
+      "source": "plain register"
+     },
+     {
+      "corpus": "āƀande",
+      "generated": "āƀand",
+      "source": "derived: class m_C"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 178,
+    "gold": "Nū ist middidag. Þē smiþ itit brōd endi drinkid water.",
+    "status": "identical",
+    "got": "Nū ist middidag. Þē smiþ itit brōd endi drinkid water.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 179,
+    "gold": "Frō in þemō morgane wakēd hē, ēr þiu sunna rīsit.",
+    "status": "different",
+    "got": "Frō in þē morgan wakēd hē, ēr þē sunna rīsit.",
+    "diff": [
+     {
+      "corpus": "þemō",
+      "generated": "þē",
+      "source": "plain register"
+     },
+     {
+      "corpus": "morgane",
+      "generated": "morgan",
+      "source": "derived: class m_C"
+     },
+     {
+      "corpus": "þiu",
+      "generated": "þē",
+      "source": "plain register"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 180,
+    "gold": "Ik kaupju þat swerd furi twēntig penninga.",
+    "status": "different",
+    "got": "Ik kaupju þat swerd furi twaintig penninga.",
+    "diff": [
+     {
+      "corpus": "twēntig",
+      "generated": "twaintig",
+      "source": "stored"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 181,
+    "gold": "Hē sellit honig endi aj an þemō stapule.",
+    "status": "different",
+    "got": "Hē sellit honig endi aj an þē stapul.",
+    "diff": [
+     {
+      "corpus": "þemō",
+      "generated": "þē",
+      "source": "plain register"
+     },
+     {
+      "corpus": "stapule",
+      "generated": "stapul",
+      "source": "stored"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 182,
+    "gold": "Skuld skal man geldan. Þat ist þiu ēwa.",
+    "status": "different",
+    "got": "Skuld skal man geldan. Þat ist þē aiwa.",
+    "diff": [
+     {
+      "corpus": "þiu",
+      "generated": "þē",
+      "source": "plain register"
+     },
+     {
+      "corpus": "ēwa",
+      "generated": "aiwa",
+      "source": "derived: class f_a"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 183,
+    "gold": "Þē kaup ist gōd. Ik geƀu þīr fīf penninga endi þū giƀis mīr þat silƀer.",
+    "status": "identical",
+    "got": "Þē kaup ist gōd. Ik geƀu þīr fīf penninga endi þū giƀis mīr þat silƀer.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 184,
+    "gold": "Kwim hēr! Sprik nū endi sagi mīr þat word.",
+    "status": "identical",
+    "got": "Kwim hēr! Sprik nū endi sagi mīr þat word.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 185,
+    "gold": "Sih! Þat hros kwimit uƀar þea aha.",
+    "status": "different",
+    "got": "Sih! Þat hros kwimit uƀar þē aha.",
+    "diff": [
+     {
+      "corpus": "þea",
+      "generated": "þē",
+      "source": "plain register"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 186,
+    "gold": "Hauri! Ni sprik sō hlūd. Þat kind slāpid.",
+    "status": "licensed variant",
+    "got": "Hauri! Ni sprik sō hlūd. Þat kind slāpit.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 187,
+    "gold": "Giƀ mīr þan skild endi halt þea strāta!",
+    "status": "different",
+    "got": "Giƀ mīr þē skild endi halt þē strāta!",
+    "diff": [
+     {
+      "corpus": "þan",
+      "generated": "þē",
+      "source": "plain register"
+     },
+     {
+      "corpus": "þea",
+      "generated": "þē",
+      "source": "plain register"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 188,
+    "gold": "Siu kokōd fleisk endi bakōd brōd bī þemō herþe.",
+    "status": "different",
+    "got": "Siu kokōd flaisk endi bakōd brōd bī þē herþ.",
+    "diff": [
+     {
+      "corpus": "fleisk",
+      "generated": "flaisk",
+      "source": "derived: class n_C"
+     },
+     {
+      "corpus": "þemō",
+      "generated": "þē",
+      "source": "plain register"
+     },
+     {
+      "corpus": "herþe",
+      "generated": "herþ",
+      "source": "derived: class m_C"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 189,
+    "gold": "Hē waskōd þat linīn endi hangit it an þerō sunna.",
+    "status": "different",
+    "got": "Hē waskōd þē līna endi hangit it an þē sunnūn.",
+    "diff": [
+     {
+      "corpus": "þat",
+      "generated": "þē",
+      "source": "plain register"
+     },
+     {
+      "corpus": "linīn",
+      "generated": "līna",
+      "source": "stored"
+     },
+     {
+      "corpus": "þerō",
+      "generated": "þē",
+      "source": "plain register"
+     },
+     {
+      "corpus": "sunna",
+      "generated": "sunnūn",
+      "source": "stored"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 190,
+    "gold": "Þat wīƀ weƀid fano endi siuwit ira wād.",
+    "status": "different",
+    "got": "Þat wīƀ weƀid fanon endi siuwit ira wād.",
+    "diff": [
+     {
+      "corpus": "fano",
+      "generated": "fanon",
+      "source": "derived: class m_o"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 191,
+    "gold": "Siu malid korn endi knedid þan daig.",
+    "status": "different",
+    "got": "Siu malid korn endi knedid þē daig.",
+    "diff": [
+     {
+      "corpus": "þan",
+      "generated": "þē",
+      "source": "plain register"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 192,
+    "gold": "Wiskja þan flōr endi luki þea duri!",
+    "status": "different",
+    "got": "Wiskja þē flōr endi luki þē duri!",
+    "diff": [
+     {
+      "corpus": "þan",
+      "generated": "þē",
+      "source": "plain register"
+     },
+     {
+      "corpus": "þea",
+      "generated": "þē",
+      "source": "plain register"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 193,
+    "gold": "Þan hunger kwimit, itit þē man brōd mid honig endi drinkid milok.",
+    "status": "identical",
+    "got": "Þan hunger kwimit, itit þē man brōd mid honig endi drinkid milok.",
+    "diff": [],
+    "order": true
+   },
+   {
+    "id": 194,
+    "gold": "Oƀ þē regan ni stoppōd, þō faramēs wē ni te þemō stapule.",
+    "status": "different",
+    "got": "Oƀ þē regan ni stoppōd, þō faramēs wē ni te þē stapul.",
+    "diff": [
+     {
+      "corpus": "þemō",
+      "generated": "þē",
+      "source": "plain register"
+     },
+     {
+      "corpus": "stapule",
+      "generated": "stapul",
+      "source": "stored"
+     }
+    ],
+    "order": true
+   },
+   {
+    "id": 195,
+    "gold": "In þemō wintre sind þea nahti lang endi kald. Wē sittjamēs bī þemō herþe endi saggju ik alda saga.",
+    "status": "different",
+    "got": "In þē winter sind þē nahti lang endi kald. Wē sittjamēs bī þē herþ endi saggju ik alde saga.",
+    "diff": [
+     {
+      "corpus": "þemō",
+      "generated": "þē",
+      "source": "plain register"
+     },
+     {
+      "corpus": "wintre",
+      "generated": "winter",
+      "source": "derived: class m_C"
+     },
+     {
+      "corpus": "þea",
+      "generated": "þē",
+      "source": "plain register"
+     },
+     {
+      "corpus": "þemō",
+      "generated": "þē",
+      "source": "plain register"
+     },
+     {
+      "corpus": "herþe",
+      "generated": "herþ",
+      "source": "derived: class m_C"
+     },
+     {
+      "corpus": "alda",
+      "generated": "alde",
+      "source": "stored"
+     }
+    ],
+    "order": true
+   }
+  ]
+ },
+ "links": [],
+ "paradigm_tally": {
+  "m_C": {
+   "right": 298,
+   "wrong": 95
+  },
+  "m_u": {
+   "right": 12,
+   "wrong": 4
+  },
+  "Class IV Strong": {
+   "right": 77,
+   "wrong": 4
+  },
+  "f_C": {
+   "right": 80,
+   "wrong": 44
+  },
+  "Irregular": {
+   "refused": 100,
+   "right": 4,
+   "t/d only": 3,
+   "wrong": 20
+  },
+  "Class III Strong": {
+   "right": 275,
+   "t/d only": 14,
+   "wrong": 5
+  },
+  "n_C": {
+   "right": 164,
+   "wrong": 24
+  },
+  "n_a": {
+   "right": 18,
+   "wrong": 6
+  },
+  "Class VII Strong": {
+   "right": 205,
+   "t/d only": 15,
+   "wrong": 23
+  },
+  "f_a": {
+   "right": 75,
+   "wrong": 21
+  },
+  "m_o": {
+   "right": 49,
+   "wrong": 11
+  },
+  "Class I Strong": {
+   "right": 75,
+   "t/d only": 6
+  },
+  "Class VI Strong": {
+   "right": 281,
+   "t/d only": 8,
+   "wrong": 35
+  },
+  "Class V Strong": {
+   "right": 233,
+   "wrong": 9,
+   "t/d only": 1
+  },
+  "Class 3 Weak": {
+   "right": 110,
+   "wrong": 50,
+   "t/d only": 2
+  },
+  "Class II Strong": {
+   "right": 96,
+   "wrong": 28,
+   "t/d only": 11
+  },
+  "n_u": {
+   "right": 8
+  },
+  "m_i": {
+   "right": 10,
+   "wrong": 2
+  },
+  "n_o": {
+   "right": 2,
+   "refused": 6
+  },
+  "Class 1 Weak": {
+   "right": 503,
+   "wrong": 196,
+   "t/d only": 2
+  },
+  "Class 2 Weak": {
+   "right": 304,
+   "t/d only": 16,
+   "wrong": 4
+  },
+  "n_i": {
+   "right": 16
+  },
+  "f_i": {
+   "right": 8
+  },
+  "Preterite-Present": {
+   "refused": 49
+  },
+  "m_a": {
+   "right": 1,
+   "refused": 1
+  }
+ },
+ "paradigm_misses": [
+  [
+   "sigifriþ",
+   "gen_sg",
+   "sigifriþes",
+   "sigifriþas"
+  ],
+  [
+   "kuning",
+   "gen_sg",
+   "kuninges",
+   "kuningas"
+  ],
+  [
+   "kuning",
+   "acc_pl",
+   "kuningā",
+   "kuningōs"
+  ],
+  [
+   "rīn",
+   "gen_sg",
+   "rīnes",
+   "rīnas"
+  ],
+  [
+   "helm",
+   "acc_pl",
+   "helmā",
+   "helmōs"
+  ],
+  [
+   "bosk",
+   "acc_pl",
+   "boskā",
+   "boskōs"
+  ],
+  [
+   "hring",
+   "acc_pl",
+   "hringā",
+   "hringōs"
+  ],
+  [
+   "brekan",
+   "pres_2pl",
+   "breket",
+   "brekat"
+  ],
+  [
+   "āl",
+   "acc_pl",
+   "ālā",
+   "ālōs"
+  ],
+  [
+   "burg",
+   "dat_pl",
+   "burgum",
+   "burgim"
+  ],
+  [
+   "daroþ",
+   "acc_pl",
+   "daroþā",
+   "daroþōs"
+  ],
+  [
+   "eþiling",
+   "acc_pl",
+   "eþilingā",
+   "eþilingōs"
+  ],
+  [
+   "aiþ",
+   "acc_pl",
+   "aiþā",
+   "aiþōs"
+  ],
+  [
+   "brōþer",
+   "gen_sg",
+   "brōþres",
+   "brōþeras"
+  ],
+  [
+   "brōþer",
+   "dat_sg",
+   "brōþre",
+   "brōþere"
+  ],
+  [
+   "brōþer",
+   "nom_pl",
+   "brōþre",
+   "brōþerōs"
+  ],
+  [
+   "brōþer",
+   "gen_pl",
+   "brōþrō",
+   "brōþerō"
+  ],
+  [
+   "brōþer",
+   "dat_pl",
+   "brōþrum",
+   "brōþerum"
+  ],
+  [
+   "brōþer",
+   "acc_pl",
+   "brōþre",
+   "brōþerōs"
+  ],
+  [
+   "aiþbrōþer",
+   "gen_sg",
+   "aiþbrōþres",
+   "aiþbrōþeras"
+  ],
+  [
+   "aiþbrōþer",
+   "dat_sg",
+   "aiþbrōþre",
+   "aiþbrōþere"
+  ],
+  [
+   "aiþbrōþer",
+   "nom_pl",
+   "aiþbrōþre",
+   "aiþbrōþerōs"
+  ],
+  [
+   "aiþbrōþer",
+   "gen_pl",
+   "aiþbrōþrō",
+   "aiþbrōþerō"
+  ],
+  [
+   "aiþbrōþer",
+   "dat_pl",
+   "aiþbrōþrum",
+   "aiþbrōþerum"
+  ],
+  [
+   "aiþbrōþer",
+   "acc_pl",
+   "aiþbrōþre",
+   "aiþbrōþerōs"
+  ],
+  [
+   "winnan",
+   "past_part",
+   "wunnen",
+   "gawunnan"
+  ],
+  [
+   "swimman",
+   "past_part",
+   "swommen",
+   "gaswumman"
+  ],
+  [
+   "dag",
+   "acc_pl",
+   "dagā",
+   "dagōs"
+  ],
+  [
+   "arm",
+   "acc_pl",
+   "armā",
+   "armōs"
+  ],
+  [
+   "hand",
+   "gen_sg",
+   "hendi",
+   "handi"
+  ],
+  [
+   "hand",
+   "dat_sg",
+   "hendi",
+   "handi"
+  ],
+  [
+   "hand",
+   "gen_pl",
+   "hendō",
+   "handō"
+  ],
+  [
+   "hand",
+   "dat_pl",
+   "hendem",
+   "handim"
+  ],
+  [
+   "hand",
+   "acc_pl",
+   "hendi",
+   "handi"
+  ],
+  [
+   "fōt",
+   "gen_sg",
+   "fōtes",
+   "fōtas"
+  ],
+  [
+   "fōt",
+   "dat_sg",
+   "fōti",
+   "fōte"
+  ],
+  [
+   "fōt",
+   "nom_pl",
+   "fōti",
+   "fōtōs"
+  ],
+  [
+   "fōt",
+   "gen_pl",
+   "fōto",
+   "fōtō"
+  ],
+  [
+   "fōt",
+   "acc_pl",
+   "fōti",
+   "fōtōs"
+  ],
+  [
+   "bain",
+   "nom_pl",
+   "bainōs",
+   "bain"
+  ],
+  [
+   "bain",
+   "acc_pl",
+   "bainā",
+   "bain"
+  ],
+  [
+   "blōd",
+   "nom_pl",
+   "blōdōs",
+   "blōd"
+  ],
+  [
+   "blōd",
+   "acc_pl",
+   "blōdā",
+   "blōd"
+  ],
+  [
+   "filt",
+   "gen_sg",
+   "filtes",
+   "filtas"
+  ],
+  [
+   "filt",
+   "nom_pl",
+   "filtir",
+   "filt"
+  ],
+  [
+   "filt",
+   "gen_pl",
+   "filtiro",
+   "filtō"
+  ],
+  [
+   "filt",
+   "dat_pl",
+   "filtirum",
+   "filtum"
+  ],
+  [
+   "filt",
+   "acc_pl",
+   "filtir",
+   "filt"
+  ],
+  [
+   "hlōdowig",
+   "gen_sg",
+   "hlōdoweges",
+   "hlōdowigas"
+  ],
+  [
+   "gair",
+   "acc_pl",
+   "gairā",
+   "gairōs"
+  ],
+  [
+   "gold",
+   "gen_sg",
+   "goldes",
+   "goldas"
+  ],
+  [
+   "fader",
+   "gen_sg",
+   "fadres",
+   "faderas"
+  ],
+  [
+   "fader",
+   "dat_sg",
+   "fadre",
+   "fadere"
+  ],
+  [
+   "fader",
+   "nom_pl",
+   "fadre",
+   "faderōs"
+  ],
+  [
+   "fader",
+   "gen_pl",
+   "fadrō",
+   "faderō"
+  ],
+  [
+   "fader",
+   "dat_pl",
+   "fadrum",
+   "faderum"
+  ],
+  [
+   "fader",
+   "acc_pl",
+   "fadre",
+   "faderōs"
+  ],
+  [
+   "fingar",
+   "acc_pl",
+   "fingrā",
+   "fingrōs"
+  ],
+  [
+   "drako",
+   "gen_sg",
+   "drakin",
+   "draken"
+  ],
+  [
+   "drako",
+   "dat_sg",
+   "drakin",
+   "draken"
+  ],
+  [
+   "bair",
+   "acc_pl",
+   "bairā",
+   "bairōs"
+  ],
+  [
+   "medu",
+   "gen_sg",
+   "medaus",
+   "medes"
+  ],
+  [
+   "medu",
+   "dat_sg",
+   "medau",
+   "mede"
+  ],
+  [
+   "medu",
+   "nom_pl",
+   "medui",
+   "medi"
+  ],
+  [
+   "medu",
+   "acc_pl",
+   "medui",
+   "medi"
+  ],
+  [
+   "aura",
+   "gen_sg",
+   "auras",
+   "aurin"
+  ],
+  [
+   "aura",
+   "dat_sg",
+   "aure",
+   "aurin"
+  ],
+  [
+   "aura",
+   "nom_pl",
+   "aura",
+   "aurun"
+  ],
+  [
+   "aura",
+   "gen_pl",
+   "aurō",
+   "aurōno"
+  ],
+  [
+   "aura",
+   "dat_pl",
+   "aurum",
+   "aurōm"
+  ],
+  [
+   "aura",
+   "acc_pl",
+   "aura",
+   "aurun"
+  ],
+  [
+   "sigimund",
+   "gen_sg",
+   "sigimundes",
+   "sigimundas"
+  ],
+  [
+   "wurd",
+   "gen_pl",
+   "wurdio",
+   "wurdō"
+  ],
+  [
+   "bogo",
+   "gen_sg",
+   "bogan",
+   "bogen"
+  ],
+  [
+   "bogo",
+   "dat_sg",
+   "bogan",
+   "bogen"
+  ],
+  [
+   "bogo",
+   "gen_pl",
+   "bogōnō",
+   "bogōno"
+  ],
+  [
+   "akus",
+   "gen_sg",
+   "akusō",
+   "akusi"
+  ],
+  [
+   "akus",
+   "dat_sg",
+   "akusō",
+   "akusi"
+  ],
+  [
+   "akus",
+   "nom_pl",
+   "akusō",
+   "akusi"
+  ],
+  [
+   "akus",
+   "gen_pl",
+   "akusōnō",
+   "akusō"
+  ],
+  [
+   "akus",
+   "dat_pl",
+   "akusōm",
+   "akusim"
+  ],
+  [
+   "akus",
+   "acc_pl",
+   "akusō",
+   "akusi"
+  ],
+  [
+   "gunþ",
+   "gen_sg",
+   "gunþō",
+   "gunþi"
+  ],
+  [
+   "gunþ",
+   "dat_sg",
+   "gunþu",
+   "gunþi"
+  ],
+  [
+   "gunþ",
+   "nom_pl",
+   "gunþōs",
+   "gunþi"
+  ],
+  [
+   "gunþ",
+   "dat_pl",
+   "gunþōm",
+   "gunþim"
+  ],
+  [
+   "gunþ",
+   "acc_pl",
+   "gunþōs",
+   "gunþi"
+  ],
+  [
+   "dōm",
+   "acc_pl",
+   "dōmā",
+   "dōmōs"
+  ],
+  [
+   "dauþ",
+   "acc_pl",
+   "dauþā",
+   "dauþōs"
+  ],
+  [
+   "water",
+   "gen_sg",
+   "watres",
+   "wateras"
+  ],
+  [
+   "water",
+   "dat_sg",
+   "watre",
+   "watere"
+  ],
+  [
+   "water",
+   "nom_pl",
+   "wateru",
+   "water"
+  ],
+  [
+   "water",
+   "acc_pl",
+   "wateru",
+   "water"
+  ],
+  [
+   "etan",
+   "pres_2pl",
+   "etet",
+   "etat"
+  ],
+  [
+   "fīand",
+   "acc_pl",
+   "fīand",
+   "fīandōs"
+  ],
+  [
+   "friund",
+   "acc_pl",
+   "friundā",
+   "friundōs"
+  ],
+  [
+   "habbjan",
+   "pres_2sg",
+   "haƀis",
+   "habbis"
+  ],
+  [
+   "habbjan",
+   "pres_3sg",
+   "haƀit",
+   "habbit"
+  ],
+  [
+   "habbjan",
+   "imp_sg",
+   "habi",
+   "habbi"
+  ],
+  [
+   "habbjan",
+   "past_1sg",
+   "habda",
+   "habbida"
+  ],
+  [
+   "habbjan",
+   "past_2sg",
+   "habdēs",
+   "habbidēs"
+  ],
+  [
+   "habbjan",
+   "past_3sg",
+   "habda",
+   "habbida"
+  ],
+  [
+   "habbjan",
+   "past_1pl",
+   "habdum",
+   "habbidum"
+  ],
+  [
+   "habbjan",
+   "past_2pl",
+   "habdut",
+   "habbidud"
+  ],
+  [
+   "habbjan",
+   "past_3pl",
+   "habdun",
+   "habbidun"
+  ],
+  [
+   "habbjan",
+   "past_sbjv_1sg",
+   "habdi",
+   "habbidi"
+  ],
+  [
+   "habbjan",
+   "past_sbjv_2sg",
+   "habdīs",
+   "habbidīs"
+  ],
+  [
+   "habbjan",
+   "past_sbjv_3sg",
+   "habdi",
+   "habbidi"
+  ],
+  [
+   "habbjan",
+   "past_sbjv_1pl",
+   "habdīm",
+   "habbidīm"
+  ],
+  [
+   "habbjan",
+   "past_sbjv_2pl",
+   "habdīt",
+   "habbidīt"
+  ],
+  [
+   "habbjan",
+   "past_sbjv_3pl",
+   "habdīn",
+   "habbidīn"
+  ],
+  [
+   "habbjan",
+   "past_part",
+   "gahabd",
+   "gahabbid"
+  ],
+  [
+   "dōn",
+   "pres_1pl",
+   "dōmēs",
+   "dōm"
+  ],
+  [
+   "dōn",
+   "pres_sbjv_1sg",
+   "dōe",
+   "dō"
+  ],
+  [
+   "dōn",
+   "pres_sbjv_2sg",
+   "dōēs",
+   "dōs"
+  ],
+  [
+   "dōn",
+   "pres_sbjv_3sg",
+   "dōe",
+   "dō"
+  ],
+  [
+   "dōn",
+   "pres_sbjv_1pl",
+   "dōēm",
+   "dōm"
+  ],
+  [
+   "dōn",
+   "pres_sbjv_2pl",
+   "dōēt",
+   "dōt"
+  ],
+  [
+   "dōn",
+   "pres_sbjv_3pl",
+   "dōēn",
+   "dōn"
+  ],
+  [
+   "dōn",
+   "past_1sg",
+   "dede",
+   "dōda"
+  ],
+  [
+   "dōn",
+   "past_2sg",
+   "dedi",
+   "dōdēs"
+  ],
+  [
+   "dōn",
+   "past_3sg",
+   "dede",
+   "dōda"
+  ],
+  [
+   "dōn",
+   "past_1pl",
+   "dedum",
+   "dōdum"
+  ],
+  [
+   "dōn",
+   "past_2pl",
+   "dedud",
+   "dōdud"
+  ],
+  [
+   "dōn",
+   "past_3pl",
+   "dedun",
+   "dōdun"
+  ],
+  [
+   "dōn",
+   "past_sbjv_1sg",
+   "dedi",
+   "dōdi"
+  ],
+  [
+   "dōn",
+   "past_sbjv_2sg",
+   "dedīs",
+   "dōdīs"
+  ],
+  [
+   "dōn",
+   "past_sbjv_3sg",
+   "dedi",
+   "dōdi"
+  ],
+  [
+   "dōn",
+   "past_sbjv_1pl",
+   "dedīm",
+   "dōdīm"
+  ],
+  [
+   "dōn",
+   "past_sbjv_2pl",
+   "dedīt",
+   "dōdīt"
+  ],
+  [
+   "dōn",
+   "past_sbjv_3pl",
+   "dedīn",
+   "dōdīn"
+  ],
+  [
+   "dōn",
+   "past_part",
+   "gadōn",
+   "gadōd"
+  ],
+  [
+   "brōd",
+   "nom_pl",
+   "brōdu",
+   "brōd"
+  ],
+  [
+   "brōd",
+   "acc_pl",
+   "brōdu",
+   "brōd"
+  ],
+  [
+   "swerd",
+   "nom_pl",
+   "swerdu",
+   "swerd"
+  ],
+  [
+   "swerd",
+   "acc_pl",
+   "swerdu",
+   "swerd"
+  ],
+  [
+   "dohter",
+   "gen_sg",
+   "dohter",
+   "dohtri"
+  ],
+  [
+   "dohter",
+   "dat_sg",
+   "dohter",
+   "dohtri"
+  ],
+  [
+   "dohter",
+   "nom_pl",
+   "dohteri",
+   "dohtri"
+  ],
+  [
+   "dohter",
+   "gen_pl",
+   "dohtro",
+   "dohtrō"
+  ],
+  [
+   "dohter",
+   "dat_pl",
+   "dohtrum",
+   "dohtrim"
+  ],
+  [
+   "dohter",
+   "acc_pl",
+   "dohteri",
+   "dohtri"
+  ],
+  [
+   "fallan",
+   "pres_2sg",
+   "fellis",
+   "fallis"
+  ],
+  [
+   "faran",
+   "pres_2pl",
+   "faret",
+   "farat"
+  ],
+  [
+   "fleugan",
+   "pres_2sg",
+   "fleugis",
+   "fliugis"
+  ],
+  [
+   "fleugan",
+   "pres_3sg",
+   "fleugit",
+   "fliugit"
+  ],
+  [
+   "haim",
+   "acc_pl",
+   "haimā",
+   "haimōs"
+  ],
+  [
+   "druhtin",
+   "acc_pl",
+   "druhtinā",
+   "druhtinōs"
+  ],
+  [
+   "hatjan",
+   "past_1sg",
+   "hatōda",
+   "hatida"
+  ],
+  [
+   "hatjan",
+   "past_2sg",
+   "hatōdēs",
+   "hatidēs"
+  ],
+  [
+   "hatjan",
+   "past_3sg",
+   "hatōda",
+   "hatida"
+  ],
+  [
+   "hatjan",
+   "past_1pl",
+   "hatōdum",
+   "hatidum"
+  ],
+  [
+   "hatjan",
+   "past_2pl",
+   "hatōdut",
+   "hatidud"
+  ],
+  [
+   "hatjan",
+   "past_3pl",
+   "hatōdun",
+   "hatidun"
+  ],
+  [
+   "hatjan",
+   "past_sbjv_1sg",
+   "hatōdi",
+   "hatidi"
+  ],
+  [
+   "hatjan",
+   "past_sbjv_2sg",
+   "hatōdīs",
+   "hatidīs"
+  ],
+  [
+   "hatjan",
+   "past_sbjv_3sg",
+   "hatōdi",
+   "hatidi"
+  ],
+  [
+   "hatjan",
+   "past_sbjv_1pl",
+   "hatōdīm",
+   "hatidīm"
+  ],
+  [
+   "hatjan",
+   "past_sbjv_2pl",
+   "hatōdīt",
+   "hatidīt"
+  ],
+  [
+   "hatjan",
+   "past_sbjv_3pl",
+   "hatōdīn",
+   "hatidīn"
+  ],
+  [
+   "hatjan",
+   "past_part",
+   "gahatōd",
+   "gahatid"
+  ],
+  [
+   "holt",
+   "nom_pl",
+   "holtu",
+   "holt"
+  ],
+  [
+   "holt",
+   "acc_pl",
+   "holtu",
+   "holt"
+  ],
+  [
+   "geƀan",
+   "pres_2pl",
+   "geƀet",
+   "geƀat"
+  ],
+  [
+   "gaist",
+   "acc_pl",
+   "gaistā",
+   "gaistōs"
+  ],
+  [
+   "hlahhjan",
+   "pres_1sg",
+   "hlahju",
+   "hlahhju"
+  ],
+  [
+   "hlahhjan",
+   "pres_2sg",
+   "hlahis",
+   "hlehis"
+  ],
+  [
+   "hlahhjan",
+   "pres_3sg",
+   "hlahit",
+   "hlehit"
+  ],
+  [
+   "hlahhjan",
+   "pres_1pl",
+   "hlahjamēs",
+   "hlahhjamēs"
+  ],
+  [
+   "hlahhjan",
+   "pres_2pl",
+   "hlahjat",
+   "hlahhjat"
+  ],
+  [
+   "hlahhjan",
+   "pres_3pl",
+   "hlahjant",
+   "hlahhjant"
+  ],
+  [
+   "hlahhjan",
+   "pres_sbjv_1sg",
+   "hlahje",
+   "hlahhje"
+  ],
+  [
+   "hlahhjan",
+   "pres_sbjv_2sg",
+   "hlahjēs",
+   "hlahhjēs"
+  ],
+  [
+   "hlahhjan",
+   "pres_sbjv_3sg",
+   "hlahje",
+   "hlahhje"
+  ],
+  [
+   "hlahhjan",
+   "pres_sbjv_1pl",
+   "hlahjēm",
+   "hlahhjēm"
+  ],
+  [
+   "hlahhjan",
+   "pres_sbjv_2pl",
+   "hlahjēt",
+   "hlahhjēt"
+  ],
+  [
+   "hlahhjan",
+   "pres_sbjv_3pl",
+   "hlahjēn",
+   "hlahhjēn"
+  ],
+  [
+   "hlahhjan",
+   "imp_sg",
+   "hlahi",
+   "hlahhi"
+  ],
+  [
+   "hlahhjan",
+   "imp_pl",
+   "hlahjat",
+   "hlahhjat"
+  ],
+  [
+   "hlahhjan",
+   "past_part",
+   "gahlahhan",
+   "gahlahan"
+  ],
+  [
+   "hlaiƀ",
+   "gen_sg",
+   "hlaiƀes",
+   "hlaiƀas"
+  ],
+  [
+   "hlaiƀ",
+   "acc_pl",
+   "hlaiƀā",
+   "hlaiƀōs"
+  ],
+  [
+   "laidjan",
+   "pres_2pl",
+   "laidit",
+   "laidjat"
+  ],
+  [
+   "laidjan",
+   "imp_pl",
+   "laidiad",
+   "laidjat"
+  ],
+  [
+   "liuben",
+   "past_1sg",
+   "liubda",
+   "liubida"
+  ],
+  [
+   "liuben",
+   "past_2sg",
+   "liubdēs",
+   "liubidēs"
+  ],
+  [
+   "liuben",
+   "past_3sg",
+   "liubda",
+   "liubida"
+  ],
+  [
+   "liuben",
+   "past_1pl",
+   "liubdum",
+   "liubidum"
+  ],
+  [
+   "liuben",
+   "past_2pl",
+   "liubdut",
+   "liubidud"
+  ],
+  [
+   "liuben",
+   "past_3pl",
+   "liubdun",
+   "liubidun"
+  ],
+  [
+   "liuben",
+   "past_sbjv_1sg",
+   "liubdi",
+   "liubidi"
+  ],
+  [
+   "liuben",
+   "past_sbjv_2sg",
+   "liubdīs",
+   "liubidīs"
+  ],
+  [
+   "liuben",
+   "past_sbjv_3sg",
+   "liubdi",
+   "liubidi"
+  ],
+  [
+   "liuben",
+   "past_sbjv_1pl",
+   "liubdīm",
+   "liubidīm"
+  ],
+  [
+   "liuben",
+   "past_sbjv_2pl",
+   "liubdīt",
+   "liubidīt"
+  ],
+  [
+   "liuben",
+   "past_sbjv_3pl",
+   "liubdīn",
+   "liubidīn"
+  ],
+  [
+   "liuben",
+   "past_part",
+   "galiubd",
+   "galiubid"
+  ],
+  [
+   "liþ",
+   "gen_sg",
+   "liþes",
+   "liþas"
+  ],
+  [
+   "liþ",
+   "nom_pl",
+   "liþi",
+   "liþōs"
+  ],
+  [
+   "liþ",
+   "acc_pl",
+   "liþi",
+   "liþōs"
+  ],
+  [
+   "haurjan",
+   "pres_2pl",
+   "hauret",
+   "haurjat"
+  ],
+  [
+   "haurjan",
+   "imp_pl",
+   "hauriad",
+   "haurjat"
+  ],
+  [
+   "heliþ",
+   "acc_pl",
+   "heliþā",
+   "heliþōs"
+  ],
+  [
+   "lātan",
+   "pres_2pl",
+   "lātet",
+   "lātat"
+  ],
+  [
+   "lātan",
+   "past_part",
+   "lātan",
+   "galātan"
+  ],
+  [
+   "aska",
+   "gen_sg",
+   "askā",
+   "askō"
+  ],
+  [
+   "aska",
+   "dat_sg",
+   "askō",
+   "aske"
+  ],
+  [
+   "aska",
+   "nom_pl",
+   "askōn",
+   "askō"
+  ],
+  [
+   "aska",
+   "gen_pl",
+   "askōnō",
+   "askōno"
+  ],
+  [
+   "aska",
+   "acc_pl",
+   "askōn",
+   "askā"
+  ],
+  [
+   "engil",
+   "acc_pl",
+   "engilā",
+   "engilōs"
+  ],
+  [
+   "mōder",
+   "gen_sg",
+   "mōder",
+   "mōderi"
+  ],
+  [
+   "mōder",
+   "dat_sg",
+   "mōder",
+   "mōderi"
+  ],
+  [
+   "mōder",
+   "gen_pl",
+   "mōdro",
+   "mōderō"
+  ],
+  [
+   "mōder",
+   "dat_pl",
+   "mōdrum",
+   "mōderim"
+  ],
+  [
+   "man",
+   "gen_sg",
+   "mannes",
+   "manas"
+  ],
+  [
+   "man",
+   "dat_sg",
+   "manni",
+   "mane"
+  ],
+  [
+   "man",
+   "nom_pl",
+   "manni",
+   "manōs"
+  ],
+  [
+   "man",
+   "gen_pl",
+   "manno",
+   "manō"
+  ],
+  [
+   "man",
+   "dat_pl",
+   "mannum",
+   "manum"
+  ],
+  [
+   "man",
+   "acc_pl",
+   "manni",
+   "manōs"
+  ],
+  [
+   "magaþ",
+   "gen_sg",
+   "magadi",
+   "magaþi"
+  ],
+  [
+   "magaþ",
+   "dat_sg",
+   "magadi",
+   "magaþi"
+  ],
+  [
+   "magaþ",
+   "nom_pl",
+   "magadi",
+   "magaþi"
+  ],
+  [
+   "magaþ",
+   "gen_pl",
+   "magadō",
+   "magaþō"
+  ],
+  [
+   "magaþ",
+   "dat_pl",
+   "magadim",
+   "magaþim"
+  ],
+  [
+   "magaþ",
+   "acc_pl",
+   "magadi",
+   "magaþi"
+  ],
+  [
+   "namnjan",
+   "past_1sg",
+   "namnda",
+   "namnida"
+  ],
+  [
+   "namnjan",
+   "past_2sg",
+   "namndēs",
+   "namnidēs"
+  ],
+  [
+   "namnjan",
+   "past_3sg",
+   "namnda",
+   "namnida"
+  ],
+  [
+   "namnjan",
+   "past_1pl",
+   "namndum",
+   "namnidum"
+  ],
+  [
+   "namnjan",
+   "past_2pl",
+   "namndut",
+   "namnidud"
+  ],
+  [
+   "namnjan",
+   "past_3pl",
+   "namndun",
+   "namnidun"
+  ],
+  [
+   "namnjan",
+   "past_sbjv_1sg",
+   "namndi",
+   "namnidi"
+  ],
+  [
+   "namnjan",
+   "past_sbjv_2sg",
+   "namndīs",
+   "namnidīs"
+  ],
+  [
+   "namnjan",
+   "past_sbjv_3sg",
+   "namndi",
+   "namnidi"
+  ],
+  [
+   "namnjan",
+   "past_sbjv_1pl",
+   "namndīm",
+   "namnidīm"
+  ],
+  [
+   "namnjan",
+   "past_sbjv_2pl",
+   "namndīt",
+   "namnidīt"
+  ],
+  [
+   "namnjan",
+   "past_sbjv_3pl",
+   "namndīn",
+   "namnidīn"
+  ],
+  [
+   "namo",
+   "gen_sg",
+   "namin",
+   "namen"
+  ],
+  [
+   "namo",
+   "dat_sg",
+   "namin",
+   "namen"
+  ],
+  [
+   "springan",
+   "past_part",
+   "sprungen",
+   "gasprungan"
+  ],
+  [
+   "sehan",
+   "pres_2pl",
+   "sehet",
+   "sehat"
+  ],
+  [
+   "sprekan",
+   "pres_2pl",
+   "spreket",
+   "sprekat"
+  ],
+  [
+   "swerjan",
+   "past_part",
+   "gasworan",
+   "gaswaran"
+  ],
+  [
+   "sittjan",
+   "pres_2pl",
+   "sitit",
+   "sittjat"
+  ],
+  [
+   "sittjan",
+   "imp_pl",
+   "sitiad",
+   "sittjat"
+  ],
+  [
+   "neman",
+   "pres_2pl",
+   "nemet",
+   "nemat"
+  ],
+  [
+   "berg",
+   "gen_sg",
+   "berges",
+   "bergas"
+  ],
+  [
+   "berg",
+   "gen_pl",
+   "bergo",
+   "bergō"
+  ],
+  [
+   "saggjan",
+   "pres_1pl",
+   "saggjam",
+   "saggjamēs"
+  ],
+  [
+   "saggjan",
+   "pres_2pl",
+   "saggid",
+   "saggjat"
+  ],
+  [
+   "saggjan",
+   "pres_sbjv_2sg",
+   "saggjes",
+   "saggjēs"
+  ],
+  [
+   "saggjan",
+   "pres_sbjv_1pl",
+   "saggjem",
+   "saggjēm"
+  ],
+  [
+   "saggjan",
+   "pres_sbjv_2pl",
+   "saggjed",
+   "saggjēt"
+  ],
+  [
+   "saggjan",
+   "pres_sbjv_3pl",
+   "saggjen",
+   "saggjēn"
+  ],
+  [
+   "saggjan",
+   "imp_sg",
+   "sagi",
+   "saggi"
+  ],
+  [
+   "saggjan",
+   "imp_pl",
+   "saggid",
+   "saggjat"
+  ],
+  [
+   "saggjan",
+   "past_1sg",
+   "sagida",
+   "saggida"
+  ],
+  [
+   "saggjan",
+   "past_2sg",
+   "sagidēs",
+   "saggidēs"
+  ],
+  [
+   "saggjan",
+   "past_3sg",
+   "sagida",
+   "saggida"
+  ],
+  [
+   "saggjan",
+   "past_1pl",
+   "sagidum",
+   "saggidum"
+  ],
+  [
+   "saggjan",
+   "past_2pl",
+   "sagidud",
+   "saggidud"
+  ],
+  [
+   "saggjan",
+   "past_3pl",
+   "sagidun",
+   "saggidun"
+  ],
+  [
+   "saggjan",
+   "past_sbjv_1sg",
+   "sagidi",
+   "saggidi"
+  ],
+  [
+   "saggjan",
+   "past_sbjv_2sg",
+   "sagidīs",
+   "saggidīs"
+  ],
+  [
+   "saggjan",
+   "past_sbjv_3sg",
+   "sagidi",
+   "saggidi"
+  ],
+  [
+   "saggjan",
+   "past_sbjv_1pl",
+   "sagidīm",
+   "saggidīm"
+  ],
+  [
+   "saggjan",
+   "past_sbjv_2pl",
+   "sagidīd",
+   "saggidīt"
+  ],
+  [
+   "saggjan",
+   "past_sbjv_3pl",
+   "sagidīn",
+   "saggidīn"
+  ],
+  [
+   "saggjan",
+   "past_part",
+   "gasagid",
+   "gasaggid"
+  ],
+  [
+   "swester",
+   "gen_sg",
+   "swester",
+   "swestri"
+  ],
+  [
+   "swester",
+   "dat_sg",
+   "swester",
+   "swestri"
+  ],
+  [
+   "swester",
+   "nom_pl",
+   "swesteri",
+   "swestri"
+  ],
+  [
+   "swester",
+   "gen_pl",
+   "swestro",
+   "swestrō"
+  ],
+  [
+   "swester",
+   "dat_pl",
+   "swestrum",
+   "swestrim"
+  ],
+  [
+   "swester",
+   "acc_pl",
+   "swesteri",
+   "swestri"
+  ],
+  [
+   "makōn",
+   "pres_1pl",
+   "makōmēs",
+   "makōm"
+  ],
+  [
+   "gast",
+   "nom_pl",
+   "gastas",
+   "gastōs"
+  ],
+  [
+   "gast",
+   "acc_pl",
+   "gasti",
+   "gastōs"
+  ],
+  [
+   "smiþ",
+   "gen_sg",
+   "smiþes",
+   "smiþas"
+  ],
+  [
+   "nīþ",
+   "acc_pl",
+   "nīþā",
+   "nīþōs"
+  ],
+  [
+   "wiskjan",
+   "past_1sg",
+   "wiskōda",
+   "wiskida"
+  ],
+  [
+   "wiskjan",
+   "past_2sg",
+   "wiskōdēs",
+   "wiskidēs"
+  ],
+  [
+   "wiskjan",
+   "past_3sg",
+   "wiskōda",
+   "wiskida"
+  ],
+  [
+   "wiskjan",
+   "past_1pl",
+   "wiskōdum",
+   "wiskidum"
+  ],
+  [
+   "wiskjan",
+   "past_2pl",
+   "wiskōdut",
+   "wiskidud"
+  ],
+  [
+   "wiskjan",
+   "past_3pl",
+   "wiskōdun",
+   "wiskidun"
+  ],
+  [
+   "wiskjan",
+   "past_sbjv_1sg",
+   "wiskōdi",
+   "wiskidi"
+  ],
+  [
+   "wiskjan",
+   "past_sbjv_2sg",
+   "wiskōdīs",
+   "wiskidīs"
+  ],
+  [
+   "wiskjan",
+   "past_sbjv_3sg",
+   "wiskōdi",
+   "wiskidi"
+  ],
+  [
+   "wiskjan",
+   "past_sbjv_1pl",
+   "wiskōdīm",
+   "wiskidīm"
+  ],
+  [
+   "wiskjan",
+   "past_sbjv_2pl",
+   "wiskōdīt",
+   "wiskidīt"
+  ],
+  [
+   "wiskjan",
+   "past_sbjv_3pl",
+   "wiskōdīn",
+   "wiskidīn"
+  ],
+  [
+   "wiskjan",
+   "past_part",
+   "gawiskōd",
+   "gawiskid"
+  ],
+  [
+   "farlātan",
+   "pres_2pl",
+   "farlātet",
+   "farlātat"
+  ],
+  [
+   "wīhjan",
+   "pres_2pl",
+   "wīhit",
+   "wīhjat"
+  ],
+  [
+   "wīhjan",
+   "imp_pl",
+   "wīhiad",
+   "wīhjat"
+  ],
+  [
+   "hailagōn",
+   "pres_1pl",
+   "hailagōmēs",
+   "hailagōm"
+  ],
+  [
+   "himil",
+   "acc_pl",
+   "himilā",
+   "himilōs"
+  ],
+  [
+   "þiuda",
+   "gen_sg",
+   "þiudūn",
+   "þiudō"
+  ],
+  [
+   "þiuda",
+   "dat_sg",
+   "þiudu",
+   "þiude"
+  ],
+  [
+   "þiuda",
+   "acc_sg",
+   "þiudūn",
+   "þiuda"
+  ],
+  [
+   "þiuda",
+   "nom_pl",
+   "þiudūn",
+   "þiudō"
+  ],
+  [
+   "þiuda",
+   "acc_pl",
+   "þiudūn",
+   "þiudā"
+  ],
+  [
+   "willjan",
+   "pres_2sg",
+   "wilis",
+   "willis"
+  ],
+  [
+   "willjan",
+   "pres_3sg",
+   "wili",
+   "willit"
+  ],
+  [
+   "willjan",
+   "pres_2pl",
+   "wilit",
+   "willjat"
+  ],
+  [
+   "willjan",
+   "imp_sg",
+   "wili",
+   "willi"
+  ],
+  [
+   "willjan",
+   "imp_pl",
+   "williad",
+   "willjat"
+  ],
+  [
+   "willjan",
+   "past_1sg",
+   "welda",
+   "willida"
+  ],
+  [
+   "willjan",
+   "past_2sg",
+   "weldēs",
+   "willidēs"
+  ],
+  [
+   "willjan",
+   "past_3sg",
+   "welda",
+   "willida"
+  ],
+  [
+   "willjan",
+   "past_1pl",
+   "weldum",
+   "willidum"
+  ],
+  [
+   "willjan",
+   "past_2pl",
+   "weldud",
+   "willidud"
+  ],
+  [
+   "willjan",
+   "past_3pl",
+   "weldun",
+   "willidun"
+  ],
+  [
+   "willjan",
+   "past_sbjv_1sg",
+   "weldi",
+   "willidi"
+  ],
+  [
+   "willjan",
+   "past_sbjv_2sg",
+   "weldīs",
+   "willidīs"
+  ],
+  [
+   "willjan",
+   "past_sbjv_3sg",
+   "weldi",
+   "willidi"
+  ],
+  [
+   "willjan",
+   "past_sbjv_1pl",
+   "weldīm",
+   "willidīm"
+  ],
+  [
+   "willjan",
+   "past_sbjv_2pl",
+   "weldīt",
+   "willidīt"
+  ],
+  [
+   "willjan",
+   "past_sbjv_3pl",
+   "weldīn",
+   "willidīn"
+  ],
+  [
+   "willjan",
+   "past_part",
+   "gawelid",
+   "gawillid"
+  ],
+  [
+   "sunna",
+   "gen_sg",
+   "sunnūn",
+   "sunnō"
+  ],
+  [
+   "sunna",
+   "dat_sg",
+   "sunnūn",
+   "sunne"
+  ],
+  [
+   "sunna",
+   "acc_sg",
+   "sunnūn",
+   "sunna"
+  ],
+  [
+   "sunna",
+   "nom_pl",
+   "sunnūn",
+   "sunnō"
+  ],
+  [
+   "sunna",
+   "acc_pl",
+   "sunnūn",
+   "sunnā"
+  ],
+  [
+   "kweman",
+   "pres_2pl",
+   "kwemet",
+   "kwemat"
+  ],
+  [
+   "kweman",
+   "past_part",
+   "gakweman",
+   "gakwoman"
+  ],
+  [
+   "werþan",
+   "pres_2pl",
+   "werþet",
+   "werþat"
+  ],
+  [
+   "werþan",
+   "imp_sg",
+   "werþ",
+   "wirþ"
+  ],
+  [
+   "skuld",
+   "gen_pl",
+   "skuldo",
+   "skuldō"
+  ],
+  [
+   "skuld",
+   "dat_pl",
+   "skuldum",
+   "skuldim"
+  ],
+  [
+   "fargeƀan",
+   "pres_2pl",
+   "fargeƀet",
+   "fargeƀat"
+  ],
+  [
+   "skuldigo",
+   "dat_pl",
+   "skuldigom",
+   "skuldigōm"
+  ],
+  [
+   "farlaidjan",
+   "pres_2pl",
+   "farlaidit",
+   "farlaidjat"
+  ],
+  [
+   "farlaidjan",
+   "imp_pl",
+   "farlaidiad",
+   "farlaidjat"
+  ],
+  [
+   "kostunga",
+   "dat_sg",
+   "kostungu",
+   "kostunge"
+  ],
+  [
+   "arlausjan",
+   "pres_2pl",
+   "arlausit",
+   "arlausjat"
+  ],
+  [
+   "arlausjan",
+   "imp_pl",
+   "arlausiad",
+   "arlausjat"
+  ],
+  [
+   "lausjan",
+   "pres_2pl",
+   "lausit",
+   "lausjat"
+  ],
+  [
+   "lausjan",
+   "imp_pl",
+   "lausiad",
+   "lausjat"
+  ],
+  [
+   "dwerg",
+   "gen_sg",
+   "dwerges",
+   "dwergas"
+  ],
+  [
+   "dwerg",
+   "gen_pl",
+   "dwergo",
+   "dwergō"
+  ],
+  [
+   "hagano",
+   "gen_sg",
+   "hagane",
+   "haganen"
+  ],
+  [
+   "hagano",
+   "dat_sg",
+   "hagane",
+   "haganen"
+  ],
+  [
+   "hagano",
+   "acc_sg",
+   "hagano",
+   "haganon"
+  ],
+  [
+   "slahan",
+   "past_part",
+   "gaslagan",
+   "gaslahan"
+  ],
+  [
+   "grōtjan",
+   "past_1sg",
+   "grōtōda",
+   "grōtida"
+  ],
+  [
+   "grōtjan",
+   "past_2sg",
+   "grōtōdēs",
+   "grōtidēs"
+  ],
+  [
+   "grōtjan",
+   "past_3sg",
+   "grōtōda",
+   "grōtida"
+  ],
+  [
+   "grōtjan",
+   "past_1pl",
+   "grōtōdum",
+   "grōtidum"
+  ],
+  [
+   "grōtjan",
+   "past_2pl",
+   "grōtōdut",
+   "grōtidud"
+  ],
+  [
+   "grōtjan",
+   "past_3pl",
+   "grōtōdun",
+   "grōtidun"
+  ],
+  [
+   "grōtjan",
+   "past_sbjv_1sg",
+   "grōtōdi",
+   "grōtidi"
+  ],
+  [
+   "grōtjan",
+   "past_sbjv_2sg",
+   "grōtōdīs",
+   "grōtidīs"
+  ],
+  [
+   "grōtjan",
+   "past_sbjv_3sg",
+   "grōtōdi",
+   "grōtidi"
+  ],
+  [
+   "grōtjan",
+   "past_sbjv_1pl",
+   "grōtōdīm",
+   "grōtidīm"
+  ],
+  [
+   "grōtjan",
+   "past_sbjv_2pl",
+   "grōtōdīt",
+   "grōtidīt"
+  ],
+  [
+   "grōtjan",
+   "past_sbjv_3pl",
+   "grōtōdīn",
+   "grōtidīn"
+  ],
+  [
+   "grōtjan",
+   "past_part",
+   "gagrōtōd",
+   "gagrōtid"
+  ],
+  [
+   "wānjan",
+   "past_part",
+   "gawānd",
+   "gawānid"
+  ],
+  [
+   "andrādan",
+   "past_part",
+   "gaandrādan",
+   "andrādan"
+  ],
+  [
+   "gīsalhari",
+   "gen_sg",
+   "gīsalharies",
+   "gīsalharjes"
+  ],
+  [
+   "gīsalhari",
+   "dat_sg",
+   "gīsalharie",
+   "gīsalharje"
+  ],
+  [
+   "folkēr",
+   "gen_sg",
+   "folkēres",
+   "folkēras"
+  ],
+  [
+   "alberīk",
+   "gen_sg",
+   "alberīkes",
+   "alberīkas"
+  ],
+  [
+   "hildibrand",
+   "gen_sg",
+   "hildibrandes",
+   "hildibrandas"
+  ],
+  [
+   "wunnja",
+   "dat_sg",
+   "wunnjon",
+   "wunnje"
+  ],
+  [
+   "idis",
+   "gen_sg",
+   "idisī",
+   "idisi"
+  ],
+  [
+   "idis",
+   "gen_pl",
+   "idisjō",
+   "idisō"
+  ],
+  [
+   "sattjan",
+   "pres_2pl",
+   "sattit",
+   "sattjat"
+  ],
+  [
+   "sattjan",
+   "imp_pl",
+   "sattiad",
+   "sattjat"
+  ],
+  [
+   "heftjan",
+   "pres_2pl",
+   "heftit",
+   "heftjat"
+  ],
+  [
+   "heftjan",
+   "imp_pl",
+   "heftiad",
+   "heftjat"
+  ],
+  [
+   "lettjan",
+   "pres_2pl",
+   "lettit",
+   "lettjat"
+  ],
+  [
+   "lettjan",
+   "imp_pl",
+   "lettiad",
+   "lettjat"
+  ],
+  [
+   "klūƀōn",
+   "pres_1pl",
+   "klūƀōmēs",
+   "klūƀōm"
+  ],
+  [
+   "hapt",
+   "gen_sg",
+   "haptes",
+   "haptas"
+  ],
+  [
+   "hapt",
+   "nom_pl",
+   "haptōs",
+   "hapt"
+  ],
+  [
+   "hapt",
+   "acc_pl",
+   "haptā",
+   "hapt"
+  ],
+  [
+   "band",
+   "gen_sg",
+   "bandes",
+   "bandas"
+  ],
+  [
+   "band",
+   "acc_pl",
+   "bandā",
+   "bandōs"
+  ],
+  [
+   "infaran",
+   "pres_2sg",
+   "infaris",
+   "inferis"
+  ],
+  [
+   "infaran",
+   "pres_3sg",
+   "infarit",
+   "inferit"
+  ],
+  [
+   "infaran",
+   "pres_1pl",
+   "infaremēs",
+   "infaramēs"
+  ],
+  [
+   "infaran",
+   "pres_2pl",
+   "infaret",
+   "infarat"
+  ],
+  [
+   "wīgand",
+   "gen_sg",
+   "wīgandes",
+   "wīgandas"
+  ],
+  [
+   "wīgand",
+   "nom_pl",
+   "wīgand",
+   "wīgandōs"
+  ],
+  [
+   "wīgand",
+   "gen_pl",
+   "wīgando",
+   "wīgandō"
+  ],
+  [
+   "wīgand",
+   "acc_pl",
+   "wīgand",
+   "wīgandōs"
+  ],
+  [
+   "wrenkjan",
+   "pres_2pl",
+   "wrenkit",
+   "wrenkjat"
+  ],
+  [
+   "wrenkjan",
+   "imp_pl",
+   "wrenkiad",
+   "wrenkjat"
+  ],
+  [
+   "balder",
+   "gen_sg",
+   "balderes",
+   "baldras"
+  ],
+  [
+   "balder",
+   "dat_sg",
+   "baldere",
+   "baldre"
+  ],
+  [
+   "galan",
+   "pres_2pl",
+   "galet",
+   "galat"
+  ],
+  [
+   "frīja",
+   "dat_sg",
+   "frīju",
+   "frīje"
+  ],
+  [
+   "fulla",
+   "gen_sg",
+   "fullūn",
+   "fullō"
+  ],
+  [
+   "fulla",
+   "dat_sg",
+   "fullūn",
+   "fulle"
+  ],
+  [
+   "fulla",
+   "acc_sg",
+   "fullūn",
+   "fulla"
+  ],
+  [
+   "līmjan",
+   "pres_2pl",
+   "līmit",
+   "līmjat"
+  ],
+  [
+   "līmjan",
+   "imp_pl",
+   "līmiad",
+   "līmjat"
+  ],
+  [
+   "līmjan",
+   "past_1sg",
+   "līmida",
+   "līmda"
+  ],
+  [
+   "līmjan",
+   "past_2sg",
+   "līmidēs",
+   "līmdēs"
+  ],
+  [
+   "līmjan",
+   "past_3sg",
+   "līmida",
+   "līmda"
+  ],
+  [
+   "līmjan",
+   "past_1pl",
+   "līmidum",
+   "līmdum"
+  ],
+  [
+   "līmjan",
+   "past_2pl",
+   "līmidud",
+   "līmdud"
+  ],
+  [
+   "līmjan",
+   "past_3pl",
+   "līmidun",
+   "līmdun"
+  ],
+  [
+   "līmjan",
+   "past_sbjv_1sg",
+   "līmidi",
+   "līmdi"
+  ],
+  [
+   "līmjan",
+   "past_sbjv_2sg",
+   "līmidīs",
+   "līmdīs"
+  ],
+  [
+   "līmjan",
+   "past_sbjv_3sg",
+   "līmidi",
+   "līmdi"
+  ],
+  [
+   "līmjan",
+   "past_sbjv_1pl",
+   "līmidīm",
+   "līmdīm"
+  ],
+  [
+   "līmjan",
+   "past_sbjv_2pl",
+   "līmidīt",
+   "līmdīt"
+  ],
+  [
+   "līmjan",
+   "past_sbjv_3pl",
+   "līmidīn",
+   "līmdīn"
+  ],
+  [
+   "galiþ",
+   "gen_sg",
+   "galiþes",
+   "galiþas"
+  ],
+  [
+   "galiþ",
+   "nom_pl",
+   "galiþi",
+   "galiþōs"
+  ],
+  [
+   "galiþ",
+   "acc_pl",
+   "galiþi",
+   "galiþōs"
+  ],
+  [
+   "knedan",
+   "pres_2pl",
+   "knedet",
+   "knedat"
+  ],
+  [
+   "malan",
+   "pres_2pl",
+   "malet",
+   "malat"
+  ],
+  [
+   "flōr",
+   "acc_pl",
+   "flōrā",
+   "flōrōs"
+  ],
+  [
+   "þegen",
+   "acc_pl",
+   "þegenā",
+   "þegenōs"
+  ],
+  [
+   "frijōn",
+   "pres_1pl",
+   "frijōmēs",
+   "frijōm"
+  ],
+  [
+   "freusan",
+   "pres_1sg",
+   "friusu",
+   "freusu"
+  ],
+  [
+   "freusan",
+   "imp_sg",
+   "frius",
+   "freus"
+  ],
+  [
+   "freusan",
+   "past_2sg",
+   "fruri",
+   "frusi"
+  ],
+  [
+   "freusan",
+   "past_1pl",
+   "frurum",
+   "frusum"
+  ],
+  [
+   "freusan",
+   "past_2pl",
+   "fruruð",
+   "frusud"
+  ],
+  [
+   "freusan",
+   "past_3pl",
+   "frurun",
+   "frusun"
+  ],
+  [
+   "freusan",
+   "past_sbjv_1sg",
+   "fruri",
+   "frusi"
+  ],
+  [
+   "freusan",
+   "past_sbjv_2sg",
+   "frurīs",
+   "frusīs"
+  ],
+  [
+   "freusan",
+   "past_sbjv_3sg",
+   "fruri",
+   "frusi"
+  ],
+  [
+   "freusan",
+   "past_sbjv_1pl",
+   "frurīm",
+   "frusīm"
+  ],
+  [
+   "freusan",
+   "past_sbjv_2pl",
+   "frurīt",
+   "frusīt"
+  ],
+  [
+   "freusan",
+   "past_sbjv_3pl",
+   "frurīn",
+   "frusīn"
+  ],
+  [
+   "freusan",
+   "past_part",
+   "gafruran",
+   "gafrosan"
+  ],
+  [
+   "uƀarfaran",
+   "pres_2sg",
+   "uƀarfaris",
+   "uƀarferis"
+  ],
+  [
+   "uƀarfaran",
+   "pres_3sg",
+   "uƀarfarit",
+   "uƀarferit"
+  ],
+  [
+   "uƀarfaran",
+   "pres_1pl",
+   "uƀarfaremēs",
+   "uƀarfaramēs"
+  ],
+  [
+   "uƀarfaran",
+   "pres_2pl",
+   "uƀarfaret",
+   "uƀarfarat"
+  ],
+  [
+   "uƀarfaran",
+   "past_part",
+   "uƀarfaran",
+   "gauƀarfaran"
+  ],
+  [
+   "gahaurjan",
+   "pres_2pl",
+   "gahauret",
+   "gahaurjat"
+  ],
+  [
+   "gahaurjan",
+   "imp_pl",
+   "gahauriad",
+   "gahaurjat"
+  ],
+  [
+   "weƀan",
+   "pres_2pl",
+   "weƀet",
+   "weƀat"
+  ],
+  [
+   "hunger",
+   "gen_sg",
+   "hungres",
+   "hungras"
+  ],
+  [
+   "hunger",
+   "acc_pl",
+   "hungrā",
+   "hungrōs"
+  ],
+  [
+   "land",
+   "gen_sg",
+   "landes",
+   "landas"
+  ],
+  [
+   "daig",
+   "acc_pl",
+   "daigā",
+   "daigōs"
+  ],
+  [
+   "kaupjan",
+   "past_1sg",
+   "kaupōda",
+   "kaupida"
+  ],
+  [
+   "kaupjan",
+   "past_2sg",
+   "kaupōdēs",
+   "kaupidēs"
+  ],
+  [
+   "kaupjan",
+   "past_3sg",
+   "kaupōda",
+   "kaupida"
+  ],
+  [
+   "kaupjan",
+   "past_1pl",
+   "kaupōdum",
+   "kaupidum"
+  ],
+  [
+   "kaupjan",
+   "past_2pl",
+   "kaupōdut",
+   "kaupidud"
+  ],
+  [
+   "kaupjan",
+   "past_3pl",
+   "kaupōdun",
+   "kaupidun"
+  ],
+  [
+   "kaupjan",
+   "past_sbjv_1sg",
+   "kaupōdi",
+   "kaupidi"
+  ],
+  [
+   "kaupjan",
+   "past_sbjv_2sg",
+   "kaupōdīs",
+   "kaupidīs"
+  ],
+  [
+   "kaupjan",
+   "past_sbjv_3sg",
+   "kaupōdi",
+   "kaupidi"
+  ],
+  [
+   "kaupjan",
+   "past_sbjv_1pl",
+   "kaupōdīm",
+   "kaupidīm"
+  ],
+  [
+   "kaupjan",
+   "past_sbjv_2pl",
+   "kaupōdīt",
+   "kaupidīt"
+  ],
+  [
+   "kaupjan",
+   "past_sbjv_3pl",
+   "kaupōdīn",
+   "kaupidīn"
+  ],
+  [
+   "kaupjan",
+   "past_part",
+   "gakaupōd",
+   "gakaupid"
+  ],
+  [
+   "kaup",
+   "acc_pl",
+   "kaupā",
+   "kaupōs"
+  ],
+  [
+   "selljan",
+   "past_1sg",
+   "salda",
+   "sellida"
+  ],
+  [
+   "selljan",
+   "past_2sg",
+   "saldēs",
+   "sellidēs"
+  ],
+  [
+   "selljan",
+   "past_3sg",
+   "salda",
+   "sellida"
+  ],
+  [
+   "selljan",
+   "past_1pl",
+   "saldum",
+   "sellidum"
+  ],
+  [
+   "selljan",
+   "past_2pl",
+   "saldut",
+   "sellidud"
+  ],
+  [
+   "selljan",
+   "past_3pl",
+   "saldun",
+   "sellidun"
+  ],
+  [
+   "selljan",
+   "past_sbjv_1sg",
+   "saldi",
+   "sellidi"
+  ],
+  [
+   "selljan",
+   "past_sbjv_2sg",
+   "saldīs",
+   "sellidīs"
+  ],
+  [
+   "selljan",
+   "past_sbjv_3sg",
+   "saldi",
+   "sellidi"
+  ],
+  [
+   "selljan",
+   "past_sbjv_1pl",
+   "saldīm",
+   "sellidīm"
+  ],
+  [
+   "selljan",
+   "past_sbjv_2pl",
+   "saldīt",
+   "sellidīt"
+  ],
+  [
+   "selljan",
+   "past_sbjv_3pl",
+   "saldīn",
+   "sellidīn"
+  ],
+  [
+   "selljan",
+   "past_part",
+   "gasald",
+   "gasellid"
+  ],
+  [
+   "tarjan",
+   "past_1sg",
+   "tarda",
+   "tarida"
+  ],
+  [
+   "tarjan",
+   "past_2sg",
+   "tardēs",
+   "taridēs"
+  ],
+  [
+   "tarjan",
+   "past_3sg",
+   "tarda",
+   "tarida"
+  ],
+  [
+   "tarjan",
+   "past_1pl",
+   "tardum",
+   "taridum"
+  ],
+  [
+   "tarjan",
+   "past_2pl",
+   "tardut",
+   "taridud"
+  ],
+  [
+   "tarjan",
+   "past_3pl",
+   "tardun",
+   "taridun"
+  ],
+  [
+   "tarjan",
+   "past_sbjv_1sg",
+   "tardi",
+   "taridi"
+  ],
+  [
+   "tarjan",
+   "past_sbjv_2sg",
+   "tardīs",
+   "taridīs"
+  ],
+  [
+   "tarjan",
+   "past_sbjv_3sg",
+   "tardi",
+   "taridi"
+  ],
+  [
+   "tarjan",
+   "past_sbjv_1pl",
+   "tardīm",
+   "taridīm"
+  ],
+  [
+   "tarjan",
+   "past_sbjv_2pl",
+   "tardīt",
+   "taridīt"
+  ],
+  [
+   "tarjan",
+   "past_sbjv_3pl",
+   "tardīn",
+   "taridīn"
+  ],
+  [
+   "tarjan",
+   "past_part",
+   "gatard",
+   "gatarid"
+  ],
+  [
+   "stapul",
+   "gen_sg",
+   "stapules",
+   "stapulas"
+  ],
+  [
+   "stapul",
+   "acc_pl",
+   "stapulā",
+   "stapulōs"
+  ],
+  [
+   "penning",
+   "gen_sg",
+   "penninges",
+   "penningas"
+  ],
+  [
+   "penning",
+   "acc_pl",
+   "penninga",
+   "penningōs"
+  ],
+  [
+   "sājan",
+   "pres_1sg",
+   "sāju",
+   "sāu"
+  ],
+  [
+   "sājan",
+   "pres_2sg",
+   "sājis",
+   "sāis"
+  ],
+  [
+   "sājan",
+   "pres_3sg",
+   "sājit",
+   "sāit"
+  ],
+  [
+   "sājan",
+   "pres_1pl",
+   "sājamēs",
+   "sāamēs"
+  ],
+  [
+   "sājan",
+   "pres_2pl",
+   "sājat",
+   "sāat"
+  ],
+  [
+   "sājan",
+   "pres_3pl",
+   "sājant",
+   "sāant"
+  ],
+  [
+   "sājan",
+   "pres_sbjv_1sg",
+   "sāje",
+   "sāe"
+  ],
+  [
+   "sājan",
+   "pres_sbjv_2sg",
+   "sājēs",
+   "sāēs"
+  ],
+  [
+   "sājan",
+   "pres_sbjv_3sg",
+   "sāje",
+   "sāe"
+  ],
+  [
+   "sājan",
+   "pres_sbjv_1pl",
+   "sājēm",
+   "sāēm"
+  ],
+  [
+   "sājan",
+   "pres_sbjv_2pl",
+   "sājēt",
+   "sāēt"
+  ],
+  [
+   "sājan",
+   "pres_sbjv_3pl",
+   "sājēn",
+   "sāēn"
+  ],
+  [
+   "sājan",
+   "imp_sg",
+   "sāj",
+   "sā"
+  ],
+  [
+   "sājan",
+   "imp_pl",
+   "sājat",
+   "sāad"
+  ],
+  [
+   "sājan",
+   "past_1pl",
+   "sēum",
+   "sēuum"
+  ],
+  [
+   "sājan",
+   "past_2pl",
+   "sēut",
+   "sēuud"
+  ],
+  [
+   "sājan",
+   "past_3pl",
+   "sēun",
+   "sēuun"
+  ],
+  [
+   "sājan",
+   "past_part",
+   "gasājan",
+   "gasāan"
+  ],
+  [
+   "middidag",
+   "acc_pl",
+   "middidagā",
+   "middidagōs"
+  ],
+  [
+   "fneusan",
+   "pres_1sg",
+   "fniusu",
+   "fneusu"
+  ],
+  [
+   "fneusan",
+   "imp_sg",
+   "fnius",
+   "fneus"
+  ],
+  [
+   "fneusan",
+   "past_2sg",
+   "fnuri",
+   "fnusi"
+  ],
+  [
+   "fneusan",
+   "past_1pl",
+   "fnurum",
+   "fnusum"
+  ],
+  [
+   "fneusan",
+   "past_2pl",
+   "fnurud",
+   "fnusud"
+  ],
+  [
+   "fneusan",
+   "past_3pl",
+   "fnurun",
+   "fnusun"
+  ],
+  [
+   "fneusan",
+   "past_sbjv_1sg",
+   "fnuri",
+   "fnusi"
+  ],
+  [
+   "fneusan",
+   "past_sbjv_2sg",
+   "fnurīs",
+   "fnusīs"
+  ],
+  [
+   "fneusan",
+   "past_sbjv_3sg",
+   "fnuri",
+   "fnusi"
+  ],
+  [
+   "fneusan",
+   "past_sbjv_1pl",
+   "fnurīm",
+   "fnusīm"
+  ],
+  [
+   "fneusan",
+   "past_sbjv_2pl",
+   "fnurīt",
+   "fnusīt"
+  ],
+  [
+   "fneusan",
+   "past_sbjv_3pl",
+   "fnurīn",
+   "fnusīn"
+  ],
+  [
+   "fneusan",
+   "past_part",
+   "gafnoran",
+   "gafnosan"
+  ],
+  [
+   "siuwjan",
+   "past_1sg",
+   "siuwda",
+   "siuwida"
+  ],
+  [
+   "siuwjan",
+   "past_2sg",
+   "siuwdēs",
+   "siuwidēs"
+  ],
+  [
+   "siuwjan",
+   "past_3sg",
+   "siuwda",
+   "siuwida"
+  ],
+  [
+   "siuwjan",
+   "past_1pl",
+   "siuwdum",
+   "siuwidum"
+  ],
+  [
+   "siuwjan",
+   "past_2pl",
+   "siuwdut",
+   "siuwidud"
+  ],
+  [
+   "siuwjan",
+   "past_3pl",
+   "siuwdun",
+   "siuwidun"
+  ],
+  [
+   "siuwjan",
+   "past_sbjv_1sg",
+   "siuwdi",
+   "siuwidi"
+  ],
+  [
+   "siuwjan",
+   "past_sbjv_2sg",
+   "siuwdīs",
+   "siuwidīs"
+  ],
+  [
+   "siuwjan",
+   "past_sbjv_3sg",
+   "siuwdi",
+   "siuwidi"
+  ],
+  [
+   "siuwjan",
+   "past_sbjv_1pl",
+   "siuwdīm",
+   "siuwidīm"
+  ],
+  [
+   "siuwjan",
+   "past_sbjv_2pl",
+   "siuwdīt",
+   "siuwidīt"
+  ],
+  [
+   "siuwjan",
+   "past_sbjv_3pl",
+   "siuwdīn",
+   "siuwidīn"
+  ],
+  [
+   "siuwjan",
+   "past_part",
+   "gasiuwd",
+   "gasiuwid"
+  ],
+  [
+   "wahsan",
+   "pres_2sg",
+   "wahsis",
+   "wehsis"
+  ],
+  [
+   "wahsan",
+   "pres_3sg",
+   "wahsit",
+   "wehsit"
+  ],
+  [
+   "wahsan",
+   "pres_1pl",
+   "wahsemēs",
+   "wahsamēs"
+  ],
+  [
+   "wahsan",
+   "pres_2pl",
+   "wahset",
+   "wahsat"
+  ],
+  [
+   "wahsan",
+   "imp_pl",
+   "wahsēd",
+   "wahsad"
+  ],
+  [
+   "wahsan",
+   "past_part",
+   "giwahsan",
+   "gawahsan"
+  ],
+  [
+   "swaitjan",
+   "past_1sg",
+   "swaitōda",
+   "swaitida"
+  ],
+  [
+   "swaitjan",
+   "past_2sg",
+   "swaitōdēs",
+   "swaitidēs"
+  ],
+  [
+   "swaitjan",
+   "past_3sg",
+   "swaitōda",
+   "swaitida"
+  ],
+  [
+   "swaitjan",
+   "past_1pl",
+   "swaitōdum",
+   "swaitidum"
+  ],
+  [
+   "swaitjan",
+   "past_2pl",
+   "swaitōdut",
+   "swaitidud"
+  ],
+  [
+   "swaitjan",
+   "past_3pl",
+   "swaitōdun",
+   "swaitidun"
+  ],
+  [
+   "swaitjan",
+   "past_sbjv_1sg",
+   "swaitōdi",
+   "swaitidi"
+  ],
+  [
+   "swaitjan",
+   "past_sbjv_2sg",
+   "swaitōdīs",
+   "swaitidīs"
+  ],
+  [
+   "swaitjan",
+   "past_sbjv_3sg",
+   "swaitōdi",
+   "swaitidi"
+  ],
+  [
+   "swaitjan",
+   "past_sbjv_1pl",
+   "swaitōdīm",
+   "swaitidīm"
+  ],
+  [
+   "swaitjan",
+   "past_sbjv_2pl",
+   "swaitōdīt",
+   "swaitidīt"
+  ],
+  [
+   "swaitjan",
+   "past_sbjv_3pl",
+   "swaitōdīn",
+   "swaitidīn"
+  ],
+  [
+   "bikennjan",
+   "past_1sg",
+   "bikannōda",
+   "bikennida"
+  ],
+  [
+   "bikennjan",
+   "past_2sg",
+   "bikannōdēs",
+   "bikennidēs"
+  ],
+  [
+   "bikennjan",
+   "past_3sg",
+   "bikannōda",
+   "bikennida"
+  ],
+  [
+   "bikennjan",
+   "past_1pl",
+   "bikannōdum",
+   "bikennidum"
+  ],
+  [
+   "bikennjan",
+   "past_2pl",
+   "bikannōdut",
+   "bikennidud"
+  ],
+  [
+   "bikennjan",
+   "past_3pl",
+   "bikannōdun",
+   "bikennidun"
+  ],
+  [
+   "bikennjan",
+   "past_sbjv_1sg",
+   "bikannōdi",
+   "bikennidi"
+  ],
+  [
+   "bikennjan",
+   "past_sbjv_2sg",
+   "bikannōdīs",
+   "bikennidīs"
+  ],
+  [
+   "bikennjan",
+   "past_sbjv_3sg",
+   "bikannōdi",
+   "bikennidi"
+  ],
+  [
+   "bikennjan",
+   "past_sbjv_1pl",
+   "bikannōdīm",
+   "bikennidīm"
+  ],
+  [
+   "bikennjan",
+   "past_sbjv_2pl",
+   "bikannōdīt",
+   "bikennidīt"
+  ],
+  [
+   "bikennjan",
+   "past_sbjv_3pl",
+   "bikannōdīn",
+   "bikennidīn"
+  ],
+  [
+   "bikennjan",
+   "past_part",
+   "bikannid",
+   "bikennid"
+  ],
+  [
+   "kennjan",
+   "past_1sg",
+   "kannōda",
+   "kennida"
+  ],
+  [
+   "kennjan",
+   "past_2sg",
+   "kannōdēs",
+   "kennidēs"
+  ],
+  [
+   "kennjan",
+   "past_3sg",
+   "kannōda",
+   "kennida"
+  ],
+  [
+   "kennjan",
+   "past_1pl",
+   "kannōdum",
+   "kennidum"
+  ],
+  [
+   "kennjan",
+   "past_2pl",
+   "kannōdut",
+   "kennidud"
+  ],
+  [
+   "kennjan",
+   "past_3pl",
+   "kannōdun",
+   "kennidun"
+  ],
+  [
+   "kennjan",
+   "past_sbjv_1sg",
+   "kannōdi",
+   "kennidi"
+  ],
+  [
+   "kennjan",
+   "past_sbjv_2sg",
+   "kannōdīs",
+   "kennidīs"
+  ],
+  [
+   "kennjan",
+   "past_sbjv_3sg",
+   "kannōdi",
+   "kennidi"
+  ],
+  [
+   "kennjan",
+   "past_sbjv_1pl",
+   "kannōdīm",
+   "kennidīm"
+  ],
+  [
+   "kennjan",
+   "past_sbjv_2pl",
+   "kannōdīt",
+   "kennidīt"
+  ],
+  [
+   "kennjan",
+   "past_sbjv_3pl",
+   "kannōdīn",
+   "kennidīn"
+  ],
+  [
+   "kennjan",
+   "past_part",
+   "gakannid",
+   "gakennid"
+  ]
+ ],
+ "paradigm_refused": [
+  "haþuþewa",
+  "horo",
+  "kunnan",
+  "mugan",
+  "skulan",
+  "unnan",
+  "wesan",
+  "witan"
+ ],
+ "ipa_mismatches": [
+  [
+   "germja",
+   "ɣermia",
+   "ɣermja"
+  ],
+  [
+   "bero",
+   "bɛar",
+   "bero"
+  ],
+  [
+   "haimgard",
+   "haimgard",
+   "haimɣard"
+  ],
+  [
+   "hrann",
+   "xraːn",
+   "xranː"
+  ],
+  [
+   "hrunkja",
+   "xrunkja",
+   "xruŋkja"
+  ],
+  [
+   "īsangrīm",
+   "iːsangriːm",
+   "iːsaŋgriːm"
+  ],
+  [
+   "mankunni",
+   "mankunːi",
+   "maŋkunːi"
+  ],
+  [
+   "rīkisōn",
+   "rikisoːn",
+   "riːkisoːn"
+  ],
+  [
+   "spannjan",
+   "spannjan",
+   "spanːjan"
+  ],
+  [
+   "þarrjan",
+   "θarrjan",
+   "θarːjan"
+  ],
+  [
+   "wenkjan",
+   "wenkjan",
+   "weŋkjan"
+  ],
+  [
+   "werra",
+   "werra",
+   "werːa"
+  ],
+  [
+   "slahan",
+   "slahan",
+   "slaxan"
+  ],
+  [
+   "tunft",
+   "tuɱft",
+   "tunft"
+  ],
+  [
+   "fulla",
+   "fulla",
+   "fulːa"
+  ],
+  [
+   "auhaim",
+   "auhaim",
+   "auxaim"
+  ],
+  [
+   "gaunnan",
+   "ɣaunnan",
+   "ɣaunːan"
+  ],
+  [
+   "teko",
+   "tekːo",
+   "teko"
+  ],
+  [
+   "forht",
+   "forht",
+   "forxt"
+  ],
+  [
+   "nutti",
+   "nutti",
+   "nutːi"
+  ],
+  [
+   "zibolla",
+   "tsibolla",
+   "tsibolːa"
+  ],
+  [
+   "drenkjan",
+   "drɛnkjan",
+   "dreŋkjan"
+  ],
+  [
+   "ingang",
+   "ingaŋg",
+   "iŋgaŋg"
+  ],
+  [
+   "bakkōn",
+   "bakkoːn",
+   "bakːoːn"
+  ],
+  [
+   "fiuwer hund enti fīf enti twaintig",
+   "fiuwɛrhundɛntifiːfɛntitwaintiɣ",
+   "fiuwerxundentifiːfentitwaintiɣ"
+  ],
+  [
+   "gahaurjan",
+   "ɣahaurjan",
+   "ɣaxaurjan"
+  ],
+  [
+   "baushaid",
+   "baushaid",
+   "bausxaid"
+  ],
+  [
+   "durran",
+   "durran",
+   "durːan"
+  ],
+  [
+   "frīhaid",
+   "friːhaid",
+   "friːxaid"
+  ],
+  [
+   "wārhaid",
+   "waːrhaid",
+   "waːrxaid"
+  ],
+  [
+   "kūskhaid",
+   "kuːskhaid",
+   "kuːskxaid"
+  ],
+  [
+   "gahugd",
+   "ɣahuɣd",
+   "ɣaxuɣd"
+  ],
+  [
+   "þikki",
+   "θiːkki",
+   "θikːi"
+  ],
+  [
+   "samfti",
+   "saɱfti",
+   "samfti"
+  ],
+  [
+   "samfto",
+   "saɱfto",
+   "samfto"
+  ],
+  [
+   "līkhamo",
+   "liːkhamo",
+   "liːkxamo"
+  ],
+  [
+   "elles",
+   "elles",
+   "elːes"
+  ],
+  [
+   "rūh",
+   "ruːh",
+   "ruːx"
+  ],
+  [
+   "hlōdhari",
+   "xloːdhari",
+   "xloːdxari"
+  ],
+  [
+   "sigihard",
+   "siɣihard",
+   "siɣixard"
+  ],
+  [
+   "willihelm",
+   "wilːihɛlm",
+   "wilːixelm"
+  ],
+  [
+   "hrōþhard",
+   "xroːθhard",
+   "xroːθxard"
+  ],
+  [
+   "eggjahard",
+   "egːjahard",
+   "egːjaxard"
+  ],
+  [
+   "hnaigjan",
+   "xnaigjan",
+   "xnaiɣjan"
+  ],
+  [
+   "wullōn",
+   "wulloːn",
+   "wulːoːn"
+  ],
+  [
+   "selah",
+   "sɛlah",
+   "selax"
+  ],
+  [
+   "funko",
+   "funko",
+   "fuŋko"
+  ],
+  [
+   "finkan",
+   "finkan",
+   "fiŋkan"
+  ],
+  [
+   "morgangeƀa",
+   "morɣanɣɛβa",
+   "morɣaŋgeβa"
+  ],
+  [
+   "swenkjan",
+   "swenkjan",
+   "sweŋkjan"
+  ],
+  [
+   "gahaursam",
+   "ɣahaursam",
+   "ɣaxaursam"
+  ],
+  [
+   "unhaursam",
+   "unhaursam",
+   "unxaursam"
+  ],
+  [
+   "ungalīk",
+   "unɣaliːk",
+   "uŋgaliːk"
+  ],
+  [
+   "porro",
+   "porːa",
+   "porːo"
+  ],
+  [
+   "ungaþuldig",
+   "unɣaθuldiɣ",
+   "uŋgaθuldiɣ"
+  ],
+  [
+   "drunk",
+   "drunk",
+   "druŋk"
+  ],
+  [
+   "steuffader",
+   "steuffader",
+   "steufːader"
+  ],
+  [
+   "sinhīwun",
+   "sinhiːwun",
+   "sinxiːwun"
+  ],
+  [
+   "frīthof",
+   "friːthof",
+   "friːtxof"
+  ],
+  [
+   "gahimiliti",
+   "ɣahimiliti",
+   "ɣaximiliti"
+  ],
+  [
+   "brūdigomo",
+   "bruːdigomo",
+   "bruːdiɣomo"
+  ],
+  [
+   "auhaimessunu",
+   "auhaimessunu",
+   "auxaimesːunu"
+  ],
+  [
+   "aiþhelpāri",
+   "aiθhelpaːri",
+   "aiθxelpaːri"
+  ],
+  [
+   "farrādan",
+   "farraːdan",
+   "farːaːdan"
+  ],
+  [
+   "bernhard",
+   "bɛrnhard",
+   "bernxard"
+  ],
+  [
+   "rīkahard",
+   "riːkahard",
+   "riːkaxard"
+  ],
+  [
+   "aƀgod",
+   "aβgod",
+   "aβɣod"
+  ],
+  [
+   "gairhard",
+   "ɣairhard",
+   "ɣairxard"
+  ],
+  [
+   "hellan",
+   "hɛllan",
+   "helːan"
+  ],
+  [
+   "aikhorno",
+   "aikhorno",
+   "aikxorno"
+  ]
+ ],
+ "refused": {
+  "gabaiti #91": "'gabaiti' has no stored paradigm and no pattern to derive one from",
+  "galga #97": "no declension pattern recorded for 'galga' (m_a); cannot form dat_sg",
+  "gardō #100": "no declension pattern recorded for 'gardō' (m_ō); cannot form dat_sg",
+  "falkō #127": "no declension pattern recorded for 'falkō' (m_ō); cannot form dat_sg",
+  "grīma #155": "no declension pattern recorded for 'grīma' (m_a); cannot form dat_sg",
+  "grullen #162": "'grullen' has no conjugation class recorded; refusing to guess",
+  "badu #173": "no declension pattern recorded for 'badu' (f_u); cannot form dat_sg",
+  "bilīƀan #187": "'bilīƀan' has no conjugation class recorded; refusing to guess",
+  "haitī #235": "no declension pattern recorded for 'haitī' (f_ī); cannot form dat_sg",
+  "hiupo #283": "no declension pattern recorded for 'hiupo' (f_o); cannot form dat_sg",
+  "hūrton #325": "'hūrton' has no stored paradigm and no pattern to derive one from",
+  "kotta #380": "no declension pattern recorded for 'kotta' (m_a); cannot form dat_sg",
+  "kreƀitja #389": "no declension pattern recorded for 'kreƀitja' (m_a); cannot form dat_sg",
+  "krīsan #392": "'krīsan' has no conjugation class recorded; refusing to guess",
+  "fōda #408": "no declension pattern recorded for 'fōda' (m_a); cannot form dat_sg",
+  "blī #410": "no declension pattern recorded for 'blī' (n_ī); cannot form dat_sg",
+  "lākan #444": "'lākan' has no conjugation class recorded; refusing to guess",
+  "manigiþō #491": "no declension pattern recorded for 'manigiþō' (f_ō); cannot form dat_sg",
+  "mōtan #525": "'mōtan' has no conjugation class recorded; refusing to guess",
+  "pokka #550": "no declension pattern recorded for 'pokka' (m_a); cannot form dat_sg",
+  "rauƀa #569": "no declension pattern recorded for 'rauƀa' (m_a); cannot form dat_sg",
+  "rūsta #585": "no declension pattern recorded for 'rūsta' (m_a); cannot form dat_sg",
+  "raihō #590": "no declension pattern recorded for 'raihō' (m_ō); cannot form dat_sg",
+  "skauta #639": "no declension pattern recorded for 'skauta' (m_a); cannot form dat_sg",
+  "slaitan #649": "'slaitan' has no conjugation class recorded; refusing to guess",
+  "sparwa #671": "no declension pattern recorded for 'sparwa' (m_a); cannot form dat_sg",
+  "spelta #676": "no declension pattern recorded for 'spelta' (m_a); cannot form dat_sg",
+  "sprōwan #684": "'sprōwan' has no conjugation class recorded; refusing to guess",
+  "stakka #686": "no declension pattern recorded for 'stakka' (m_a); cannot form dat_sg",
+  "stikkan #698": "'stikkan' has no conjugation class recorded; refusing to guess",
+  "suppa #715": "no declension pattern recorded for 'suppa' (m_a); cannot form dat_sg",
+  "būwan #740": "'būwan' has no stored paradigm and no pattern to derive one from",
+  "kō #766": "no declension pattern recorded for 'kō' (f_ō); cannot form dat_sg",
+  "snako #775": "no declension pattern recorded for 'snako' (f_o); cannot form dat_sg",
+  "īwa #777": "no declension pattern recorded for 'īwa' (m_a); cannot form dat_sg",
+  "tarewamelo #851": "no declension pattern recorded for 'tarewamelo' (n_o); cannot form dat_sg",
+  "tērī #855": "no declension pattern recorded for 'tērī' (m_ī); cannot form dat_sg",
+  "smero #886": "no declension pattern recorded for 'smero' (n_o); cannot form dat_sg",
+  "þāho #902": "no declension pattern recorded for 'þāho' (f_o); cannot form dat_sg",
+  "þīhan #903": "'þīhan' does not fit the ablaut pattern of Class III Strong",
+  "umbigān #915": "'umbigān' has no stored paradigm and no pattern to derive one from",
+  "urgōlī #917": "no declension pattern recorded for 'urgōlī' (f_ī); cannot form dat_sg",
+  "wairda #925": "no declension pattern recorded for 'wairda' (m_a); cannot form dat_sg",
+  "wappan #941": "'wappan' has no conjugation class recorded; refusing to guess",
+  "widuhoppa #962": "no declension pattern recorded for 'widuhoppa' (m_a); cannot form dat_sg",
+  "ganugan #1026": "'ganugan' has no stored paradigm and no pattern to derive one from",
+  "sterno #1037": "no declension pattern recorded for 'sterno' (f_o); cannot form dat_sg",
+  "wīra #1146": "no declension pattern recorded for 'wīra' (m_a); cannot form dat_sg",
+  "olbanda #1230": "no declension pattern recorded for 'olbanda' (m_a); cannot form dat_sg",
+  "hlaiwo #1283": "no declension pattern recorded for 'hlaiwo' (n_o); cannot form dat_sg",
+  "gaunnan #1309": "'gaunnan' has no stored paradigm and no pattern to derive one from",
+  "plakko #1316": "no declension pattern recorded for 'plakko' (n_o); cannot form dat_sg",
+  "melo #1325": "no declension pattern recorded for 'melo' (n_o); cannot form dat_sg",
+  "blōma #1340": "no declension pattern recorded for 'blōma' (m_a); cannot form dat_sg",
+  "werī #1357": "no declension pattern recorded for 'werī' (f_ī); cannot form dat_sg",
+  "gān #1366": "'gān' has no stored paradigm and no pattern to derive one from",
+  "munan #1402": "'munan' has no stored paradigm and no pattern to derive one from",
+  "talga #1431": "no declension pattern recorded for 'talga' (m_a); cannot form dat_sg",
+  "amaro #1460": "no declension pattern recorded for 'amaro' (f_o); cannot form dat_sg",
+  "wurtala #1462": "no declension pattern recorded for 'wurtala' (m_a); cannot form dat_sg",
+  "stān #1493": "'stān' has no stored paradigm and no pattern to derive one from",
+  "farstān #1494": "'farstān' has no stored paradigm and no pattern to derive one from",
+  "durran #1522": "'durran' has no stored paradigm and no pattern to derive one from",
+  "dauwjan #1621": "'dauwjan' does not fit the ablaut pattern of Class VI Strong",
+  "balo #1742": "no declension pattern recorded for 'balo' (n_o); cannot form dat_sg",
+  "furka #1871": "no declension pattern recorded for 'furka' (m_a); cannot form dat_sg",
+  "dugan #1900": "'dugan' has no stored paradigm and no pattern to derive one from",
+  "þwān #2026": "'þwān' has no stored paradigm and no pattern to derive one from",
+  "hnitu #2041": "no declension pattern recorded for 'hnitu' (f_u); cannot form dat_sg",
+  "porro #2093": "no declension pattern recorded for 'porro' (n_o); cannot form dat_sg",
+  "te banin werþan #2274": "'te banin werþan' has no conjugation class recorded; refusing to guess",
+  "farmugan #2288": "'farmugan' has no stored paradigm and no pattern to derive one from",
+  "þurfan #2414": "'þurfan' has no stored paradigm and no pattern to derive one from",
+  "spurnan #2415": "'spurnan' does not fit the ablaut pattern of Class III Strong",
+  "klē #2433": "no declension pattern recorded for 'klē' (n_ē); cannot form dat_sg",
+  "lamprēþa #2448": "no declension pattern recorded for 'lamprēþa' (m_a); cannot form dat_sg",
+  "īsala #2487": "no declension pattern recorded for 'īsala' (m_a); cannot form dat_sg",
+  "erjan #2506": "'erjan' does not fit the ablaut pattern of Class VII Strong",
+  "slīo #2531": "no declension pattern recorded for 'slīo' (f_o); cannot form dat_sg",
+  "sū #2533": "no declension pattern recorded for 'sū' (n_ū); cannot form dat_sg",
+  "eldī #2556": "no declension pattern recorded for 'eldī' (f_ī); cannot form dat_sg",
+  "skaƀaþo #2577": "no declension pattern recorded for 'skaƀaþo' (f_o); cannot form dat_sg"
+ }
+}

@@ -1,0 +1,5 @@
+[
+{"command":"know unseen","english":"I do not see the sword.","intent":{"verb":"sehan","neg":true,"subj":"1sg","obj":{"n":"swerd","det":"def"}}},
+{"command":"know empty","english":"The sword is not in the frame.","intent":{"verb":"wesan","neg":true,"subj":{"n":"swerd","det":"def"},"adv":[{"prep":"in","np":{"n":"hrama","det":"def"}}]}},
+{"command":"know unsure","english":"I do not know whether it is still there.","intent":{"verb":"witan","neg":true,"subj":"1sg","that":{"type":"question","verb":"wesan","subj":"3sg.n","adv":["noh","þār"]}}}
+]

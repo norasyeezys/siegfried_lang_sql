@@ -1,0 +1,25 @@
+{"places": [
+ {"name": "sentence", "label": "the main sentence", "options": ["type","verb","subj","obj","iobj","pred","tense","mood","modal","passive","neg","gap","aci","adv","front","polar","that","sub","voc","punct"]},
+ {"name": "coord",    "label": "a sentence with coord", "options": ["coord","type","voc","punct","conj"]},
+ {"name": "part",     "label": "a coord clause", "options": ["type","verb","subj","obj","iobj","pred","tense","mood","modal","passive","neg","gap","aci","adv","front","polar","that","sub","voc","conj"]},
+ {"name": "sub",      "label": "a sub clause", "options": ["type","verb","subj","obj","iobj","pred","tense","mood","modal","passive","neg","gap","aci","adv","that","conj","pos","resume"]},
+ {"name": "inner",    "label": "a that/rel clause", "options": ["type","verb","subj","obj","iobj","pred","tense","mood","modal","passive","neg","gap","aci","adv","that"]},
+ {"name": "fragment", "label": "a fragment", "options": ["type","np","voc","punct"]},
+ {"name": "noun",     "label": "a noun phrase", "options": ["n","pl","det","poss","poss_post","gen","gen_post","adj","num","neg","casus","pp","app","rel"]},
+ {"name": "and",      "label": "an and-phrase", "options": ["and","conj"]},
+ {"name": "wh",       "label": "a wh-phrase", "options": ["wh"]},
+ {"name": "thatnoun", "label": "a that-phrase", "options": ["that"]},
+ {"name": "adjective","label": "an adjective", "options": ["adj","deg","part"]},
+ {"name": "predadj",  "label": "a pred adjective", "options": ["adj","deg","than"]},
+ {"name": "owner",    "label": "an owner pred", "options": ["owner"]},
+ {"name": "adverbial","label": "an adv", "options": ["adv","deg","pre","neg","prep","np","dir","to"]},
+ {"name": "seq",      "label": "an adv sequence", "options": ["seq"]}
+],
+"values": [
+ {"option": "type",  "values": ["statement","question","command","wish","narrative","fragment"]},
+ {"option": "tense", "values": ["pres","past"]},
+ {"option": "mood",  "values": ["ind","sbjv"]},
+ {"option": "deg",   "values": ["comp","sup"]},
+ {"option": "casus", "values": ["nom","gen","dat","acc"]},
+ {"option": "pos",   "values": ["before","after"]}
+]}
