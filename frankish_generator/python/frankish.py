@@ -156,6 +156,10 @@ class Frankish:
     def derive_noun(self, w, slot):
         head, gen = w["headword"], self.noun_gender(w)
         key = gen + "_" + (head[-1] if head[-1] in V else "C")
+        if re.search("[aei]u$", head):                      # dau, þeu, kniu: the u is stem, not ending
+            key = gen + "_au"
+        elif head[-1] == "ī":                               # haitī (field names must be ASCII for MATLAB)
+            key = gen + "_ii"
         i = self.g["slots"].index(slot)
         c = self.noun_classes.get(key)
         if c is None:
@@ -387,6 +391,8 @@ class Frankish:
         if x.get("neg"):
             out.append(self.plainword("ni", ["particle"]))
         det = x.get("det")
+        if det == "def" and "gen" in x and not x.get("gen_post"):
+            det = None                                      # þes fīandas urgōlī, not þea þes fīandas urgōlī
         if det in ("def", "that"):
             out.append(self.article(case, gen, num))
             weak = art = True

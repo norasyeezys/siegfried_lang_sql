@@ -1,2 +1,2 @@
-MATLAB vs Python: 3562 of 3562 cases agree in every field (309 of them refusals)
-Corpus, character for character: full 95/166, plain 88/166
+MATLAB vs Python: 3576 of 3576 cases agree in every field (226 of them refusals)
+Corpus, character for character: full 96/166, plain 88/166

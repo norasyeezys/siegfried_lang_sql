@@ -145,7 +145,7 @@
 {"id":167,"intent":{"verb":"andrādan","subj":"1sg","obj":{"n":"dunkal","det":"def"},"adv":[{"prep":"in","np":{"n":"walda","det":"def"}}]}},
 {"id":168,"intent":{"verb":"wānjan","subj":"1pl","that":{"verb":"kweman","subj":"3sg.m","adv":["sān"]}}},
 {"id":169,"intent":[{"verb":"wesan","subj":"2sg","pred":{"adj":"mōþi"}},{"type":"command","verb":"gangan","adv":[{"prep":"te","np":{"n":"beddi","det":"def"}}],"punct":"."}]},
-{"id":170,"intent":{"coord":[{"verb":"wesan","subj":{"n":"kind","det":"def"},"pred":{"adj":"blīþi"}},{"verb":"springan","adv":[{"prep":"in","np":{"n":"gardō","det":"def"}}]}]}},
+{"id":170,"intent":{"coord":[{"verb":"wesan","subj":{"n":"kind","det":"def"},"pred":{"adj":"blīþi"}},{"verb":"springan","adv":[{"prep":"in","np":{"n":"gardo","det":"def"}}]}]}},
 {"id":171,"intent":{"coord":[{"verb":"wesan","subj":{"n":"hauƀid","poss":"1sg"},"pred":{"adj":"hait"}},{"gap":true,"verb":"wesan","subj":{"n":"hand","pl":true,"poss":"1sg"},"pred":{"adj":"kald"}}]}},
 {"id":172,"intent":{"coord":[{"verb":"hwōstōn","subj":"3sg.m"},{"verb":"fneusan","adv":["ofto"]}]}},
 {"id":173,"intent":{"verb":"swaitjan","subj":"1sg","adv":[{"prep":"after","np":{"n":"werk","adj":["lang"]}},{"prep":"bī","np":{"n":"smiþþa","det":"def"}}]}},

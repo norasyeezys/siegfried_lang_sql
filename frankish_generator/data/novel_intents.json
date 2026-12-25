@@ -73,5 +73,12 @@
 {"english":"Do you see anything?","intent":{"type":"question","verb":"sehan","subj":"2sg","obj":"iowiht"}},
 {"english":"I do not know whether he saw anything good.","intent":{"verb":"witan","subj":"1sg","that":{"type":"question","verb":"sehan","tense":"past","subj":"3sg.m","obj":{"n":"iowiht","adj":["gōd"]}},"neg":true}},
 {"english":"No one knows whether the king comes.","intent":{"verb":"witan","subj":"nain","that":{"type":"question","verb":"kweman","subj":{"n":"kuning","det":"def"}}}},
-{"english":"Do you know whether the king comes?","intent":{"type":"question","verb":"witan","subj":"2sg","that":{"type":"question","verb":"kweman","subj":{"n":"kuning","det":"def"}}}}
+{"english":"Do you know whether the king comes?","intent":{"type":"question","verb":"witan","subj":"2sg","that":{"type":"question","verb":"kweman","subj":{"n":"kuning","det":"def"}}}},
+{"english":"I saw the servants.","intent":{"verb":"sehan","tense":"past","subj":"1sg","obj":{"n":"þeu","pl":true,"det":"def"}}},
+{"english":"The king gives the servant the sword of the servant.","intent":{"verb":"geƀan","subj":{"n":"kuning","det":"def"},"iobj":{"n":"þeu","det":"def"},"obj":{"n":"swerd","det":"def","gen":{"n":"þeu","det":"def"}}}},
+{"english":"The child sleeps in the straw.","intent":{"verb":"slāpan","subj":{"n":"kind","det":"def"},"adv":[{"prep":"in","np":{"n":"strau","det":"def"}}]}},
+{"english":"I sit on my knees.","intent":{"verb":"sittjan","subj":"1sg","adv":[{"prep":"an","np":{"n":"kniu","pl":true,"poss":"1sg"}}]}},
+{"english":"I sleep in the heat.","intent":{"verb":"slāpan","subj":"1sg","adv":[{"prep":"in","np":{"n":"haitī","det":"def"}}]}},
+{"english":"The king sees the pride of the enemy.","intent":{"verb":"sehan","subj":{"n":"kuning","det":"def"},"obj":{"n":"urgōlī","det":"def","gen":{"n":"fīand","det":"def"}}}},
+{"english":"I sleep in the heats.","intent":{"verb":"slāpan","subj":"1sg","adv":[{"prep":"in","np":{"n":"haitī","det":"def","pl":true}}]}}
 ]

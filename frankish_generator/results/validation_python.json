@@ -769,7 +769,7 @@
    },
    {
     "id": 106,
-    "gold": "Ēr hari kwimit, skulumēs wē swerdu garon.",
+    "gold": "Ēr hari kwimit, skulumēs wē swerd garon.",
     "status": "refused",
     "got": "'garon' is not in the lexicon as verb",
     "diff": [],
@@ -837,9 +837,9 @@
    },
    {
     "id": 113,
-    "gold": "Wē smiþōdum swerdu endi skildōs in smiþþa.",
+    "gold": "Wē smiþōdum swerd endi skildōs in smiþþa.",
     "status": "different",
-    "got": "Wē smiþōdum swerdu endi skildōs in smiþþe.",
+    "got": "Wē smiþōdum swerd endi skildōs in smiþþe.",
     "diff": [
      {
       "corpus": "smiþþa",
@@ -1324,11 +1324,11 @@
    },
    {
     "id": 170,
-    "gold": "Þat kind ist blīþi endi springit in þemō garda.",
-    "status": "refused",
-    "got": "no declension pattern recorded for 'gardō' (m_ō); cannot form dat_sg",
+    "gold": "Þat kind ist blīþi endi springit in þemō garden.",
+    "status": "identical",
+    "got": "Þat kind ist blīþi endi springit in þemō garden.",
     "diff": [],
-    "order": false
+    "order": true
    },
    {
     "id": 171,
@@ -2362,7 +2362,7 @@
    },
    {
     "id": 106,
-    "gold": "Ēr hari kwimit, skulumēs wē swerdu garon.",
+    "gold": "Ēr hari kwimit, skulumēs wē swerd garon.",
     "status": "refused",
     "got": "'garon' is not in the lexicon as verb",
     "diff": [],
@@ -2430,9 +2430,9 @@
    },
    {
     "id": 113,
-    "gold": "Wē smiþōdum swerdu endi skildōs in smiþþa.",
+    "gold": "Wē smiþōdum swerd endi skildōs in smiþþa.",
     "status": "different",
-    "got": "Wē smiþōdum swerdu endi skildōs in smiþþe.",
+    "got": "Wē smiþōdum swerd endi skildōs in smiþþe.",
     "diff": [
      {
       "corpus": "smiþþa",
@@ -2917,9 +2917,9 @@
    },
    {
     "id": 170,
-    "gold": "Þat kind ist blīþi endi springit in þemō garda.",
+    "gold": "Þat kind ist blīþi endi springit in þemō garden.",
     "status": "different",
-    "got": "Þat kind ist blīþi endi springit in þē gardō.",
+    "got": "Þat kind ist blīþi endi springit in þē gardon.",
     "diff": [
      {
       "corpus": "þemō",
@@ -2927,9 +2927,9 @@
       "source": "plain register"
      },
      {
-      "corpus": "garda",
-      "generated": "gardō",
-      "source": "derived: class unknown, bare form"
+      "corpus": "garden",
+      "generated": "gardon",
+      "source": "derived: class m_o"
      }
     ],
     "order": true
@@ -3357,8 +3357,8 @@
  "links": [],
  "paradigm_tally": {
   "m_C": {
-   "right": 298,
-   "wrong": 95
+   "right": 302,
+   "wrong": 91
   },
   "m_u": {
    "right": 12,
@@ -3369,8 +3369,9 @@
    "wrong": 4
   },
   "f_C": {
-   "right": 80,
-   "wrong": 44
+   "right": 87,
+   "wrong": 41,
+   "refused": 12
   },
   "Irregular": {
    "refused": 100,
@@ -3384,8 +3385,9 @@
    "wrong": 5
   },
   "n_C": {
-   "right": 164,
-   "wrong": 24
+   "right": 182,
+   "wrong": 10,
+   "refused": 12
   },
   "n_a": {
    "right": 18,
@@ -3418,6 +3420,10 @@
    "wrong": 9,
    "t/d only": 1
   },
+  "f_u": {
+   "right": 4,
+   "refused": 12
+  },
   "Class 3 Weak": {
    "right": 110,
    "wrong": 50,
@@ -3429,15 +3435,15 @@
    "t/d only": 11
   },
   "n_u": {
-   "right": 8
+   "right": 12
   },
   "m_i": {
    "right": 10,
    "wrong": 2
   },
   "n_o": {
-   "right": 2,
-   "refused": 6
+   "right": 12,
+   "refused": 36
   },
   "Class 1 Weak": {
    "right": 503,
@@ -3688,39 +3694,9 @@
   ],
   [
    "fōt",
-   "gen_pl",
-   "fōto",
-   "fōtō"
-  ],
-  [
-   "fōt",
    "acc_pl",
    "fōti",
    "fōtōs"
-  ],
-  [
-   "bain",
-   "nom_pl",
-   "bainōs",
-   "bain"
-  ],
-  [
-   "bain",
-   "acc_pl",
-   "bainā",
-   "bain"
-  ],
-  [
-   "blōd",
-   "nom_pl",
-   "blōdōs",
-   "blōd"
-  ],
-  [
-   "blōd",
-   "acc_pl",
-   "blōdā",
-   "blōd"
   ],
   [
    "filt",
@@ -3737,7 +3713,7 @@
   [
    "filt",
    "gen_pl",
-   "filtiro",
+   "filtirō",
    "filtō"
   ],
   [
@@ -3899,7 +3875,7 @@
   [
    "wurd",
    "gen_pl",
-   "wurdio",
+   "wurdiō",
    "wurdō"
   ],
   [
@@ -4009,18 +3985,6 @@
    "dat_sg",
    "watre",
    "watere"
-  ],
-  [
-   "water",
-   "nom_pl",
-   "wateru",
-   "water"
-  ],
-  [
-   "water",
-   "acc_pl",
-   "wateru",
-   "water"
   ],
   [
    "etan",
@@ -4257,30 +4221,6 @@
    "gadōd"
   ],
   [
-   "brōd",
-   "nom_pl",
-   "brōdu",
-   "brōd"
-  ],
-  [
-   "brōd",
-   "acc_pl",
-   "brōdu",
-   "brōd"
-  ],
-  [
-   "swerd",
-   "nom_pl",
-   "swerdu",
-   "swerd"
-  ],
-  [
-   "swerd",
-   "acc_pl",
-   "swerdu",
-   "swerd"
-  ],
-  [
    "dohter",
    "gen_sg",
    "dohter",
@@ -4297,12 +4237,6 @@
    "nom_pl",
    "dohteri",
    "dohtri"
-  ],
-  [
-   "dohter",
-   "gen_pl",
-   "dohtro",
-   "dohtrō"
   ],
   [
    "dohter",
@@ -4429,18 +4363,6 @@
    "past_part",
    "gahatōd",
    "gahatid"
-  ],
-  [
-   "holt",
-   "nom_pl",
-   "holtu",
-   "holt"
-  ],
-  [
-   "holt",
-   "acc_pl",
-   "holtu",
-   "holt"
   ],
   [
    "geƀan",
@@ -4745,7 +4667,7 @@
   [
    "mōder",
    "gen_pl",
-   "mōdro",
+   "mōdrō",
    "mōderō"
   ],
   [
@@ -4775,7 +4697,7 @@
   [
    "man",
    "gen_pl",
-   "manno",
+   "mannō",
    "manō"
   ],
   [
@@ -4959,12 +4881,6 @@
    "bergas"
   ],
   [
-   "berg",
-   "gen_pl",
-   "bergo",
-   "bergō"
-  ],
-  [
    "saggjan",
    "pres_1pl",
    "saggjam",
@@ -5107,12 +5023,6 @@
    "nom_pl",
    "swesteri",
    "swestri"
-  ],
-  [
-   "swester",
-   "gen_pl",
-   "swestro",
-   "swestrō"
   ],
   [
    "swester",
@@ -5458,12 +5368,6 @@
   ],
   [
    "skuld",
-   "gen_pl",
-   "skuldo",
-   "skuldō"
-  ],
-  [
-   "skuld",
    "dat_pl",
    "skuldum",
    "skuldim"
@@ -5527,12 +5431,6 @@
    "gen_sg",
    "dwerges",
    "dwergas"
-  ],
-  [
-   "dwerg",
-   "gen_pl",
-   "dwergo",
-   "dwergō"
   ],
   [
    "hagano",
@@ -5745,18 +5643,6 @@
    "haptas"
   ],
   [
-   "hapt",
-   "nom_pl",
-   "haptōs",
-   "hapt"
-  ],
-  [
-   "hapt",
-   "acc_pl",
-   "haptā",
-   "hapt"
-  ],
-  [
    "band",
    "gen_sg",
    "bandes",
@@ -5803,12 +5689,6 @@
    "nom_pl",
    "wīgand",
    "wīgandōs"
-  ],
-  [
-   "wīgand",
-   "gen_pl",
-   "wīgando",
-   "wīgandō"
   ],
   [
    "wīgand",
@@ -6952,11 +6832,22 @@
   ]
  ],
  "paradigm_refused": [
+  "badu",
+  "balo",
+  "blī",
   "haþuþewa",
+  "hlaiwo",
+  "hnitu",
   "horo",
+  "klē",
   "kunnan",
+  "kō",
+  "melo",
   "mugan",
   "skulan",
+  "smero",
+  "sū",
+  "tarewamelo",
   "unnan",
   "wesan",
   "witan"
@@ -6966,11 +6857,6 @@
    "germja",
    "ɣermia",
    "ɣermja"
-  ],
-  [
-   "bero",
-   "bɛar",
-   "bero"
   ],
   [
    "haimgard",
@@ -7228,11 +7114,6 @@
    "uŋgaliːk"
   ],
   [
-   "porro",
-   "porːa",
-   "porːo"
-  ],
-  [
    "ungaþuldig",
    "unɣaθuldiɣ",
    "uŋgaθuldiɣ"
@@ -7315,86 +7196,34 @@
  ],
  "refused": {
   "gabaiti #91": "'gabaiti' has no stored paradigm and no pattern to derive one from",
-  "galga #97": "no declension pattern recorded for 'galga' (m_a); cannot form dat_sg",
-  "gardō #100": "no declension pattern recorded for 'gardō' (m_ō); cannot form dat_sg",
-  "falkō #127": "no declension pattern recorded for 'falkō' (m_ō); cannot form dat_sg",
-  "grīma #155": "no declension pattern recorded for 'grīma' (m_a); cannot form dat_sg",
   "grullen #162": "'grullen' has no conjugation class recorded; refusing to guess",
-  "badu #173": "no declension pattern recorded for 'badu' (f_u); cannot form dat_sg",
   "bilīƀan #187": "'bilīƀan' has no conjugation class recorded; refusing to guess",
-  "haitī #235": "no declension pattern recorded for 'haitī' (f_ī); cannot form dat_sg",
-  "hiupo #283": "no declension pattern recorded for 'hiupo' (f_o); cannot form dat_sg",
   "hūrton #325": "'hūrton' has no stored paradigm and no pattern to derive one from",
-  "kotta #380": "no declension pattern recorded for 'kotta' (m_a); cannot form dat_sg",
-  "kreƀitja #389": "no declension pattern recorded for 'kreƀitja' (m_a); cannot form dat_sg",
   "krīsan #392": "'krīsan' has no conjugation class recorded; refusing to guess",
-  "fōda #408": "no declension pattern recorded for 'fōda' (m_a); cannot form dat_sg",
-  "blī #410": "no declension pattern recorded for 'blī' (n_ī); cannot form dat_sg",
   "lākan #444": "'lākan' has no conjugation class recorded; refusing to guess",
-  "manigiþō #491": "no declension pattern recorded for 'manigiþō' (f_ō); cannot form dat_sg",
   "mōtan #525": "'mōtan' has no conjugation class recorded; refusing to guess",
-  "pokka #550": "no declension pattern recorded for 'pokka' (m_a); cannot form dat_sg",
-  "rauƀa #569": "no declension pattern recorded for 'rauƀa' (m_a); cannot form dat_sg",
-  "rūsta #585": "no declension pattern recorded for 'rūsta' (m_a); cannot form dat_sg",
-  "raihō #590": "no declension pattern recorded for 'raihō' (m_ō); cannot form dat_sg",
-  "skauta #639": "no declension pattern recorded for 'skauta' (m_a); cannot form dat_sg",
   "slaitan #649": "'slaitan' has no conjugation class recorded; refusing to guess",
-  "sparwa #671": "no declension pattern recorded for 'sparwa' (m_a); cannot form dat_sg",
-  "spelta #676": "no declension pattern recorded for 'spelta' (m_a); cannot form dat_sg",
   "sprōwan #684": "'sprōwan' has no conjugation class recorded; refusing to guess",
-  "stakka #686": "no declension pattern recorded for 'stakka' (m_a); cannot form dat_sg",
   "stikkan #698": "'stikkan' has no conjugation class recorded; refusing to guess",
-  "suppa #715": "no declension pattern recorded for 'suppa' (m_a); cannot form dat_sg",
   "būwan #740": "'būwan' has no stored paradigm and no pattern to derive one from",
-  "kō #766": "no declension pattern recorded for 'kō' (f_ō); cannot form dat_sg",
-  "snako #775": "no declension pattern recorded for 'snako' (f_o); cannot form dat_sg",
-  "īwa #777": "no declension pattern recorded for 'īwa' (m_a); cannot form dat_sg",
-  "tarewamelo #851": "no declension pattern recorded for 'tarewamelo' (n_o); cannot form dat_sg",
-  "tērī #855": "no declension pattern recorded for 'tērī' (m_ī); cannot form dat_sg",
-  "smero #886": "no declension pattern recorded for 'smero' (n_o); cannot form dat_sg",
-  "þāho #902": "no declension pattern recorded for 'þāho' (f_o); cannot form dat_sg",
   "þīhan #903": "'þīhan' does not fit the ablaut pattern of Class III Strong",
   "umbigān #915": "'umbigān' has no stored paradigm and no pattern to derive one from",
-  "urgōlī #917": "no declension pattern recorded for 'urgōlī' (f_ī); cannot form dat_sg",
-  "wairda #925": "no declension pattern recorded for 'wairda' (m_a); cannot form dat_sg",
   "wappan #941": "'wappan' has no conjugation class recorded; refusing to guess",
-  "widuhoppa #962": "no declension pattern recorded for 'widuhoppa' (m_a); cannot form dat_sg",
   "ganugan #1026": "'ganugan' has no stored paradigm and no pattern to derive one from",
-  "sterno #1037": "no declension pattern recorded for 'sterno' (f_o); cannot form dat_sg",
-  "wīra #1146": "no declension pattern recorded for 'wīra' (m_a); cannot form dat_sg",
-  "olbanda #1230": "no declension pattern recorded for 'olbanda' (m_a); cannot form dat_sg",
-  "hlaiwo #1283": "no declension pattern recorded for 'hlaiwo' (n_o); cannot form dat_sg",
   "gaunnan #1309": "'gaunnan' has no stored paradigm and no pattern to derive one from",
-  "plakko #1316": "no declension pattern recorded for 'plakko' (n_o); cannot form dat_sg",
-  "melo #1325": "no declension pattern recorded for 'melo' (n_o); cannot form dat_sg",
-  "blōma #1340": "no declension pattern recorded for 'blōma' (m_a); cannot form dat_sg",
-  "werī #1357": "no declension pattern recorded for 'werī' (f_ī); cannot form dat_sg",
   "gān #1366": "'gān' has no stored paradigm and no pattern to derive one from",
   "munan #1402": "'munan' has no stored paradigm and no pattern to derive one from",
-  "talga #1431": "no declension pattern recorded for 'talga' (m_a); cannot form dat_sg",
-  "amaro #1460": "no declension pattern recorded for 'amaro' (f_o); cannot form dat_sg",
-  "wurtala #1462": "no declension pattern recorded for 'wurtala' (m_a); cannot form dat_sg",
   "stān #1493": "'stān' has no stored paradigm and no pattern to derive one from",
   "farstān #1494": "'farstān' has no stored paradigm and no pattern to derive one from",
   "durran #1522": "'durran' has no stored paradigm and no pattern to derive one from",
   "dauwjan #1621": "'dauwjan' does not fit the ablaut pattern of Class VI Strong",
-  "balo #1742": "no declension pattern recorded for 'balo' (n_o); cannot form dat_sg",
-  "furka #1871": "no declension pattern recorded for 'furka' (m_a); cannot form dat_sg",
   "dugan #1900": "'dugan' has no stored paradigm and no pattern to derive one from",
   "þwān #2026": "'þwān' has no stored paradigm and no pattern to derive one from",
-  "hnitu #2041": "no declension pattern recorded for 'hnitu' (f_u); cannot form dat_sg",
-  "porro #2093": "no declension pattern recorded for 'porro' (n_o); cannot form dat_sg",
   "te banin werþan #2274": "'te banin werþan' has no conjugation class recorded; refusing to guess",
   "farmugan #2288": "'farmugan' has no stored paradigm and no pattern to derive one from",
   "þurfan #2414": "'þurfan' has no stored paradigm and no pattern to derive one from",
   "spurnan #2415": "'spurnan' does not fit the ablaut pattern of Class III Strong",
-  "klē #2433": "no declension pattern recorded for 'klē' (n_ē); cannot form dat_sg",
-  "lamprēþa #2448": "no declension pattern recorded for 'lamprēþa' (m_a); cannot form dat_sg",
   "īsala #2487": "no declension pattern recorded for 'īsala' (m_a); cannot form dat_sg",
-  "erjan #2506": "'erjan' does not fit the ablaut pattern of Class VII Strong",
-  "slīo #2531": "no declension pattern recorded for 'slīo' (f_o); cannot form dat_sg",
-  "sū #2533": "no declension pattern recorded for 'sū' (n_ū); cannot form dat_sg",
-  "eldī #2556": "no declension pattern recorded for 'eldī' (f_ī); cannot form dat_sg",
-  "skaƀaþo #2577": "no declension pattern recorded for 'skaƀaþo' (f_o); cannot form dat_sg"
+  "erjan #2506": "'erjan' does not fit the ablaut pattern of Class VII Strong"
  }
 }

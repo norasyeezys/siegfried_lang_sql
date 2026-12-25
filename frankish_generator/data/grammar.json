@@ -10,7 +10,10 @@
   "n_C": {"strip":0,"suf":["","as","e","","","ō","um",""],"src":"pattern of land, word, barn"},
   "n_i": {"strip":1,"suf":["i","jes","je","i","i","jō","jum","i"],"src":"pattern of beddi, rīki"},
   "n_a": {"strip":1,"suf":["a","in","in","a","un","ōno","ōm","un"],"src":"pattern of herta, auga"},
-  "n_u": {"strip":1,"suf":["u","aus","au","u","u","ō","um","u"],"src":"pattern of alu"}
+  "n_u": {"strip":1,"suf":["u","aus","au","u","u","ō","um","u"],"src":"pattern of alu"},
+  "f_ii": {"strip":0,"suf":["","","","","","no","num",""],"src":"feminines in long -i: haitī, haitīno, haitīnum"},
+  "m_au": {"strip":0,"suf":["","es","e","","ōs","ō","wum","ōs"],"src":"pattern of dau (daues, daue); plural from rule 1"},
+  "n_au": {"strip":0,"suf":["","es","e","","","ō","wum",""],"src":"pattern of dau (daues, daue); plural of n_C"}
  },
  "verb": {
   "strong":   {"pres_1sg":"P+u","pres_2sg":"I+is","pres_3sg":"I+it","pres_1pl":"P+amēs","pres_2pl":"P+at","pres_3pl":"P+ant",

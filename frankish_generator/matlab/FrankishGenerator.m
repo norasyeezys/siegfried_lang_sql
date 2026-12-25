@@ -227,6 +227,8 @@ classdef FrankishGenerator < handle
         function [form, how] = deriveNoun(o, w, slot)
             head = w.headword; gen = o.nounGender(w);
             if any(head(end) == o.V), key = [gen '_' head(end)]; else, key = [gen '_C']; end
+            if ~isempty(regexp(head, '[aei]u$', 'once')), key = [gen '_au']; end   % dau, kniu: the u is stem, not ending
+            if head(end) == char(299), key = [gen '_ii']; end      % haiti with long final i
             if ~isKey(o.nounClasses, key)
                 if ismember(slot, {'nom_sg','acc_sg'})
                     form = head; how = 'class unknown, bare form';
@@ -657,6 +659,7 @@ classdef FrankishGenerator < handle
             gen = o.nounGender(w); out = {}; weak = false; art = false;
             if o.flag(x, 'neg'), out{end+1} = o.plainword('ni', {'particle'}); end
             det = o.get(x, 'det', '');
+            if strcmp(det, 'def') && isfield(x, 'gen') && ~o.flag(x, 'gen_post'), det = ''; end   % the owner comes first: no article of its own
             if ismember(det, {'def','that'})
                 out{end+1} = o.article(casus, gen, num); weak = true; art = true;
             elseif ~isempty(det)

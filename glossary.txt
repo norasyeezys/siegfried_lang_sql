@@ -1,4 +1,4 @@
-# Siegfried Lexicon — 2646 entries
+# Siegfried Lexicon — 2647 entries
 # headword — english
 
 abbat — abbot
@@ -322,7 +322,7 @@ bunna — Bonn
 būr — dweller, inhabitant
 būr — room, dwelling, quarters
 burd — birth
-burg — fortification, fortified city
+burg — fortification, fortified city, fortress
 bursti — bristle
 burþin — burden
 but — end, piece
@@ -461,7 +461,7 @@ faldan — to fold
 faldi — fold, crease
 faldistōl — folding stool, folding chair
 falis — rock, cliff fell
-falkō — falcon
+falko — falcon
 fallan — to fall
 falskōn — to falsify; to counterfeit
 falu — fallow
@@ -681,7 +681,7 @@ gans — goose
 ganugan — to suffice
 ganuht — abundance
 gard — spike, stick, staff, goad
-gardō — enclosure, yard, garden
+gardo — enclosure, yard, garden
 gareht — just, fair
 garo — ready, prepared
 garwa — yarrow
@@ -934,20 +934,21 @@ hirni — brain
 hirsi — millet
 hirut — deer, stag
 hiudag — today
-hiupo — rosehip
+hiupa — rosehip
 hīwjan — to marry, wed
 hīwun — married couple, household
 hladan — to load
 hlahhjan — to laugh
 hlaidara — ladder
 hlainjan — to lean, to cause to lean
-hlaiwo — shelter
 hlaiwo — hill, mound, barrow; burial mound, grave
 hlaiƀ — bread, loaf
 hlanka — bend, curve; side, flank
 hlankjan — to bend, turn around
 hlāo — lukewarm
+hlast — load, burden
 hlaupan — to run, jump forward, leap
+hleu — shelter
 hlīda — slope, incline
 hlinēn — to lean
 hlink — crooked, askew, left
@@ -984,7 +985,7 @@ hōn — hen. chicken
 honig — honey
 hōnjan — to humiliate, dishonor, shame
 horaha — muddy water
-hord — hidden treasure
+hord — hidden treasure, hoard
 horn — horn
 hornīn — made of horn, made of keratin, horny
 hornung — bastard
@@ -1469,7 +1470,7 @@ manahaid — manhood, manliness
 manalīko — image, portrait, humanlike figure
 mandala — almond, almond tree
 mangāri — merchant, dealer, monger
-manigiþō — large quantity, multitude
+manigiþa — large quantity, multitude
 mānindag — Monday (literal: Moon's day)
 mankunni — mankind
 māno — moon
@@ -1697,7 +1698,7 @@ rādagunþi — counsel-battle (personal name)
 rādan — to advise, counsel, help
 rādisli  — riddle, puzzle, guess
 raida — riding, ride
-raihō — roe deer
+raiho — roe deer
 raikjan — to reach
 rain — balk, ridge
 raip — strip, rope
@@ -2040,8 +2041,8 @@ spanna — span, range, stretch
 spannan — to span, stretch
 spannjan — to wean
 sparōn — to spare
-sparwa — sparrow
 sparwari — sparrow hawk
+sparwo — sparrow
 speha — a looking, peering; prophesy
 spehōn — to peer, spy
 speht — woodpecker
@@ -2444,7 +2445,7 @@ werk — work
 werk — rope or cord
 werpan — to cast, throw
 werpjan — to throw
-werra — confusion; riot
+werra — confusion, strife; riot; war
 wersōn — to make worse, to damage
 werwolf — werewolf (man-wolf)
 werþ — worthy, valuable
@@ -2462,7 +2463,7 @@ wīdo — widely, far and wide
 widu — wood
 widuhoppa — hoopoe (bird)
 widuwa — widow
-wīg — fight, battle
+wīg — war, fight, battle
 wīgan — to fight, battle
 wīgand — warrior, fighter, combatant
 wiggi — horse
@@ -2562,8 +2563,8 @@ wurp — throw
 wurt — herb, root, spice
 wurtala — root
 zibolla — onion
+þāha — clay
 þāhi — loamy, clay-like
-þāho — clay
 þahs — badger
 þak — roof, cover
 þakisla — lid, cover
